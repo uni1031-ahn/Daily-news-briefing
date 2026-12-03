@@ -2,7 +2,11 @@ name: daily-news-briefing
 
 on:
   schedule:
+    # GitHub 예약 실행은 수 시간 늦거나 건너뛸 수 있어 백업 3회를 둡니다(KST 05:17 / 06:47 / 08:17).
+    # 앞선 실행이 이미 오늘 분을 처리했으면 아래 '중복 확인' 단계에서 곧바로 종료됩니다.
+    - cron: "17 20 * * *"
     - cron: "47 21 * * *"
+    - cron: "17 23 * * *"
   workflow_dispatch:
     inputs:
       send_mail:
@@ -23,11 +27,30 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+        with:
+          fetch-depth: 60
+
+      - name: 중복 확인 (오늘 분을 이미 처리했으면 종료)
+        id: guard
+        run: |
+          TODAY=$(TZ=Asia/Seoul date +%F)
+          SKIP=false
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if git log --format=%s -n 60 | grep -qx "archive: $TODAY"; then
+              SKIP=true
+              echo "오늘($TODAY) 분은 이미 처리됨 - 건너뜁니다"
+            fi
+          fi
+          echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
+
+      - if: steps.guard.outputs.skip != 'true'
+        uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install -r requirements.txt
-      - run: python news_briefing.py
+      - if: steps.guard.outputs.skip != 'true'
+        run: pip install -r requirements.txt
+      - if: steps.guard.outputs.skip != 'true'
+        run: python news_briefing.py
         env:
           # 정기 실행(schedule)은 항상 발송, 수동 실행은 체크했을 때만 발송
           SEND_MAIL: ${{ (github.event_name == 'schedule' || inputs.send_mail) && '1' || '0' }}
@@ -48,7 +71,7 @@ jobs:
           SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
           
       - name: 누적 데이터 저장 (data/ 커밋)
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.guard.outputs.skip != 'true' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -62,7 +85,7 @@ jobs:
           fi
 
       - name: 결과 화면 보관 (테스트 확인용)
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.guard.outputs.skip != 'true' }}
         uses: actions/upload-artifact@v4
         with:
           name: briefing-html
