@@ -56,7 +56,7 @@ PER_CATEGORY = int(os.getenv("PER_CATEGORY", "5") or "5")          # 카테고�
 SUMMARY_CHARS = int(os.getenv("SUMMARY_CHARS", "230") or "230")    # 요약문 최대 글자 수 (줄이면 메일이 촘촘해짐)
 ROW_PAD = int(os.getenv("ROW_PAD", "4") or "4")                    # 표 행의 위아래 여백(px). 작을수록 촘촘함
 RUN_INFO = {"note": "", "warn": False}     # 메일 상단에 표시할 수집 현황(2차 수집 모듈이 채움)
-BUILD = "v3.25-contra"                                             # 메일 맨 아래에 표시되는 버전 (새 코드 적용 확인용)
+BUILD = "v3.26-contra"                                             # 메일 맨 아래에 표시되는 버전 (새 코드 적용 확인용)
 
 SOURCES = {
     "보험": {
@@ -204,6 +204,8 @@ EXCLUDE_TITLE_PATTERNS = [
     "골프대회", "체육대회", "송년회",
     # 보험사 사회공헌·행사성 기사(보험 상품·제도와 무관)
     "도서관", "개관", "기증", "사회공헌", "나눔", "기탁", "전달식", "발대식", "협약식", "봉사단", "플로깅", "캠페인 실시",
+    # 오류 페이지가 기사로 잡힌 경우, 여러 소식을 묶은 종합 기사
+    "다음 항목에 오류가 있습니다", "페이지를 찾을 수 없", "Page Not Found", "[병원계 소식]", "이모저모",
 ]
 
 KST = timezone(timedelta(hours=9))
@@ -739,6 +741,9 @@ SRC_STATS = {}      # 신문사별 원문 읽기 결과: [본문 읽음, 짧은 
 CLAUDE_STATS = {"ok": 0, "fail": 0, "body": 0, "desc_only": 0, "none": 0, "google": 0, "empty": 0}
 
 
+_META_SUM = re.compile(r"요약 대상|요약할 만한|요약하기 (?:어렵|곤란)|요청하신|요청하신 형식|하나의 기사|여러 (?:병원|기사|소식)[^.]{0,20}묶은|본문이 (?:없|제공되지|비어)|제공된 (?:본문|기사)|죄송")
+
+
 def claude_summary(title: str, texts, other_titles=()) -> str:
     """Claude(Haiku)로 기사 묶음을 2~3문장으로 요약. 키가 없거나 실패하면 빈 문자열(→ 기존 방식으로 대체)."""
     key = (os.getenv("ANTHROPIC_API_KEY") or "").strip()
@@ -782,6 +787,11 @@ def claude_summary(title: str, texts, other_titles=()) -> str:
                 out = "".join(b.get("text", "") for b in r2.json().get("content", []) if b.get("type", "text") == "text").strip()
                 if out:
                     CLAUDE_STATS["retry_ok"] = CLAUDE_STATS.get("retry_ok", 0) + 1
+        if out and _META_SUM.search(out):      # '요약 대상이 아니라…' 같은 AI의 설명이 요약으로 실리는 것을 막음 → 기존 방식으로 대체
+            CLAUDE_STATS["meta"] = CLAUDE_STATS.get("meta", 0) + 1
+            if CLAUDE_STATS["meta"] <= 3:
+                print(f"[요약진단·군말] 요약 대신 설명문이 와서 버립니다: {title[:30]} → {out[:40]}")
+            out = ""
         if out:
             CLAUDE_STATS["ok"] += 1
         return out
@@ -1484,9 +1494,10 @@ def archive_articles(all_clusters, chosen_ids):
 PORTAL_EXTRA = os.getenv("PORTAL_EXTRA", "1") != "0"      # 0이면 아래 '수집' 기록을 보내지 않음(문제가 생기면 바로 끄는 용도)
 
 
-def portal_extra_items(all_clusters, chosen_ids, day, seen_links, seen_ids):
-    """메일에 실리지 않은 1차 수집 기사(이슈 묶음의 대표 1건씩)를 포털 '기록용' 항목으로 만든다. rank 0, cat '수집', field 유지.
-    AI가 분야 밖으로 제외한 기사(cat '제외')와, 이미 보낸 주소·id는 뺀다."""
+def portal_extra_items(all_clusters, chosen_ids, day, seen_links, seen_keys):
+    """메일에 실리지 않은 수집 기사(이슈 묶음의 대표 1건씩)를 포털 '기록용(newsarch)' 항목으로 만든다.
+    newsarch는 뉴스 화면·브리핑 건수에 나오지 않고 이슈 판단용으로만 쓰인다. AI가 분야 밖으로 제외한 기사(cat '제외')와,
+    이미 보낸 주소·기사는 뺀다. id에 날짜를 붙이지 않아 2차 조회(48시간)가 겹쳐도 같은 기사는 덮어쓴다(중복 없음)."""
     out = []
     for fld, clusters in (all_clusters or {}).items():
         for c in clusters:
@@ -1494,18 +1505,15 @@ def portal_extra_items(all_clusters, chosen_ids, day, seen_links, seen_ids):
                 continue
             a = c["articles"][0]
             link = c.get("url") or a.get("link") or ""
-            pub = a["pub"].astimezone(KST).strftime("%Y-%m-%d %H:%M") if a.get("pub") else day
-            iid = article_id(fld, a["source"], a["title"]) + "_" + pub[:10].replace("-", "")     # 발행일 기준 id: 2차 조회(48시간)가 겹쳐도 같은 기사가 매일 새로 쌓이지 않음
-            if not link or link in seen_links or iid in seen_ids:
+            iid = article_id(fld, a["source"], a["title"])
+            if not link or link in seen_links or iid in seen_keys:
                 continue
             seen_links.add(link)
-            seen_ids.add(iid)
-            srcs = sorted({x["source"] for x in c["articles"]})
+            seen_keys.add(iid)
             out.append({
-                "id": iid, "day": day, "field": fld, "cat": "수집", "rank": 0,
-                "title": a["title"], "link": link,
-                "source": srcs[0] if srcs else a["source"], "sources": srcs,
-                "summary": shorten(clean_text(a.get("desc") or ""), ARCHIVE_DESC_CHARS), "buzz": c.get("buzz", 0) or 0, "pub": pub,
+                "id": iid, "d": day, "t": a["title"],
+                "s": shorten(clean_text(a.get("desc") or ""), ARCHIVE_DESC_CHARS),
+                "u": link, "f": fld, "src": a["source"], "c": "수집",
                 "sec": "|".join((a.get("cat_raw") or a.get("sec_raw") or [])[:3])[:60],
             })
     return out
@@ -1513,7 +1521,7 @@ def portal_extra_items(all_clusters, chosen_ids, day, seen_links, seen_ids):
 
 def export_portal(sections, all_clusters=None, chosen_ids=None, extra_cands=None):
     """오늘 브리핑에 실린 기사를 포털(Cloudflare)로 보냅니다. PORTAL_URL/SYNC_TOKEN이 없으면 건너뜀. 실패해도 메일 발송은 계속.
-    all_clusters/chosen_ids를 주면, 메일에 실리지 않은 수집 기사(대표 1건씩)도 rank 0·cat '수집'으로 이어서 보냅니다(기록용).
+    all_clusters/chosen_ids를 주면, 메일에 실리지 않은 수집 기사(대표 1건씩)도 기록용(newsarch)으로 이어서 보냅니다(화면에는 나오지 않음).
     extra_cands는 2차 수집(extra_news)이 게재하지 않은 후보 이슈 목록입니다."""
     url = (os.getenv("PORTAL_URL") or "").strip().rstrip("/")
     tok = (os.getenv("SYNC_TOKEN") or "").strip()
@@ -1550,16 +1558,16 @@ def export_portal(sections, all_clusters=None, chosen_ids=None, extra_cands=None
                 for c in extra_cands or []:
                     merged.setdefault(c["articles"][0].get("field") or "보험", []).append(c)
                 extras = portal_extra_items(merged, chosen_ids or set(), day,
-                                            {it["link"] for it in items}, {it["id"] for it in items})
+                                            {it["link"] for it in items}, {it["id"].rsplit("_", 1)[0] for it in items})
                 sent_n = 0
                 for k in range(0, len(extras), 200):
-                    r = requests.post(url + "/api/sync/news", json={"items": extras[k:k + 200]}, timeout=60,
+                    r = requests.post(url + "/api/sync/newsarch", json={"items": extras[k:k + 200]}, timeout=60,
                                       headers={"Authorization": "Bearer " + tok, "User-Agent": "insurance-radar-sync/1.0"})
                     if r.status_code != 200:
                         print(f"[포털·수집 기록 실패] {r.status_code} {r.text[:200]}")
                         break
                     sent_n += len(extras[k:k + 200])
-                print(f"[포털] 수집 기사 {sent_n}/{len(extras)}건을 기록용(rank 0·cat 수집)으로 추가했습니다")
+                print(f"[포털] 수집 기사 {sent_n}/{len(extras)}건을 기록용(newsarch)으로 보냈습니다")
             except Exception as ex:
                 print(f"[포털·수집 기록 실패] {ex}")
         return True
