@@ -56,7 +56,7 @@ PER_CATEGORY = int(os.getenv("PER_CATEGORY", "5") or "5")          # 카테고�
 SUMMARY_CHARS = int(os.getenv("SUMMARY_CHARS", "230") or "230")    # 요약문 최대 글자 수 (줄이면 메일이 촘촘해짐)
 ROW_PAD = int(os.getenv("ROW_PAD", "4") or "4")                    # 표 행의 위아래 여백(px). 작을수록 촘촘함
 RUN_INFO = {"note": "", "warn": False}     # 메일 상단에 표시할 수집 현황(2차 수집 모듈이 채움)
-BUILD = "v3.27-contra"                                             # 메일 맨 아래에 표시되는 버전 (새 코드 적용 확인용)
+BUILD = "v3.28-contra"                                             # 메일 맨 아래에 표시되는 버전 (새 코드 적용 확인용)
 
 SOURCES = {
     "보험": {
@@ -1203,7 +1203,7 @@ def build_markdown(sections):
 
 def onc_section_html() -> str:
     """'항암 주간 요약' 꼭지(oncology_weekly.py가 만든 HTML 조각)를 읽어 옵니다.
-    기본: 월요일 브리핑에만, 그리고 최근 6일 안에 만들어진 요약일 때만 붙입니다. 없거나 오래되면 빈 문자열(브리핑은 그대로).
+    기본: 월요일 브리핑에만, 그리고 최근 9일 안에 만들어진 요약일 때만 붙입니다. 없거나 오래되면 빈 문자열(브리핑은 그대로).
     ONC_SHOW=always 면 요일과 상관없이 최신본을 붙이고, ONC_SHOW=off 면 붙이지 않습니다."""
     mode = (os.getenv("ONC_SHOW", "monday") or "monday").strip().lower()
     now = datetime.now(KST)
@@ -1220,7 +1220,7 @@ def onc_section_html() -> str:
             print("[항암 주간 요약] 데모 데이터라 붙이지 않습니다")
             return ""
         end = datetime.strptime(meta["end"], "%Y-%m-%d").replace(tzinfo=KST)
-        if (now - end).days > 6:
+        if (now - end).days > 9:
             print(f"[항암 주간 요약] 최신본({meta['end']})이 오래되어 이번에는 붙이지 않습니다")
             return ""
         with open("data/oncology/latest_section.html", encoding="utf-8") as f:
