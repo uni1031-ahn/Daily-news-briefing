@@ -56,7 +56,7 @@ PER_CATEGORY = int(os.getenv("PER_CATEGORY", "5") or "5")          # 카테고�
 SUMMARY_CHARS = int(os.getenv("SUMMARY_CHARS", "230") or "230")    # 요약문 최대 글자 수 (줄이면 메일이 촘촘해짐)
 ROW_PAD = int(os.getenv("ROW_PAD", "4") or "4")                    # 표 행의 위아래 여백(px). 작을수록 촘촘함
 RUN_INFO = {"note": "", "warn": False}     # 메일 상단에 표시할 수집 현황(2차 수집 모듈이 채움)
-BUILD = "v3.26-contra"                                             # 메일 맨 아래에 표시되는 버전 (새 코드 적용 확인용)
+BUILD = "v3.27-contra"                                             # 메일 맨 아래에 표시되는 버전 (새 코드 적용 확인용)
 
 SOURCES = {
     "보험": {
@@ -993,6 +993,63 @@ def ai_filter_scope_all(field: str, clusters) -> int:
     return len(drops)
 
 
+AI_MERGE = os.getenv("AI_MERGE", "1") != "0"      # 0이면 1차 '같은 사건 묶기'를 건너뜀(문제가 생기면 바로 끄는 용도)
+
+
+def ai_merge_same_event(field: str, clusters) -> int:
+    """1차 수집 이슈 중 같은 사건·같은 발표를 다룬 기사(제목이 달라 규칙으로 못 묶인 것)를 AI로 한 이슈로 묶는다.
+    clusters 목록을 직접 고친다(묶인 이슈는 목록에서 빠지고, 기사는 대표 이슈로 합쳐져 매체 수·요약 참고 본문이 늘어남).
+    키가 없거나 호출이 실패하거나 결과가 이상하면 아무것도 바꾸지 않는다. 반환: 합쳐서 줄어든 이슈 수."""
+    if not AI_MERGE or not (os.getenv("ANTHROPIC_API_KEY") or "").strip():
+        return 0
+    cand = [c for c in clusters if c.get("cat") != "제외" and c.get("articles")]
+    cand = sorted(cand, key=lambda c: (_base(c), _newest(c)), reverse=True)[:150]
+    if len(cand) < 8:
+        return 0
+    prompt = (f"당신은 {field} 뉴스 브리핑의 편집자입니다. 아래는 여러 신문사 기사 제목(과 소개문 앞부분)입니다. "
+              "같은 사건·같은 발표·같은 보도자료·같은 조사 결과를 다룬 기사끼리 묶으세요. 제목 표현이 달라도 같은 사건이면 같은 묶음입니다.\n"
+              "- 같은 회사나 같은 주제라도 서로 다른 사건(예: 실적 발표와 인사, 다른 날의 다른 발표)이면 묶지 마세요.\n"
+              "- 확실하지 않으면 묶지 마세요. 한 묶음은 최대 6건입니다. 묶을 것이 없으면 빈 배열입니다.\n\n기사:\n"
+              + "\n".join(_ai_line(i, c) for i, c in enumerate(cand, 1))
+              + '\n\n반드시 JSON 객체만 출력하세요. 형식: {"groups":[[번호,번호],[번호,번호,번호]]}')
+    res = parse_json_loose(claude_text(prompt, max_tokens=3000))
+    groups = res.get("groups") if isinstance(res, dict) else (res if isinstance(res, list) else None)
+    if not isinstance(groups, list):
+        print(f"[AI 묶음·{field}·1차] 결과를 읽지 못해 규칙 결과를 그대로 씁니다")
+        return 0
+    used, plan = set(), []
+    for g in groups:
+        idx = []
+        for x in g if isinstance(g, list) else []:
+            try:
+                v = int(x) - 1
+            except Exception:
+                continue
+            if 0 <= v < len(cand) and v not in used and v not in idx:
+                idx.append(v)
+        if 2 <= len(idx) <= 6:
+            used |= set(idx)
+            plan.append(sorted(idx))
+    if sum(len(g) - 1 for g in plan) > 0.3 * len(cand):
+        print(f"[AI 이상·{field}·1차] {len(cand)}건 중 {sum(len(g) - 1 for g in plan)}건을 합치라는 결과는 과도해 쓰지 않습니다")
+        return 0
+    removed = set()
+    for g in plan:
+        lead = cand[g[0]]                      # 후보는 순위순이므로 가장 앞선 이슈가 대표
+        for i in g[1:]:
+            o = cand[i]
+            lead["articles"] += o["articles"]
+            if o.get("inc_cat") and not lead.get("inc_cat"):
+                lead["inc_cat"] = o["inc_cat"]
+            removed.add(id(o))
+        lead["articles"] = sorted(lead["articles"], key=lambda a: not a.get("direct"))
+        lead.pop("score", None)
+        print(f"[AI 묶음·{field}·1차] {len(g)}건 → 1건: {lead['articles'][0]['title'][:40]}")
+    if removed:
+        clusters[:] = [c for c in clusters if id(c) not in removed]
+    return len(removed)
+
+
 def ai_curate_extra(field: str, pool, shown=()):
     """기타 매체 후보를 한 번에 판정: ① 이 분야 뉴스가 아닌 것 제외 ② 같은 사건을 다룬 기사 묶기.
     반환: (정리된 목록, 제외된 묶음 목록, 요약문구). 키가 없거나 실패하면 (원래 목록, [], '')."""
@@ -1632,6 +1689,7 @@ def main():
             ai_filter_scope_all(field, clusters)      # 보험: 섹션이 정해진 기사도 인보험 범위 밖이 분명하면 제외(은행 검사·금감원 인사 등)
             if args.sections:
                 continue
+            ai_merge_same_event(field, clusters)      # 1차: 제목이 달라도 같은 사건을 다룬 기사는 한 이슈로(매체 수가 늘어 순위도 반영됨)
             selected = select_by_category(clusters, field, PER_CATEGORY)
             chosen = [c for _, top in selected for c in top]
             chosen_ids |= {id(c) for c in chosen}
