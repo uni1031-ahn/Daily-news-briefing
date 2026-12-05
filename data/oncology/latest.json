@@ -1,505 +1,399 @@
 {
- "week": "2026-W48",
- "start": "2026-11-22",
- "end": "2026-11-29",
- "headline": "이번 주 항암 관련 414개 이슈 중 기타 155건, 허가·급여 78건, CAR-T·세포치료 62건 순으로 많았습니다.",
+ "week": "2026-W49",
+ "start": "2026-11-29",
+ "end": "2026-12-06",
+ "headline": "림카토주의 건강보험 적용, 론드셀과 티라브루티닙의 FDA 지정·승인, Umoja의 UB-VV500 1상 첫 투여 등 혈액암과 림프종 치료제 소식이 두드러졌습니다. 국내에서는 앱클론 AC101의 글로벌 허가 도전과 신라젠 SJ-650 협약 등 신약 개발 소식이 이어졌습니다.",
  "demo": false,
  "trend": {
-  "CAR-T": 66,
-  "ADC": 14,
-  "bispecific": 9,
-  "radioligand": 2,
-  "KRAS": 2,
-  "PD-1": 2,
+  "CAR-T": 81,
+  "ADC": 13,
+  "bispecific": 7,
+  "radioligand": 3,
+  "KRAS": 3,
+  "PD-1": 4,
   "HER2": 12,
   "TROP2": 0,
-  "in vivo CAR-T": 3,
+  "in vivo CAR-T": 8,
   "GLP-1": 1,
-  "TCE": 0,
-  "CDK4/6": 2,
-  "PROTAC": 1,
+  "TCE": 1,
+  "CDK4/6": 0,
+  "PROTAC": 0,
   "mRNA vaccine": 0
  },
  "top": [
   {
-   "id": 167,
-   "title": "대웅제약, 신장 독성 낮춘 차세대 표적항암제 ‘DWP216262’ 임상 1상 승인 받아 - 데일리포스트",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UZ053M0NPcUFCY05TZ3hnRllXTVdSVWRqcS12NnI2RmpzWXViRlZTLTljY1ROLTIzQi1iUjBZVWJ2bDhKc05wVGZ2UTJsaWpVNmNLTFZCTTFsQlhZVjN5Zmc2Nmc1c1hPTjBacDVsa9IBc0FVX3lxTFByYUVsMHNaZWlTT1ZJZU5DWHN3dmtDX3d0cm9PUWNaWElfd19jc0xCWGtyaDFkRnBjQUhad2JEYUtFRFRGd0UtQ1J4WW85Vk1ObFk3cVRQZzRDRUtYZ2ZpS2tMc18yWU1YSEJxTDFUaTVkU2s?oc=5",
-   "when": "2026-11-25T23:59:30+09:00",
-   "source": "데일리포스트",
+   "id": 433,
+   "title": "국산 혈액암 치료제 ‘림카토주’, 12월 1일부터 건강보험 적용 - https://www.ppss.kr/",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnQm9MaW11aGN2TllmUkF3dklfYVJKR2ktbnRNVGF4Mlg2OHhCVVR1eEF2OWZ6YnhsTUVpdkdod0toQk1ETms2ZVkwbV9Wa0VKRFZxWUJOSG5wdGF6d0w0VjZmbXA?oc=5",
+   "when": "2026-11-30T16:00:00+09:00",
+   "source": "https://www.ppss.kr/",
    "sources": [
-    "FETV",
-    "뉴스클레임",
-    "뉴스투데이",
-    "데일리포스트",
-    "매일일보",
-    "직썰",
-    "쿠키메디",
-    "한국의약통신"
-   ],
-   "snippet": "대웅제약, 신장 독성 낮춘 차세대 표적항암제 ‘DWP216262’ 임상 1상 승인 받아    데일리포스트",
-   "cat": "reg",
-   "breast": false,
-   "score": 18.94,
-   "lang": "ko",
-   "members": [
-    {
-     "title": "대웅제약, 신장 독성 낮춘 차세대 표적항암제 ‘DWP216262’ 임상 1상 승인 받아 - 데일리포스트",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UZ053M0NPcUFCY05TZ3hnRllXTVdSVWRqcS12NnI2RmpzWXViRlZTLTljY1ROLTIzQi1iUjBZVWJ2bDhKc05wVGZ2UTJsaWpVNmNLTFZCTTFsQlhZVjN5Zmc2Nmc1c1hPTjBacDVsa9IBc0FVX3lxTFByYUVsMHNaZWlTT1ZJZU5DWHN3dmtDX3d0cm9PUWNaWElfd19jc0xCWGtyaDFkRnBjQUhad2JEYUtFRFRGd0UtQ1J4WW85Vk1ObFk3cVRQZzRDRUtYZ2ZpS2tMc18yWU1YSEJxTDFUaTVkU2s?oc=5",
-     "source": "데일리포스트"
-    },
-    {
-     "title": "대웅제약, 차세대 표적항암제 ‘DWP216262’ 임상 1상 승인 - 직썰",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuVUUwNS1LRzE3NXBvZWxSaEg2aWcxQmotWDl5NkdzTjVEQ3A4S05pUEViTEcyd1BHUkdLWkdTWkY4VHVCcW1jZGQtT1VGT1NPODBSM0dQTmN2VWNtOUgzeXpLWFpINDVB0gFsQVVfeXFMUHE4aVJfM3FQLVhrN0tielZLS3p5RWc4emRvb3FudklEUXhwdG1fRWdsYWdNQ0pjVGJJS28yTkVvU1hYdEJiaXdKeFFuSnh3XzhnVDNtWVd3Y19teGhJVkc4YTM5T19TTFBheHVJ?oc=5",
-     "source": "직썰"
-    },
-    {
-     "title": "대웅제약, 차세대 표적항암제 ‘DWP216262’ 임상 1상 승인 - 뉴스투데이",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JanBBSmNrU0RqTkVUdHZhNHhoYU9SM0xxZXBOUldBT01HOHdCOG9EaXNWZWFvTVZOenFkcTVqcWR4bl9PV0d2QkdUUWtkelhIcjhsUjNBcjJXaU9VcFE?oc=5",
-     "source": "뉴스투데이"
-    },
-    {
-     "title": "대웅제약, 차세대 표적항암제 ‘DWP216262’ 임상 1상 승인…신장 독성 개선 가능성 주목 - 매일일보",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RM3QyOXpwdWswYlh3YWFYbXJuWnFTYTZ4dEZBTHdlRTFQZWlPeU5qRVhrbW1DMXFhdG5WSEJ5QUJOY0JLVXlESFl3MjduSkx3SUx2YXpVS2Y2Z1QxM2hzM2RXMzc?oc=5",
-     "source": "매일일보"
-    },
-    {
-     "title": "대웅제약, 차세대 표적항암제 ‘DWP216262’ 임상 1상 진입 - 쿠키메디",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45RmU0ckZGNU82SkxKS1FiMVNBck9nTDNkY2lVVmp0MVgzeVVzZFVZd3R5TTRpWDlHZG52UDdxbW5JMVBUZTlKNVdkblE2YVk5cGhzUWJYT2RYYlR2ckt2bVkwRQ?oc=5",
-     "source": "쿠키메디"
-    }
-   ]
-  },
-  {
-   "id": 192,
-   "title": "대웅제약, TEAD 표적항암제 후보물질 ‘DWP216262’ 국내 임상1상 승인 - 더바이오",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UQnVwTkd0dGdqM2pXRkZlTk53OC1FUFA0QXYzcU5XTzFtekZqcnR2VFA2Nnp6aXVDbFY3aDBKLVlsMDd2bUwzQ1ZpdlJzUUZ6cWhON3pYZk03VlRleTNYYjhTZE0wZzdlaE9fcdIBcEFVX3lxTE84RnlWY21QLWdXVUwwMzZXc3lYQWkxX1FPQWdNYnd6SVp3T3h0LUt0NmFWVTdFb3VRdXUzRV9KdkNtTHZDREVTWWhlRV9JSmlkWEE3RlY0RmpONy11d0YwZFNyMDhJZWgxZXZGNmFlakc?oc=5",
-   "when": "2026-11-25T16:48:32+09:00",
-   "source": "더바이오",
-   "sources": [
-    "더바이오",
-    "메디컬투데이",
-    "비즈월드",
-    "스마트비즈",
-    "아이뉴스24",
-    "히트뉴스"
-   ],
-   "snippet": "대웅제약, TEAD 표적항암제 후보물질 ‘DWP216262’ 국내 임상1상 승인    더바이오",
-   "cat": "reg",
-   "breast": false,
-   "score": 14.84,
-   "lang": "ko",
-   "members": [
-    {
-     "title": "대웅제약, TEAD 표적항암제 후보물질 ‘DWP216262’ 국내 임상1상 승인 - 더바이오",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UQnVwTkd0dGdqM2pXRkZlTk53OC1FUFA0QXYzcU5XTzFtekZqcnR2VFA2Nnp6aXVDbFY3aDBKLVlsMDd2bUwzQ1ZpdlJzUUZ6cWhON3pYZk03VlRleTNYYjhTZE0wZzdlaE9fcdIBcEFVX3lxTE84RnlWY21QLWdXVUwwMzZXc3lYQWkxX1FPQWdNYnd6SVp3T3h0LUt0NmFWVTdFb3VRdXUzRV9KdkNtTHZDREVTWWhlRV9JSmlkWEE3RlY0RmpONy11d0YwZFNyMDhJZWgxZXZGNmFlakc?oc=5",
-     "source": "더바이오"
-    },
-    {
-     "title": "대웅제약, 항암 신약 후보 'DWP216262' 국내 임상 1상 승인 - 아이뉴스24",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YaERBcXdzQlcyYUl0RWxnZzRYSVUzaVJhZE5kWGtMWjFzSmVReUtTX3k3OU1VcmFJR3B3X1NOOHJpcHVVQ2NR?oc=5",
-     "source": "아이뉴스24"
-    },
-    {
-     "title": "대웅제약, TEAD 선택적 항암제 ‘DWP216262’ 임상 1상 승인 - 메디컬투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jYWhNRnJtYXI0bjJQdXlMTU9xb3ZVNnExU3ZaX01oaEhtTy1tZ2lEVEJNc3BKX2ExTmQzVDdhbWllSmhfVVZ1dGtKbElROGVjQmFCMTNTRExlbmhfaWQ0LWtaWHNtMUtwWUFjTg?oc=5",
-     "source": "메디컬투데이"
-    },
-    {
-     "title": "대웅제약, TEAD 선택적 항암제 ‘DWP216262’ 임상 1상 승인 - 메디컬투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jYWhNRnJtYXI0bjJQdXlMTU9xb3ZVNnExU3ZaX01oaEhtTy1tZ2lEVEJNc3BKX2ExTmQzVDdhbWllSmhfVVZ1dGtKbElROGVjQmFCMTNTRExlbmhfaWQ0LWtaWHNtMUtwWUFjTg?oc=5",
-     "source": "메디컬투데이"
-    },
-    {
-     "title": "대웅제약, TEAD 선택적 항암제 ‘DWP216262’ 임상 1상 승인 - 메디컬투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jYWhNRnJtYXI0bjJQdXlMTU9xb3ZVNnExU3ZaX01oaEhtTy1tZ2lEVEJNc3BKX2ExTmQzVDdhbWllSmhfVVZ1dGtKbElROGVjQmFCMTNTRExlbmhfaWQ0LWtaWHNtMUtwWUFjTg?oc=5",
-     "source": "메디컬투데이"
-    }
-   ]
-  },
-  {
-   "id": 124,
-   "title": "'입랜스', HR+/HER2+ 진행성·전이성 유방암으로 적응증 확대 - 약업신문",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YN09DWXZlb2d4TjYzYktTYUpoTmdONVM3QXloTzJVRWtuUW5Wb0I4OHNJMlZIbTluYUJFSEQzNzhRa2o2ZFpxTmtObnR5RnRsWm11NW96TGRzME9SUFJFR0Qzdmt4LVgzcTZPeHhneldteXRzMEpZ?oc=5",
-   "when": "2026-11-26T09:48:00+09:00",
-   "source": "약업신문",
-   "sources": [
-    "보건신문",
-    "안티에이징뉴스",
-    "약업신문",
-    "팍스메디컬뉴스",
-    "팜뉴스",
-    "헬스오"
-   ],
-   "snippet": "'입랜스', HR+/HER2+ 진행성·전이성 유방암으로 적응증 확대    약업신문",
-   "cat": "targeted",
-   "breast": true,
-   "score": 13.07,
-   "lang": "ko",
-   "members": [
-    {
-     "title": "'입랜스', HR+/HER2+ 진행성·전이성 유방암으로 적응증 확대 - 약업신문",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YN09DWXZlb2d4TjYzYktTYUpoTmdONVM3QXloTzJVRWtuUW5Wb0I4OHNJMlZIbTluYUJFSEQzNzhRa2o2ZFpxTmtObnR5RnRsWm11NW96TGRzME9SUFJFR0Qzdmt4LVgzcTZPeHhneldteXRzMEpZ?oc=5",
-     "source": "약업신문"
-    },
-    {
-     "title": "화이자 ‘입랜스’, HR+/HER2+ 진행성·전이성 유방암 치료 적응증 확대 - 팍스메디컬뉴스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FUkNrQ05pcHQ4aVMtOGhuQnlGX3JNQV9FVWFtSGZmdUt5UFF3SXNTalNPYmFhUDQza2E4dFczMG1vTEREZE9UcHZPd01wcmRuOERXTUxOVllCTDFlWVZGeFRqZUlOT2VfcTQyb2U0OEQ?oc=5",
-     "source": "팍스메디컬뉴스"
-    },
-    {
-     "title": "한국화이자 '입랜스', HR+/HER2+ 전이성 유방암 적응증 확대 - 보건신문",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zM01pS2pacEpiVXE2TE1FTTNTelE5eU9JZDc3NW80NmNvREw2ckdhSXBZWFVfdXR0eHlTMzU1SE9RY2pNTFhPakxVME9TUmlqRkppQ21qSC1CLVBfMVlHdGJYMlM?oc=5",
-     "source": "보건신문"
-    },
-    {
-     "title": "화이자 ‘입랜스’, HR+/HER2+ 진행성 유방암으로 적응증 확대 - 안티에이징뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlMnRQWjRCVmlRbnQyTlRhbDJKODNQREpjdDg3TldyaUptb0xFSkYxR3NrRzE3b2hJbGhYazVzTndQdmJ4OVlpcjB2eUw3YVE4azVsNFZsWG0?oc=5",
-     "source": "안티에이징뉴스"
-    },
-    {
-     "title": "한국화이자제약 입랜스, HR+/HER2+ 국소 진행성·전이성 유방암 적응증 확대 - 팜뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tbVNickhUdUJMOEkxRkZqVDJfb0lyeF9QWjNzWnNKM3ZHSExpSzE3eTN2WVVUNm94eFc4WUJvalh1bm5kT2ZrTVhPVTVaNkl6X3ZEX3AzdVdLcFBCZTU0VW5HTTFoOGhHdktvYQ?oc=5",
-     "source": "팜뉴스"
-    }
-   ]
-  },
-  {
-   "id": 185,
-   "title": "대웅제약, ﻿차세대 표적항암제 임상 1상 진입 - 포인트데일리",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UeTdJTlBDd3lidnl1Y1A0bGtnV184dlVVcG9wNDVkSnBnbTdKSFBoNXVHV0o4U1R2RG13eTdkLUNESmFrNDk1aFJwYTYyX1VIdU4wMzBoYVh1T1dXU09fZEpreVJiNTBiTWQ4RjFtNGXSAXRBVV95cUxPVVV1aUZrX2FuSkk0R3VNM3JrbTBBTWZDZFo3al9tOGg3Z1lnd0pfc0ZLSUFRV1pFT3lpSlk1bXlQcEY1dmUxMmpZQ2hMU1BxZ2prYXFiS0YzZUlyUGR2UmN4Z242Q2V2cng0Q1JqSFZUajVfQw?oc=5",
-   "when": "2026-11-25T17:43:22+09:00",
-   "source": "포인트데일리",
-   "sources": [
-    "ER 이코노믹리뷰",
-    "더구루",
-    "산경투데이",
+    "Dosya Haber",
+    "MTN 머니투데이방송",
+    "SBS Biz",
+    "https://www.ppss.kr/",
     "연합뉴스",
-    "의학신문",
-    "포인트데일리"
-   ],
-   "snippet": "대웅제약, ﻿차세대 표적항암제 임상 1상 진입    포인트데일리",
-   "cat": "targeted",
-   "breast": false,
-   "score": 12.85,
-   "lang": "ko",
-   "members": [
-    {
-     "title": "대웅제약, ﻿차세대 표적항암제 임상 1상 진입 - 포인트데일리",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UeTdJTlBDd3lidnl1Y1A0bGtnV184dlVVcG9wNDVkSnBnbTdKSFBoNXVHV0o4U1R2RG13eTdkLUNESmFrNDk1aFJwYTYyX1VIdU4wMzBoYVh1T1dXU09fZEpreVJiNTBiTWQ4RjFtNGXSAXRBVV95cUxPVVV1aUZrX2FuSkk0R3VNM3JrbTBBTWZDZFo3al9tOGg3Z1lnd0pfc0ZLSUFRV1pFT3lpSlk1bXlQcEY1dmUxMmpZQ2hMU1BxZ2prYXFiS0YzZUlyUGR2UmN4Z242Q2V2cng0Q1JqSFZUajVfQw?oc=5",
-     "source": "포인트데일리"
-    },
-    {
-     "title": "대웅제약, 차세대 표적항암 후보물질 임상 진입 - ER 이코노믹리뷰",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oYXE2aVZPY1AxeFdCQUJYWnFwc05WUm5zZFpaOUJNMG5lRWFGbEVXc1FwcEJzTHZzdnRyUjNFRDhpOGVnNnBxUExxLWRKV1Z4dDVtTkFSRDlLRVpBNm1PS3BtV3V5V0FYa2dBeA?oc=5",
-     "source": "ER 이코노믹리뷰"
-    },
-    {
-     "title": "대웅제약, 차세대 표적항암제 ‘DWP216262’ 1상 진입 - 의학신문",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oQ0lVVUtMRDBWN0t4Vnpjam9LM2VUdFFmN3NqRmV3VW1kcHFhMGhOVjYyUXZlZjlZckJSeU8yR3lfbGNfMTNmcWoxeTlEbGREUDJ1cFQwTE5vbDFSMC1jOHdIZ19CcVRneWc?oc=5",
-     "source": "의학신문"
-    },
-    {
-     "title": "대웅제약, 차세대 표적항암제 개발 속도…임상 1상 돌입 - 산경투데이",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLZGZ4ZHNkR3JfZlA2ZWFLdi1Pdl84Ylczd1JJY0ZQR2YtaW1LeWZPdDVVbG5XbS1mX1I3dWgxRG1FbXBKdE9ENzJhZUNHUkFtbWdweVFvaGVLQVlENXI5TWI4TU8xblFDYi1qRW51WknSAXRBVV95cUxNaVl4dk92dlJhWWd1eXJuN0V6WnBGbVl4ajRiOVVYNWhhd3QtUnN2RjIzbE4xTlpvNVdZMF9MQlNNenNfN0dvSU8waVd2M1VxaW9BN25feEM5alBCSy1naHVRajN1b2RoMzdpXzdqeVhzeTBnUQ?oc=5",
-     "source": "산경투데이"
-    },
-    {
-     "title": "대웅제약, 차세대 표적항암제 개발 속도…임상 1상 돌입 - 산경투데이",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLZGZ4ZHNkR3JfZlA2ZWFLdi1Pdl84Ylczd1JJY0ZQR2YtaW1LeWZPdDVVbG5XbS1mX1I3dWgxRG1FbXBKdE9ENzJhZUNHUkFtbWdweVFvaGVLQVlENXI5TWI4TU8xblFDYi1qRW51WknSAXRBVV95cUxNaVl4dk92dlJhWWd1eXJuN0V6WnBGbVl4ajRiOVVYNWhhd3QtUnN2RjIzbE4xTlpvNVdZMF9MQlNNenNfN0dvSU8waVd2M1VxaW9BN25feEM5alBCSy1naHVRajN1b2RoMzdpXzdqeVhzeTBnUQ?oc=5",
-     "source": "산경투데이"
-    }
-   ]
-  },
-  {
-   "id": 194,
-   "title": "대웅제약, 차세대 표적항암제 ‘DWP216262’ 1상 IND 승인 - 청년의사",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0emdhYzJ6VHUwZDlQRDJtaXVTdEVOMEEtUjV2QWdmN0RpLWdNRDVIcVd4SnNEM1NFMW9jUlpULUtCdjBlSHBpcm9odWdUWU14Rnk0bmpiSndaX0xaTGowUzFOYmpFS2VaQnNZdVV1Z9IBc0FVX3lxTE5KRzFWbEVUZFdiZTNUdmdERF9RWWVCUFVuSGhENmI5UmNmQ3lhMmhxSW0tdm5hZFg2UG1ZQUJnY0JLTU9wN3J4V3VxQTdqdU15MjQwWVlYX2RUU1JUdzBmUm9kMVY1eHBEZnFyYUhJQXBHNHc?oc=5",
-   "when": "2026-11-25T16:20:49+09:00",
-   "source": "청년의사",
-   "sources": [
-    "MEDI:GATE NEWS",
-    "뉴스락",
-    "뉴시스",
-    "이투데이",
+    "전자신문",
     "청년의사"
    ],
-   "snippet": "대웅제약, 차세대 표적항암제 ‘DWP216262’ 1상 IND 승인    청년의사",
+   "snippet": "국산 혈액암 치료제 ‘림카토주’, 12월 1일부터 건강보험 적용    https://www.ppss.kr/",
    "cat": "reg",
    "breast": false,
-   "score": 12.83,
+   "score": 14.15,
    "lang": "ko",
    "members": [
     {
-     "title": "대웅제약, 차세대 표적항암제 ‘DWP216262’ 1상 IND 승인 - 청년의사",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0emdhYzJ6VHUwZDlQRDJtaXVTdEVOMEEtUjV2QWdmN0RpLWdNRDVIcVd4SnNEM1NFMW9jUlpULUtCdjBlSHBpcm9odWdUWU14Rnk0bmpiSndaX0xaTGowUzFOYmpFS2VaQnNZdVV1Z9IBc0FVX3lxTE5KRzFWbEVUZFdiZTNUdmdERF9RWWVCUFVuSGhENmI5UmNmQ3lhMmhxSW0tdm5hZFg2UG1ZQUJnY0JLTU9wN3J4V3VxQTdqdU15MjQwWVlYX2RUU1JUdzBmUm9kMVY1eHBEZnFyYUhJQXBHNHc?oc=5",
+     "title": "국산 혈액암 치료제 ‘림카토주’, 12월 1일부터 건강보험 적용 - https://www.ppss.kr/",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnQm9MaW11aGN2TllmUkF3dklfYVJKR2ktbnRNVGF4Mlg2OHhCVVR1eEF2OWZ6YnhsTUVpdkdod0toQk1ETms2ZVkwbV9Wa0VKRFZxWUJOSG5wdGF6d0w0VjZmbXA?oc=5",
+     "source": "https://www.ppss.kr/"
+    },
+    {
+     "title": "국산 CAR-T 혈액암 치료제 '림카토주' 내일부터 건보 적용 - SBS Biz",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGaEdqQ19KSmNFcFIwX0RPMVo0dDVsOE13NkhVamVxSzBFZWFqTy00ZjFuUzBUVXhQN3hTZlVtb3BnRVUxcWVuc28tQjFmenhOcVVB0gFYQVVfeXFMTzhCUHU2Z1ZMMS14ME52ZkY4TmdLYlYxbEw0UGUwa0ttZk1NVmtiN0dVaGRUVF85VEZCSEZ6ekVJeGVZbWVqbG9rNUo2UjVYV3dFRFlJZWREVA?oc=5",
+     "source": "SBS Biz"
+    },
+    {
+     "title": "국산 혈액암 치료제 '림카토주' 건강보험 적용 - MTN 머니투데이방송",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04LVBicTZjcUU1cGdhOGZpRi1MLTVSdEtvN2lfRmdKNUpvb1NKRXJrclF0cjBMbEFQaGJhUkgtVF8tbmVZMHIyc1JUbWEwQnJSMVFyTndQZmlKTFVQZHBj?oc=5",
+     "source": "MTN 머니투데이방송"
+    },
+    {
+     "title": "국산 CAR-T 치료제 ‘림카토주’ 12월부터 건보 적용 - 청년의사",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HYkE0Tl9TNTN3RUoxUUEzWjlVUXZIQThkNFEtVmhoN3FhMnIzNjRHQjVXWlAwdm1XUVRjSFJvLTYxclBpT0xZOURyWXNmRFFhSDIwY2tkS0dacHhGWnlYSloydk9zSnYtcjFlLWl1NNIBc0FVX3lxTE9QUWhVMXhqVjJsSUMzNWRsZ1FiRFJmLTA1Y2dmRlRDeDRxVVZJMFlJZ29CYmN6YkRWM3d3UEZZSmRzTlVPU2tnQmFNZlVlZnpMNS00OVl4Vl8tSHhKS1ZPa0ZmcmZvTkw2ZzhBZlVZWGlDNGs?oc=5",
      "source": "청년의사"
     },
     {
-     "title": "대웅제약, 차세대 표적항암제 ‘DWP216262’ 1상 IND 승인 - 청년의사",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0emdhYzJ6VHUwZDlQRDJtaXVTdEVOMEEtUjV2QWdmN0RpLWdNRDVIcVd4SnNEM1NFMW9jUlpULUtCdjBlSHBpcm9odWdUWU14Rnk0bmpiSndaX0xaTGowUzFOYmpFS2VaQnNZdVV1Z9IBc0FVX3lxTE5KRzFWbEVUZFdiZTNUdmdERF9RWWVCUFVuSGhENmI5UmNmQ3lhMmhxSW0tdm5hZFg2UG1ZQUJnY0JLTU9wN3J4V3VxQTdqdU15MjQwWVlYX2RUU1JUdzBmUm9kMVY1eHBEZnFyYUhJQXBHNHc?oc=5",
-     "source": "청년의사"
-    },
-    {
-     "title": "대웅제약, 표적항암제 'DWP216262' 임상 1상 IND 승인 - MEDI:GATE NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1Tk52NDJ6UW1SM0dKTDFTbnZNNjhnTXEwQmJHaGg0UDg5U3k5aDhjQzhqZWFIaldvVm1aMHBwS3p5N2ZGbDJVazVGdTlyaDQyaE0yYg?oc=5",
-     "source": "MEDI:GATE NEWS"
-    },
-    {
-     "title": "대웅제약, 표적항암제 ‘DWP216262’ 임상 1상 계획 승인 - 뉴스락",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMamFzN3ByM0FGNi1CeEl0WjJqVVc3WFN1bEZGTkEyZ1hMdV83ek91MUw3cDNkV2d3aWs4aXVMUFQ2Rl9NSnRmUkdiYXR5Nk4zSFpiQjZPUC1nRW4wdHRQNnpJTWJzRXpTU0FlWQ?oc=5",
-     "source": "뉴스락"
-    },
-    {
-     "title": "대웅제약, 표적항암제 ‘DWP216262’ 임상 1상 계획 승인 - 뉴스락",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMamFzN3ByM0FGNi1CeEl0WjJqVVc3WFN1bEZGTkEyZ1hMdV83ek91MUw3cDNkV2d3aWs4aXVMUFQ2Rl9NSnRmUkdiYXR5Nk4zSFpiQjZPUC1nRW4wdHRQNnpJTWJzRXpTU0FlWQ?oc=5",
-     "source": "뉴스락"
+     "title": "국내 개발 혈액암 치료제 '림카토주' 내일부터 건강보험 적용 - 연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fWFpVWVYtNktvWm9tTl9QVDRtR1VMSWp1aGxZNVlKRU02RnIxOUZuWDBQTmJ6N215TWN0QVhLM25hWThDazZscDNwUEpsUUVwcGdOUkF1aXhCLU3SAWBBVV95cUxQVzNWZk5OQUZzN0d3YXp4XzQ4ek9UTDNuUEVIYUNCWGliSVVhempGbUZjdnhoaUs5RWl4UjQxZU80TzBISnJ0Wng3dUZ4dm9jVkU4QXBMM3g5dEl6UHZOQnc?oc=5",
+     "source": "연합뉴스"
     }
-   ]
+   ],
+   "title_ko": "국산 혈액암 치료제 ‘림카토주’, 12월 1일부터 건강보험 적용",
+   "summary": "국산 혈액암 치료제 림카토주가 12월 1일부터 건강보험 적용을 받는다고 보도되었습니다."
   },
   {
-   "id": 129,
-   "title": "\"계열 내 최고 신약 도전\" 대웅제약, 표적항암제 임상 1상 진입 - 인사이트",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ra3dHTkFPcnhGZUw3b1I5ejZDUzZoZUs4NnBHS0l4SktjR3lYeVh4WlJraFRfU0g4eDlQVzNITnZmdUlKc0JLYjJWN3dMZw?oc=5",
-   "when": "2026-11-26T09:02:37+09:00",
-   "source": "인사이트",
+   "id": 155,
+   "title": "Ronde-Cel Receives FDA Breakthrough Therapy Designation for R/R LBCL - CancerNetwork",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNU1qVGFyLUs4M3M1S1FMaGsxYzRwRnBZYlg1WDhRQ21fbWpSRG9CemhOQ1h0RkxsZXU3clFZS2VvYmhGVzJBYjAzLTU3UEViUjVGMDJsQ0owWXluTUR2MmRrc0JQc0lFdXNrb05jbTFmZkhQMEx2cTRiQm1pYk4yaGthUkZxVGpWZDZBNzlEdWZZTG03bFZ6SDEtVEdFSGhpWEhuQkpR?oc=5",
+   "when": "2026-12-04T01:08:45+09:00",
+   "source": "CancerNetwork",
    "sources": [
-    "Chosunbiz",
-    "내외뉴스통신",
-    "의협신문",
-    "인사이트",
-    "중앙이코노미뉴스"
+    "CancerNetwork",
+    "Lymphoma Hub",
+    "Targeted Oncology"
    ],
-   "snippet": "\"계열 내 최고 신약 도전\" 대웅제약, 표적항암제 임상 1상 진입    인사이트",
-   "cat": "targeted",
+   "snippet": "Ronde-Cel Receives FDA Breakthrough Therapy Designation for R/R LBCL    CancerNetwork",
+   "cat": "cart",
    "breast": false,
-   "score": 11.06,
-   "lang": "ko",
-   "members": [
-    {
-     "title": "\"계열 내 최고 신약 도전\" 대웅제약, 표적항암제 임상 1상 진입 - 인사이트",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ra3dHTkFPcnhGZUw3b1I5ejZDUzZoZUs4NnBHS0l4SktjR3lYeVh4WlJraFRfU0g4eDlQVzNITnZmdUlKc0JLYjJWN3dMZw?oc=5",
-     "source": "인사이트"
-    },
-    {
-     "title": "\"계열 내 최고 신약 도전\" 대웅제약, 표적항암제 임상 1상 진입 - 인사이트",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ra3dHTkFPcnhGZUw3b1I5ejZDUzZoZUs4NnBHS0l4SktjR3lYeVh4WlJraFRfU0g4eDlQVzNITnZmdUlKc0JLYjJWN3dMZw?oc=5",
-     "source": "인사이트"
-    },
-    {
-     "title": "대웅제약, 표적항암제 임상 1상 진입...\"계열 내 최고 신약 도전\" - 의협신문",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE90QnJCbTJSTlBESTM5MWU4RmRMYWlBdlJ2Vm5JSy0yZTdDWGhtUC1TM1FfWUNlZTh5bUpfdjM5R0ZXMDZKekY2d1pUUWh4SGVCaEhiQVRDTkdKLUFlSTU5S2pzUU9PQTRCVUliTm0xcmxUZw?oc=5",
-     "source": "의협신문"
-    },
-    {
-     "title": "대웅제약, 표적항암제 임상 1상 진입...\"계열 내 최고 신약 도전\" - 의협신문",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE90QnJCbTJSTlBESTM5MWU4RmRMYWlBdlJ2Vm5JSy0yZTdDWGhtUC1TM1FfWUNlZTh5bUpfdjM5R0ZXMDZKekY2d1pUUWh4SGVCaEhiQVRDTkdKLUFlSTU5S2pzUU9PQTRCVUliTm0xcmxUZw?oc=5",
-     "source": "의협신문"
-    },
-    {
-     "title": "대웅제약, 신장 독성 위험 줄인 차세대 표적항암제 ‘DWP216262’ 임상 1상 진입… 계열 내 최고 신약 도전 - 내외뉴스통신",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6NGlpUWg5RFJXSmJ6WU04RFkybWVtQ1B2Z0dHLXQzTl8zcUlfOHpQREpVX3QwWThxd3pFRjJCYm13ME1XcG01Rmw3ekNvUVRIVlFkbW5CSHJGWG1QVTFqUU9FUVVGLWphZkdCOdIBcEFVX3lxTE82dkd6ZHltYkphR2xobU5SanBHcFF3NF8zUlhsTlJJbXF0dmtrRmxMQUwzRFRNMUFvTy1PNHRwdmlKcXJhS0VUU2pvX21tMUN5U2hvYldEVlZ0a2lLZGpKa0xOZHFnNjRRNDVKdXJEQWU?oc=5",
-     "source": "내외뉴스통신"
-    }
-   ]
-  },
-  {
-   "id": 296,
-   "title": "FDA Approves Giredestrant for ER+/HER2–, Stage I-III Breast Cancer - OncLive",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDQ3c1AwNDRwa3JCVW5yNXY2OGZ5V0cwdFFQcTdQWnpnM0FPa1hUSXRyai1URG5nU0xKb29lS3AtTXBuNjFHUk1fa2dyNkpsR0NxMF83cDVfenhlSkVsUVIzQjNEc2FMTFF2Wkpya3Vwa0dCU216dUpPb3RVd01VVHJHNm0wTEZCLTIzVkhMTlZKX01BcnpN?oc=5",
-   "when": "2026-11-24T06:59:03+09:00",
-   "source": "OncLive",
-   "sources": [
-    "OncLive",
-    "Oncology Nursing News",
-    "Targeted Onc"
-   ],
-   "snippet": "FDA Approves Giredestrant for ER+/HER2–, Stage I-III Breast Cancer    OncLive",
-   "cat": "reg",
-   "breast": true,
-   "score": 8.37,
+   "score": 9.28,
    "lang": "en",
    "members": [
     {
-     "title": "FDA Approves Giredestrant for ER+/HER2–, Stage I-III Breast Cancer - OncLive",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDQ3c1AwNDRwa3JCVW5yNXY2OGZ5V0cwdFFQcTdQWnpnM0FPa1hUSXRyai1URG5nU0xKb29lS3AtTXBuNjFHUk1fa2dyNkpsR0NxMF83cDVfenhlSkVsUVIzQjNEc2FMTFF2Wkpya3Vwa0dCU216dUpPb3RVd01VVHJHNm0wTEZCLTIzVkhMTlZKX01BcnpN?oc=5",
-     "source": "OncLive"
+     "title": "Ronde-Cel Receives FDA Breakthrough Therapy Designation for R/R LBCL - CancerNetwork",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNU1qVGFyLUs4M3M1S1FMaGsxYzRwRnBZYlg1WDhRQ21fbWpSRG9CemhOQ1h0RkxsZXU3clFZS2VvYmhGVzJBYjAzLTU3UEViUjVGMDJsQ0owWXluTUR2MmRrc0JQc0lFdXNrb05jbTFmZkhQMEx2cTRiQm1pYk4yaGthUkZxVGpWZDZBNzlEdWZZTG03bFZ6SDEtVEdFSGhpWEhuQkpR?oc=5",
+     "source": "CancerNetwork"
     },
     {
-     "title": "FDA Approves Adjuvant Giredestrant for Early ER+/HER2– Breast Cancer - Oncology Nursing News",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbkRzSTNjdllrY3JVZk5hQlA4RlphTTVVc08yMXVFMUZ1S3NBVTJyMTVXc1NNdU02TjhMRS1aV0VDUXItdGN5MVRNd3NORTNtS1VUeXBYT1B1bW81bFpDVVhhRmR5TDUyc3E2U1FvV29aSVgxWVB6VWdCUVByS2thY3FWS1U0OXRiclZnemh1TDFETk9sSElld2o4SVo0OXBWdEtYOQ?oc=5",
-     "source": "Oncology Nursing News"
+     "title": "Ronde-Cel Receives FDA Breakthrough Therapy Designation for R/R LBCL - CancerNetwork",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNU1qVGFyLUs4M3M1S1FMaGsxYzRwRnBZYlg1WDhRQ21fbWpSRG9CemhOQ1h0RkxsZXU3clFZS2VvYmhGVzJBYjAzLTU3UEViUjVGMDJsQ0owWXluTUR2MmRrc0JQc0lFdXNrb05jbTFmZkhQMEx2cTRiQm1pYk4yaGthUkZxVGpWZDZBNzlEdWZZTG03bFZ6SDEtVEdFSGhpWEhuQkpR?oc=5",
+     "source": "CancerNetwork"
     },
     {
-     "title": "FDA Approves Giredestrant in ER+/HER2– Breast Cancer - Targeted Onc",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSzZia0hVUlNJcE5sejVaX2gwUEh0OFFMenNyWV9FYVBNNlZDQzBjS2Zsb1JWSnUwa1k5c1BWUU1XRlNWVGVBWFJxWFRtQjlhY0JUQ1FNWk5vMFpfV2cwTFZHTWhLamt0OUN3MUFpLW5EUDFYYjlMWEpZUHEyTGpPcmZSYUZaMHROak1v?oc=5",
-     "source": "Targeted Onc"
+     "title": "FDA grants breakthrough therapy designation to ronde-cel for R/R LBCL - Lymphoma Hub",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVnNLcEtoLS1GM1ZUZ0IzRVljRnlLelNyXzhZbk9pOGFUcnkxQjZpbVFBQWlNMFdVbE5ySWJrWWtIampiMGJrZkVES2JvWG9GT2xIMGlMUEctdU9WMjM0TDlHVVp2dXZ6UTJWX1hLSnhMYTJHSFRiZlFtUmduTUtrT0xnRGhrbElRLXhiYTdWakxJa2dVVkR0UE1sR1A4SmRrN0x0dFJIaldiUFREb0JNdWZR?oc=5",
+     "source": "Lymphoma Hub"
+    },
+    {
+     "title": "FDA Grants Breakthrough Therapy Designation to Ronde-Cel in R/R LBCL - Targeted Oncology",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDhmNXdEQkJ1d2lyUzFxZ2U4TTdmVEc1TVFBMlFnUnM3WTA4OUNtR3RlV3hfX0gwa0ZsRHMta2NUYjkyNU51dUxFQnBvQms5TVRkOHF6MlJON21HSUhERlctWXpsOHNIcUpOY1pNSzFNcXRETUJPeWYwX19FSVE4NG1wUlR3ZXB6c1ZwanZR?oc=5",
+     "source": "Targeted Oncology"
     }
-   ]
+   ],
+   "title_ko": "론드셀, 재발·불응성 대B세포림프종 대상 FDA 혁신치료제 지정",
+   "summary": "론드셀(Ronde-Cel)이 재발·불응성 LBCL 치료를 위해 FDA로부터 혁신치료제(Breakthrough Therapy) 지정을 받았습니다."
   },
   {
-   "id": 360,
-   "title": "[AI신약브리핑] 2026년 11월 3째 주 AI 신약개발 동향 : 아이소모픽 랩스 50억 달러 시리즈 C·MSD 항암 협력, 리커전 REC-4881 FDA 3상 설계 합의, 임상 환자 모집 병목 - 한국데이터경제신문",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95bGN5SVRFdnoyMGo1VmJPZV9vRF9zNDRBWGdpall5d1J6Z0xmVTN0WmVDNEVkNGMzU2VZb0NlS0Z0NngwZS1uZzkzTXRoXzZac0l3T0xTeXN5cjl2cC1iOElLUEx5VGZ0dTVkZzRqZnjSAXRBVV95cUxOc1E5TXFmYnNGQl9GX1l6QjFiOFJXY2pLX3ZJTUVWeGduMWl0RUxWSDc2cDk1QnJfUVBBN05nTGxuUmktTklqMkF1SUIyYzZhSVg4Q01pSHVnanBPWkluaW1VSmtkTnc0VU1NQjlyOHFkQ0o1cw?oc=5",
-   "when": "2026-11-23T06:00:00+09:00",
-   "source": "한국데이터경제신문",
+   "id": 68,
+   "title": "국립암센터, 희귀·난치암 대사 표적 항암 임상 본격화 - 메디칼타임즈",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZM19YVjluREZOaldaU09uSEZMaWlPQ0ZfWGlYcjR1Z0MyNFBHYW5SZzdONExyQVJRazRjdmdlZFFoRmR0SkMxNERaNC1EdXFSSmhHRFpOQU1KQ1NxLUpvODdRTFZiME1KandQZ2l1WlBKMkU?oc=5",
+   "when": "2026-12-04T22:54:02+09:00",
+   "source": "메디칼타임즈",
    "sources": [
-    "한국데이터경제신문"
+    "메디칼업저버",
+    "메디칼타임즈",
+    "헬스미디어뉴스"
    ],
-   "snippet": "[AI신약브리핑] 2026년 11월 3째 주 AI 신약개발 동향 : 아이소모픽 랩스 50억 달러 시리즈 C·MSD 항암 협력, 리커전 REC-4881 FDA 3상 설계 합의, 임상 환자 모집 병목    한국데이터경제신문",
-   "cat": "reg",
+   "snippet": "국립암센터, 희귀·난치암 대사 표적 항암 임상 본격화    메디칼타임즈",
+   "cat": "targeted",
    "breast": false,
-   "score": 7.02,
+   "score": 7.58,
    "lang": "ko",
    "members": [
     {
-     "title": "[AI신약브리핑] 2026년 11월 3째 주 AI 신약개발 동향 : 아이소모픽 랩스 50억 달러 시리즈 C·MSD 항암 협력, 리커전 REC-4881 FDA 3상 설계 합의, 임상 환자 모집 병목 - 한국데이터경제신문",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95bGN5SVRFdnoyMGo1VmJPZV9vRF9zNDRBWGdpall5d1J6Z0xmVTN0WmVDNEVkNGMzU2VZb0NlS0Z0NngwZS1uZzkzTXRoXzZac0l3T0xTeXN5cjl2cC1iOElLUEx5VGZ0dTVkZzRqZnjSAXRBVV95cUxOc1E5TXFmYnNGQl9GX1l6QjFiOFJXY2pLX3ZJTUVWeGduMWl0RUxWSDc2cDk1QnJfUVBBN05nTGxuUmktTklqMkF1SUIyYzZhSVg4Q01pSHVnanBPWkluaW1VSmtkTnc0VU1NQjlyOHFkQ0o1cw?oc=5",
-     "source": "한국데이터경제신문"
+     "title": "국립암센터, 희귀·난치암 대사 표적 항암 임상 본격화 - 메디칼타임즈",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZM19YVjluREZOaldaU09uSEZMaWlPQ0ZfWGlYcjR1Z0MyNFBHYW5SZzdONExyQVJRazRjdmdlZFFoRmR0SkMxNERaNC1EdXFSSmhHRFpOQU1KQ1NxLUpvODdRTFZiME1KandQZ2l1WlBKMkU?oc=5",
+     "source": "메디칼타임즈"
+    },
+    {
+     "title": "국립암센터, '골육종·흑색종' 암 대사 표적 항암 임상 본격화 - 헬스미디어뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5Nm9iSWhLRE9iSlZtdXJfYV9LZ0Z3UVRJUTVrRWxhX3Q1U2JrZ3EzaUNKeWxPbDhFUC1nblhqTDNPVWVVYnJPZ25oWVVwTjVqbTBKeUx1cm5yOGNhSkQ1MkczN3kxLUdMNTVEYUZFa0E1UQ?oc=5",
+     "source": "헬스미디어뉴스"
+    },
+    {
+     "title": "국립암센터, 골육종·흑색종 암 대사 표적 항암 임상 본격화 - 메디칼업저버",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wM1VERk5ibHJoZnE4TEM2NGRIZEdySWRiWTFlakV4bmdJZERmSkFDbG9tYzM1R0dfU053MzVHOEFGQVdYMHN3U1EtZldTRGpUZ3Y5Tzl3anp0djc0aEt1dVlWNU9iVTAtNGhN?oc=5",
+     "source": "메디칼업저버"
     }
-   ]
+   ],
+   "title_ko": "국립암센터, 희귀·난치암 대사 표적 항암 임상 본격화",
+   "summary": "국립암센터가 희귀·난치암을 대상으로 한 대사 표적 항암 임상을 본격적으로 시작한다는 소식입니다."
+  },
+  {
+   "id": 148,
+   "title": "FDA Grants Accelerated Approval to Tirabrutinib for R/R PCNSL - Targeted Oncology",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlNpSVJCNUhiTG9oV1UyZGZuV1phWmxKMVltSTlkSUswYng0RGxiRnpZcEY2NUZ0enFrSk1nWWx5dFhFcmNsZjdsdFlTal91RVEydDBUYTJheldWYm9Ndk9YRUY4RElDRUNWSFZMM1R1YjhDeHlDTmlTcG1NcktZNS1EM3pIenlicjVKYWlaR0dmdjJSLWJGN1N2OUE?oc=5",
+   "when": "2026-12-04T02:56:31+09:00",
+   "source": "Targeted Oncology",
+   "sources": [
+    "CancerNetwork",
+    "Targeted Oncology"
+   ],
+   "snippet": "FDA Grants Accelerated Approval to Tirabrutinib for R/R PCNSL    Targeted Oncology",
+   "cat": "reg",
+   "breast": false,
+   "score": 7.31,
+   "lang": "en",
+   "members": [
+    {
+     "title": "FDA Grants Accelerated Approval to Tirabrutinib for R/R PCNSL - Targeted Oncology",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlNpSVJCNUhiTG9oV1UyZGZuV1phWmxKMVltSTlkSUswYng0RGxiRnpZcEY2NUZ0enFrSk1nWWx5dFhFcmNsZjdsdFlTal91RVEydDBUYTJheldWYm9Ndk9YRUY4RElDRUNWSFZMM1R1YjhDeHlDTmlTcG1NcktZNS1EM3pIenlicjVKYWlaR0dmdjJSLWJGN1N2OUE?oc=5",
+     "source": "Targeted Oncology"
+    },
+    {
+     "title": "FDA Grants Accelerated Approval to Tirabrutinib for Primary CNS Lymphoma - CancerNetwork",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeG9kRHBYdFB4Z05UQ3VMWkNBMnBBb3J5RFhqV09mWG9VYVQxb0VvQXIwQ29ZOTlMZTdYMzZuLTY1UEZJUUJhMHJnN2xIdDJ1NEVzTUViWHdtVjI3R21uVWhaOTVCLUpEaS0tNVVTQkxHck5LcDJtYk1tZGViNzdTenNtSFplZ1NESW0tV2w5aVpCNWJqODdXbE01RUdlMkVMeWJTbWhDUTYzS1k?oc=5",
+     "source": "CancerNetwork"
+    }
+   ],
+   "title_ko": "FDA, 티라브루티닙 재발·불응성 원발성중추신경계림프종 가속 승인",
+   "summary": "FDA가 티라브루티닙을 재발·불응성 원발성중추신경계림프종(PCNSL) 치료제로 가속 승인했습니다."
   },
   {
    "id": 204,
-   "title": "[BIO톡]압타바이오, 차세대 면역항암제 ’APX-343A’ 성과 발표 外 셀레믹스·엑셀세라퓨틱스 - 글로벌경제신문",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tSldaUllLdFJVaGRLenp3QVpOVjhvc2d2aVdWekZjb0FfV1l3NHlyMGdNTzZYRVpwTHg5VDhmb1pvM2FZX3hZVFVhUDJRYUtOQm5Yd1Y2SWwwUFg5ZEM1TWFlQmstQ1NHR3FxSNIBcEFVX3lxTE8xV1lLdk5YRWNCYWdqTE5pSlNvT1VSejlRUUlMZUcybElvQzFTQXJYY3lCMnBwcTBpTU1BQ2hxUzhwZzJMZVQ5R0d1UEs5bV92c3JkZGI0dFJxenJ0cUxpUU01VDZ4UDJFVHdyNzUydTU?oc=5",
-   "when": "2026-11-25T13:33:29+09:00",
-   "source": "글로벌경제신문",
+   "title": "앱클론 ‘AC101’, 中 넘어 글로벌 허가 도전…위암 2상 성과 3상서 재현할까 - 쿠키메디",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LX1g4QXB5Sms4M0dySUlyam1LcVA0NFd4WXpYdTNnc0c5RV82SHBYYjB0WkE4SThpdS1tVnNuS2tzdGlnbDZ4MElaWEtUVllMcDd3UmVvVkJLTzlXVlhCeWZURQ?oc=5",
+   "when": "2026-12-03T11:50:40+09:00",
+   "source": "쿠키메디",
    "sources": [
-    "글로벌경제신문",
-    "이데일리",
-    "팜이데일리"
+    "쿠키메디"
    ],
-   "snippet": "[BIO톡]압타바이오, 차세대 면역항암제 ’APX-343A’ 성과 발표 外 셀레믹스·엑셀세라퓨틱스    글로벌경제신문",
-   "cat": "io",
+   "snippet": "앱클론 ‘AC101’, 中 넘어 글로벌 허가 도전…위암 2상 성과 3상서 재현할까    쿠키메디",
+   "cat": "trial",
    "breast": false,
-   "score": 6.79,
+   "score": 7.1,
    "lang": "ko",
    "members": [
     {
-     "title": "[BIO톡]압타바이오, 차세대 면역항암제 ’APX-343A’ 성과 발표 外 셀레믹스·엑셀세라퓨틱스 - 글로벌경제신문",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tSldaUllLdFJVaGRLenp3QVpOVjhvc2d2aVdWekZjb0FfV1l3NHlyMGdNTzZYRVpwTHg5VDhmb1pvM2FZX3hZVFVhUDJRYUtOQm5Yd1Y2SWwwUFg5ZEM1TWFlQmstQ1NHR3FxSNIBcEFVX3lxTE8xV1lLdk5YRWNCYWdqTE5pSlNvT1VSejlRUUlMZUcybElvQzFTQXJYY3lCMnBwcTBpTU1BQ2hxUzhwZzJMZVQ5R0d1UEs5bV92c3JkZGI0dFJxenJ0cUxpUU01VDZ4UDJFVHdyNzUydTU?oc=5",
-     "source": "글로벌경제신문"
-    },
-    {
-     "title": "[BIO톡]압타바이오, 차세대 면역항암제 ’APX-343A’ 성과 발표 外 셀레믹스·엑셀세라퓨틱스 - 글로벌경제신문",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tSldaUllLdFJVaGRLenp3QVpOVjhvc2d2aVdWekZjb0FfV1l3NHlyMGdNTzZYRVpwTHg5VDhmb1pvM2FZX3hZVFVhUDJRYUtOQm5Yd1Y2SWwwUFg5ZEM1TWFlQmstQ1NHR3FxSNIBcEFVX3lxTE8xV1lLdk5YRWNCYWdqTE5pSlNvT1VSejlRUUlMZUcybElvQzFTQXJYY3lCMnBwcTBpTU1BQ2hxUzhwZzJMZVQ5R0d1UEs5bV92c3JkZGI0dFJxenJ0cUxpUU01VDZ4UDJFVHdyNzUydTU?oc=5",
-     "source": "글로벌경제신문"
-    },
-    {
-     "title": "압타바이오, 국제암심포지엄서 차세대 면역항암제 ’APX-343A’ 성과 발표 - 이데일리",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWHNILTB6T3JRaEFsYUJ6aTdfVXM3NnRwb1VPWUF3QnNBSHB1ejA3MDRnNTZNTV90SDJyb3VZUUdqOUVocXJYZl9WdC1Sd3A3WXNlbzVDVGNGR3ZndFVJY2VlVXUyZklfWFlWNXpsaVNabS1rSndRSXdfZm1Ya2g3dQ?oc=5",
-     "source": "이데일리"
-    },
-    {
-     "title": "압타바이오, 국제암심포지엄서 차세대 면역항암제 ’APX-343A’ 성과 발표 - 팜이데일리",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTZxWDY0di1oNC1xU1dnREdTOWJ1MjN3YnZzUFlvQ1lwcDN1clAtWW9kM0VNTWNWbkMxQ0VGbHNDTEJYcVFsNllhczBBT25Ib0hlY00wVm9WeDMwTFBudnE5X0ZIMjdEeE5BdlZjSVczV3NjYlJhMDBsREd5REdwOGpPMA?oc=5",
-     "source": "팜이데일리"
+     "title": "앱클론 ‘AC101’, 中 넘어 글로벌 허가 도전…위암 2상 성과 3상서 재현할까 - 쿠키메디",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LX1g4QXB5Sms4M0dySUlyam1LcVA0NFd4WXpYdTNnc0c5RV82SHBYYjB0WkE4SThpdS1tVnNuS2tzdGlnbDZ4MElaWEtUVllMcDd3UmVvVkJLTzlXVlhCeWZURQ?oc=5",
+     "source": "쿠키메디"
     }
-   ]
+   ],
+   "title_ko": "앱클론 ‘AC101’, 중국 넘어 글로벌 허가 도전",
+   "summary": "앱클론의 AC101이 위암 2상 성과를 3상에서 재현하며 글로벌 허가에 도전한다는 소식입니다."
   },
   {
-   "id": 221,
-   "title": "대웅제약, TEAD 저해 항암 신약 개발 본격화…국내 임상 1상 승인 - 메디코파마",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WUUxZaGt6X2s5bXplemRYbW9XcjZvdkQ3M2g5VGtoZWZSdGxkUVVuMjItMG1NQ0dmNUF6a0pqOHRHRjB4TF84dkNvMVctVU9zbnZYeGRIU2lQeHNPSFFDb291MjM5ODFrdF9UV05EbEtkUQ?oc=5",
-   "when": "2026-11-25T09:13:34+09:00",
-   "source": "메디코파마",
+   "id": 341,
+   "title": "Umoja Biopharma Announces First Patient Dosed in Phase 1 Study of UB-VV500, a Dual-Targeted BCMA x GPRC5D-directed In Vivo CAR T Cell Therapy for Relapsed/Refractory Multiple Myeloma - The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMUIyc0Nwc2g5OHpWZm1pV2E3TWJ6RndDbnVUOVlfcGhOSjc2Q0RKTWs0R1BURWlidGlMMzF4akh3RlRzVk5naFBoOGplWUQtS0txZFl2MnNWVHgxUDVjblh5N3pyZ2NiVnlBSUdqTmk4ZV9MR1MtYnlYQy1sMFJRSjJ5am9jdnFjZ2RBdnBQdXVpVFZvQzlEbTcwaVdRMVFuSHVuVzktbE9fc3FGWi10eElhTEJnQzFzeFJRUkY3bmF0QmQxdl9TUGZPODdxalhKbGZCN3lUV092WmVBclBBdVA3NHdKTHNlZXNGVWtqZUVCakZsM2NYWjF0UmNGaDdzeEN0SFNRVVV4YTFKTklrZUo3NmdpY2o1WFAxMWdYUzF0SkRkbXpxaFdzMjVlUWRKZFp6YXZzSnB5V2s5Wndka1JMckpzU2VxUDN6ZHdkM2wtQkVwajMwMkZobU1ZV1dIRVNXUW1KTWdzUnIyRFkw0gH0AkFVX3lxTE8wY0pCVUtpRU9sdkpuaC1leEJ3NnlzT2VKNmNOY202YUJYOTFVMEg2MTdRRTc1UElPZWhVcVFMM0laY0tGUXgwTnoyZER0UUplUmFsWG11TlhFZzlDZHVCUGFncFlMaUN5YjluMFhSaFVvVGVKckRFeUNZOG5GRWZpeWYwYjdtWG5ycmw5YTNuZVBWVHNsNDdzZklvUjRhRHpQRktuS1VYSEktSUE2UnoteXVIdlNjWUd3YW5wQlAtVXhaclBaamg0MFA5MEZCV3dOdGt5VUtlcUpEektjNjJnSWNZMmE4VG15TmpHdnpraFgxV0FSWTFBMk9CNW1jZ0RTUG1XSnE0VUY3VWdjS1dwb1YyZElYcjV5Y3M2MHFDZUhSS0RZVEVPc1M0TC1FY1F5NWZZZEdOU1Y0ZWh0anJnbl9NbXJuOG8wbUljSjVNYVBjdXp1U3Vfd1JzNFdfRk5HbWxrVUFzOVZra3FXQTlSaHR5WA?oc=5",
+   "when": "2026-12-01T22:25:56+09:00",
+   "source": "The Manila Times",
+   "sources": [
+    "The Manila Times",
+    "WBOC TV",
+    "Yahoo Finance"
+   ],
+   "snippet": "Umoja Biopharma Announces First Patient Dosed in Phase 1 Study of UB-VV500, a Dual-Targeted BCMA x GPRC5D-directed In Vivo CAR T Cell Therapy for Relapsed/Refractory Multiple Myeloma    The Manila Times",
+   "cat": "cart",
+   "breast": false,
+   "score": 6.58,
+   "lang": "en",
+   "members": [
+    {
+     "title": "Umoja Biopharma Announces First Patient Dosed in Phase 1 Study of UB-VV500, a Dual-Targeted BCMA x GPRC5D-directed In Vivo CAR T Cell Therapy for Relapsed/Refractory Multiple Myeloma - The Manila Times",
+     "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMUIyc0Nwc2g5OHpWZm1pV2E3TWJ6RndDbnVUOVlfcGhOSjc2Q0RKTWs0R1BURWlidGlMMzF4akh3RlRzVk5naFBoOGplWUQtS0txZFl2MnNWVHgxUDVjblh5N3pyZ2NiVnlBSUdqTmk4ZV9MR1MtYnlYQy1sMFJRSjJ5am9jdnFjZ2RBdnBQdXVpVFZvQzlEbTcwaVdRMVFuSHVuVzktbE9fc3FGWi10eElhTEJnQzFzeFJRUkY3bmF0QmQxdl9TUGZPODdxalhKbGZCN3lUV092WmVBclBBdVA3NHdKTHNlZXNGVWtqZUVCakZsM2NYWjF0UmNGaDdzeEN0SFNRVVV4YTFKTklrZUo3NmdpY2o1WFAxMWdYUzF0SkRkbXpxaFdzMjVlUWRKZFp6YXZzSnB5V2s5Wndka1JMckpzU2VxUDN6ZHdkM2wtQkVwajMwMkZobU1ZV1dIRVNXUW1KTWdzUnIyRFkw0gH0AkFVX3lxTE8wY0pCVUtpRU9sdkpuaC1leEJ3NnlzT2VKNmNOY202YUJYOTFVMEg2MTdRRTc1UElPZWhVcVFMM0laY0tGUXgwTnoyZER0UUplUmFsWG11TlhFZzlDZHVCUGFncFlMaUN5YjluMFhSaFVvVGVKckRFeUNZOG5GRWZpeWYwYjdtWG5ycmw5YTNuZVBWVHNsNDdzZklvUjRhRHpQRktuS1VYSEktSUE2UnoteXVIdlNjWUd3YW5wQlAtVXhaclBaamg0MFA5MEZCV3dOdGt5VUtlcUpEektjNjJnSWNZMmE4VG15TmpHdnpraFgxV0FSWTFBMk9CNW1jZ0RTUG1XSnE0VUY3VWdjS1dwb1YyZElYcjV5Y3M2MHFDZUhSS0RZVEVPc1M0TC1FY1F5NWZZZEdOU1Y0ZWh0anJnbl9NbXJuOG8wbUljSjVNYVBjdXp1U3Vfd1JzNFdfRk5HbWxrVUFzOVZra3FXQTlSaHR5WA?oc=5",
+     "source": "The Manila Times"
+    },
+    {
+     "title": "Umoja Biopharma Announces First Patient Dosed in Phase 1 Study of UB-VV500, a Dual-Targeted BCMA x GPRC5D-directed In Vivo CAR T Cell Therapy for Relapsed/Refractory Multiple Myeloma - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2RDV2Q3dGVWRGxDbF92Vk1PdDJ1WG9ncEozMjhWaThVSGgyUGhZT2MyOGVEMTFaNEttXzhhbzJvdzdKS3o4UlBmSW03bFZmdUNtVk5QXzlWOUMtUnU4aEc5T0RGd2V1WW1QQTJyTWRINmplWEJmekp0OGRxOEFQSk1Eb1o3TmVOcjlOQWxzQnBFNWxMNGQ3SUhQUW5kNUdpSXc?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Umoja Biopharma Announces First Patient Dosed in Phase 1 Study of UB-VV500, a Dual-Targeted BCMA x GPRC5D-directed In Vivo CAR T Cell Therapy for Relapsed/Refractory Multiple Myeloma - WBOC TV",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZDY3ZEFncDNJWGtYMFBWb3ZJczBTVnBmcWw3S0FXRXNmTmpzeVJQdzg1RS1fNTB5RkV5TG85LWU0ZTRZWll1aXEzYVVGNnBsdXV6akNid0JIbG1XSTJWUTF3cWh5REhzOEtHbWV3NC01VVZIaTFmRUVJY05KRC1rMms0c0RGRTd5bDA5cEROX2hOZndPcHYxSnZWNjJWeW1KQU1EbEJ5LW5SZks5LWtwZ3JUR3NsRk9pWkxEaGU3Tk1HLTVoMHFlR29KNmVQYjl5cGZkVU1GS25WV3ZEeEY5ZzJuNEZTNFBxblJLa2MwTXpCQXdxMk40Q2ViVms3VnpPaHFpT2l3ckNMNFVNc2pDVw?oc=5",
+     "source": "WBOC TV"
+    }
+   ],
+   "title_ko": "Umoja, 재발·불응성 다발골수종 대상 UB-VV500 1상 첫 환자 투여",
+   "summary": "Umoja Biopharma가 BCMA×GPRC5D 이중표적 in vivo CAR-T 치료제 UB-VV500의 1상 시험에서 첫 환자 투여를 시작했다고 발표했습니다."
+  },
+  {
+   "id": 366,
+   "title": "한국GSK, 젬퍼리 첫 급여 3주년…자궁내막암 허가·급여 확대 과정 공개 - 안티에이징뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Db2ZxYl9jNGk1OWVvLTRjbjJkcGRJZmJsMS1SaUZRRlJsTno4THlwSlYySWFwaXdFYWxFa01fblBmU2JIWFMxWFM4MGJfSGRHMGFXQ25saEk?oc=5",
+   "when": "2026-12-01T11:58:45+09:00",
+   "source": "안티에이징뉴스",
    "sources": [
     "메디코파마",
-    "한국경제"
+    "안티에이징뉴스"
    ],
-   "snippet": "대웅제약, TEAD 저해 항암 신약 개발 본격화…국내 임상 1상 승인    메디코파마",
+   "snippet": "한국GSK, 젬퍼리 첫 급여 3주년…자궁내막암 허가·급여 확대 과정 공개    안티에이징뉴스",
    "cat": "reg",
    "breast": false,
-   "score": 6.73,
+   "score": 6.43,
    "lang": "ko",
    "members": [
     {
-     "title": "대웅제약, TEAD 저해 항암 신약 개발 본격화…국내 임상 1상 승인 - 메디코파마",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WUUxZaGt6X2s5bXplemRYbW9XcjZvdkQ3M2g5VGtoZWZSdGxkUVVuMjItMG1NQ0dmNUF6a0pqOHRHRjB4TF84dkNvMVctVU9zbnZYeGRIU2lQeHNPSFFDb291MjM5ODFrdF9UV05EbEtkUQ?oc=5",
-     "source": "메디코파마"
+     "title": "한국GSK, 젬퍼리 첫 급여 3주년…자궁내막암 허가·급여 확대 과정 공개 - 안티에이징뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Db2ZxYl9jNGk1OWVvLTRjbjJkcGRJZmJsMS1SaUZRRlJsTno4THlwSlYySWFwaXdFYWxFa01fblBmU2JIWFMxWFM4MGJfSGRHMGFXQ25saEk?oc=5",
+     "source": "안티에이징뉴스"
     },
     {
-     "title": "대웅제약, TEAD 선택적 저해 항암제 국내 임상 1상 승인 - 한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZdzJ6dVZ4T241dHJ4eGpwdFluMUloM2U3V1dJTTJ1cnZvbG83T2ZFZmZEaVVVX1NMUTBUNElnOGZSUV9jWFMzalRZVkpoanU3ZEI5UEUtZTlFdw?oc=5",
-     "source": "한국경제"
+     "title": "한국GSK '젬퍼리', 자궁내막암 허가·급여 확대 여정 조명 - 메디코파마",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xTlNiUmxmbEtYY0RNQ3M1QjZ1YUJWcWNlcHZMdHBTZEJzLVpCSWtkakliRkpOV3M2Y0RsX0lxdGFOOTBoWDlyRzdJVFUtQVhMYmk0OVc3Yk0zYnVMMm5XbzVGUHRzeV9NNjZua1FJdzEtUQ?oc=5",
+     "source": "메디코파마"
     }
-   ]
+   ],
+   "title_ko": "한국GSK, 젬퍼리 첫 급여 3주년 및 자궁내막암 허가·급여 확대 과정 공개",
+   "summary": "한국GSK가 젬퍼리의 첫 급여 3주년을 맞아 자궁내막암 허가·급여 확대 과정을 공개했습니다."
+  },
+  {
+   "id": 378,
+   "title": "신라젠, 차세대 항암제 ‘SJ-650’ 개발 속도…국가신약개발사업과 협약 - 한국금융신문",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81b2pWeEUzQ2FKRjJtQ0V2T1lyOXoyZDNXZzlHaE44TWJwOGd6Mml3clU0QllOSFFfVGJkZTJrNENYcnVodUFWRFVnNjNqT1plSkVLWWNTVjMyaUd5RGtSNTFwMVlVUHF2MGFyT3NmZDZzMkpoalJLeHpQWk4?oc=5",
+   "when": "2026-12-01T08:49:58+09:00",
+   "source": "한국금융신문",
+   "sources": [
+    "Chosunbiz",
+    "머니투데이",
+    "한국금융신문"
+   ],
+   "snippet": "신라젠, 차세대 항암제 ‘SJ-650’ 개발 속도…국가신약개발사업과 협약    한국금융신문",
+   "cat": "biz",
+   "breast": false,
+   "score": 6.39,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "신라젠, 차세대 항암제 ‘SJ-650’ 개발 속도…국가신약개발사업과 협약 - 한국금융신문",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81b2pWeEUzQ2FKRjJtQ0V2T1lyOXoyZDNXZzlHaE44TWJwOGd6Mml3clU0QllOSFFfVGJkZTJrNENYcnVodUFWRFVnNjNqT1plSkVLWWNTVjMyaUd5RGtSNTFwMVlVUHF2MGFyT3NmZDZzMkpoalJLeHpQWk4?oc=5",
+     "source": "한국금융신문"
+    },
+    {
+     "title": "신라젠 “차세대 항암제 ‘SJ-650’ 국가신약개발사업 과제 선정” - Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOVUzX0QxdEp5MUtLMUxKdFpwemJfNkZuWVhsTF9NMHJmVWItTE5idVlvVi1xa250QmdkTW8wZ092NkFDeHFLc3UtQjV6YWJIZWZKX0VFTXJ1VFVGMkotSlRWNkVvR2JYYzAzdmt1eWh2MDIwRFlhRy1KTkVNUTJwR1RHcHo2LVHSAZsBQVVfeXFMUDhONzE0RkxhZ21QOUhBZVE5TmNweXFtSUVBSV9DTVJOSWZYaDFnMnl0c2I2MlFydkljM3JEdzNyWFg4TnFoYUtNRTJ0eW5XaVJEMThmSTN5LVVkSVRTeVdYRnAtdjR3RXc0OFh4UjNqNy1qREhBdjU0MnBwTDY3Umg0UkFZNGswVE5NaHJXaHZKa2k2QzhOaDBlQ00?oc=5",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "신라젠, 항암제 'SJ-650' 개발 탄력…국가신약개발사업단과 협약 체결 - 머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEM1RQaUtGWVJMeFFNM2syV29BeV82UmNBbVd1aG83alMwX1hKSTVvOEg0TUdsTDRSMHpyQUZpWi12S3lTNElXRWdpeUd0SFZqZEpESk1kaFhlYTRWUVJFazRaWFFCQWpWb0HSAW9BVV95cUxPcjREa0hQTmlVcnRVNHp3RGo0WDZneXVqZnJJd2x5bDc0V3BFV2V2SjMwYWFFUFliM3BLYW02cHJXRWhwZ3h3NGVYR1ZhQXBYaFA3SXZKOXZiekZBN0ZyY2xERTBNUmtITFpCVTNkUzA?oc=5",
+     "source": "머니투데이"
+    }
+   ],
+   "title_ko": "신라젠, 차세대 항암제 ‘SJ-650’ 개발 속도…국가신약개발사업과 협약",
+   "summary": "신라젠이 차세대 항암제 SJ-650 개발을 위해 국가신약개발사업과 협약을 맺었습니다."
+  },
+  {
+   "id": 389,
+   "title": "FDA Accepts sNDA for Zidesamtinib in TKI-Naive ROS1-Positive NSCLC - Targeted Oncology",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYm51OXlSaFdxdWlQc0xSbjRoTElzbEE1eEVPUXNhNloxTmg0Wk5rUy1mUjFmNW1pUUN3LTI1M3lWbjc4U0dFRVJ6dl96c044OEZFby04WkJVLUYycVVZbHE4TlZaTC1PLXZpaF9qTjNrZEdDQURZTzA2QmttTVVpdw?oc=5",
+   "when": "2026-12-01T06:05:47+09:00",
+   "source": "Targeted Oncology",
+   "sources": [
+    "CancerNetwork",
+    "Targeted Oncology"
+   ],
+   "snippet": "FDA Accepts sNDA for Zidesamtinib in TKI-Naive ROS1-Positive NSCLC    Targeted Oncology",
+   "cat": "reg",
+   "breast": false,
+   "score": 6.35,
+   "lang": "en",
+   "members": [
+    {
+     "title": "FDA Accepts sNDA for Zidesamtinib in TKI-Naive ROS1-Positive NSCLC - Targeted Oncology",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYm51OXlSaFdxdWlQc0xSbjRoTElzbEE1eEVPUXNhNloxTmg0Wk5rUy1mUjFmNW1pUUN3LTI1M3lWbjc4U0dFRVJ6dl96c044OEZFby04WkJVLUYycVVZbHE4TlZaTC1PLXZpaF9qTjNrZEdDQURZTzA2QmttTVVpdw?oc=5",
+     "source": "Targeted Oncology"
+    },
+    {
+     "title": "FDA Accepts sNDA for Zidesamtinib in Expanded ROS1+ NSCLC Indication - CancerNetwork",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaXJFbzNuakVZQU1PTVhWaEowdzExWU1SRWh0RXFGcEZHX2wzbWJWdnluNERpRW5hbVVTYTRMQkIzemJSTXluS0w2U0V3aDJJdE9yblR6Y3U0aTdxQUlnTFQ5TzZKcm1qVWgtQWVFOVIyTklhZXBkRU5JV1dIbVlDc3lxcmFsYndfcElzLTVZYkpMMFdnbmhOTHp4dlg4a1QycldpaA?oc=5",
+     "source": "CancerNetwork"
+    },
+    {
+     "title": "FDA Accepts sNDA for Zidesamtinib in Expanded ROS1+ NSCLC Indication - CancerNetwork",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaXJFbzNuakVZQU1PTVhWaEowdzExWU1SRWh0RXFGcEZHX2wzbWJWdnluNERpRW5hbVVTYTRMQkIzemJSTXluS0w2U0V3aDJJdE9yblR6Y3U0aTdxQUlnTFQ5TzZKcm1qVWgtQWVFOVIyTklhZXBkRU5JV1dIbVlDc3lxcmFsYndfcElzLTVZYkpMMFdnbmhOTHp4dlg4a1QycldpaA?oc=5",
+     "source": "CancerNetwork"
+    }
+   ],
+   "title_ko": "FDA, 지데삼팅 TKI 미치료 ROS1 양성 비소세포폐암 sNDA 접수",
+   "summary": "FDA가 지데삼팅의 TKI 미치료 ROS1 양성 비소세포폐암 적응증에 대한 sNDA를 접수했습니다."
+  },
+  {
+   "id": 13,
+   "title": "Chris Boshoff։ First Phase 3 Study of PD-1 and VEGF Bispecific Antibody in Endometrial Cancer - Oncodaily",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jTnNSQjViTE9rSmFBVVF0cngzV25HNDI3OExrbWFIRHFlQ1BzSDRscExYOGd3NlNPa1pCbDBWWkwxeHFuclNiN0xEbmtJT2NaNlFoMjVMVWhQdDMyZ2Zkd2lCVThfNy1EOW0yLUctVlAwVTluMFhDUQ?oc=5",
+   "when": "2026-12-05T16:05:15+09:00",
+   "source": "Oncodaily",
+   "sources": [
+    "Oncodaily"
+   ],
+   "snippet": "Chris Boshoff։ First Phase 3 Study of PD-1 and VEGF Bispecific Antibody in Endometrial Cancer    Oncodaily",
+   "cat": "trial",
+   "breast": false,
+   "score": 5.82,
+   "lang": "en",
+   "members": [
+    {
+     "title": "Chris Boshoff։ First Phase 3 Study of PD-1 and VEGF Bispecific Antibody in Endometrial Cancer - Oncodaily",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jTnNSQjViTE9rSmFBVVF0cngzV25HNDI3OExrbWFIRHFlQ1BzSDRscExYOGd3NlNPa1pCbDBWWkwxeHFuclNiN0xEbmtJT2NaNlFoMjVMVWhQdDMyZ2Zkd2lCVThfNy1EOW0yLUctVlAwVTluMFhDUQ?oc=5",
+     "source": "Oncodaily"
+    }
+   ],
+   "title_ko": "PD-1·VEGF 이중특이항체, 자궁내막암 첫 3상 연구 진행",
+   "summary": "PD-1과 VEGF 이중특이항체의 자궁내막암 대상 첫 3상 연구가 진행되고 있습니다."
   }
  ],
  "breast": [
   {
-   "id": 311,
-   "title": "FDA Approves First New Hormone Therapy for Early Breast Cancer in Over 20 Years - Oncodaily",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xZjFEMm05UjBDQUc5WEdvd0Y4bGduX00xajZhbERhZE01SW5LaUt3bXpEeVJCSm15cngtdk1LVjNvV0cwTE5mUEhKTGdKenFZYjFpbWwtcEhHMmFlamJtTVE5N3czZ0dyVUJRa1VYUXBGMWhzZ0EzRw?oc=5",
-   "when": "2026-11-24T02:24:36+09:00",
-   "source": "Oncodaily",
+   "id": 275,
+   "title": "트로델비, 삼중음성 유방암 1차 치료 허가···PD-L1 발현 관계없이 사용 - 메디칼업저버",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzOGl4QkdBVGtFVnd5V19JQllCMTM0ei1PVGtnU05PbF81TWtJdFg5TkxmZTZ2UjdmTENfaW9SWlRMMHR5ZUdfV0cxaWw2NEFlbkFVZ1BsM3NtUnM3WWxMTTdtYjI0SnJDeEtZ?oc=5",
+   "when": "2026-12-02T16:05:06+09:00",
+   "source": "메디칼업저버",
    "sources": [
-    "Oncodaily",
-    "U.S. Food and Drug Administration (.gov)"
+    "메디칼업저버"
    ],
-   "snippet": "FDA Approves First New Hormone Therapy for Early Breast Cancer in Over 20 Years    Oncodaily",
+   "snippet": "트로델비, 삼중음성 유방암 1차 치료 허가···PD-L1 발현 관계없이 사용    메디칼업저버",
    "cat": "reg",
    "breast": true,
-   "score": 6.3,
-   "lang": "en",
-   "members": [
-    {
-     "title": "FDA Approves First New Hormone Therapy for Early Breast Cancer in Over 20 Years - Oncodaily",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xZjFEMm05UjBDQUc5WEdvd0Y4bGduX00xajZhbERhZE01SW5LaUt3bXpEeVJCSm15cngtdk1LVjNvV0cwTE5mUEhKTGdKenFZYjFpbWwtcEhHMmFlamJtTVE5N3czZ0dyVUJRa1VYUXBGMWhzZ0EzRw?oc=5",
-     "source": "Oncodaily"
-    },
-    {
-     "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years - U.S. Food and Drug Administration (.gov)",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPazMzdXBST3J1UDA3TzZZWWFMNXFuNXNLLUtCTkd1eE1tYmt1UWtiYVVncF9rVzJKUW15S2hmYjExUXAzZUVpSlUwOGoyVWtxbFA1eGRPLXRyRWhSaHhDdU9mTUNJamdwWF9QdS1mV1F1bTVjVFItYkNwRUdhMi1pWVBtSnl2MXFaYjZLcDR5YUhsNFBIemlDYlo1WURvQkUzYlpJYklGMDZQeVNyVUVDU0MxakNVdE9YQ3lnRHFObk1QUVcybG04SFRn?oc=5",
-     "source": "U.S. Food and Drug Administration (.gov)"
-    }
-   ]
-  },
-  {
-   "id": 12,
-   "title": "FDA Approves Giredestrant, First New Breast Cancer Hormone Therapy in Two Decades - Inkorr",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSTQ0MEdxOWJZRDVyRXNGdW5BSFpGaUU0T291OUZINzBMdXljZERUaC1rbXZtNHd3VlB5UHVfNnJSamY0aU1ldmpwZHZuZ0N1dkRselRPbjJ4RkN5NTN4VEUwLWxWZXZHcHJ6azRyRUp3WjI1Z1lvcEhjU05wYm5FTmJOOVBYejZGSVhCeENaX2RuVEFNVzFlMnVLbjQ1b0V6S3hVMV96Xzd0QzdBOWtwNFdsS1pISGvSAbwBQVVfeXFMTWRVWGRqc0xKX3VpOFc5Y2tTRkdPYlJRUndiY0RjYjdzaEYxOVNjNkR5QjR2dE9zQWtScUhwb01OSXVZdWZOZnZDbWR0SGpuQUdfbkZmMzBSQ3M1WjdHM3VNU1llR3NzN1BPUTNmOF9lQzU1d3gwcURHbG5wTDhLVXNXRXE1UEpqRE95bFYzZW9zdkNhcUpUQVBrYUtqZWlGZHBKdkVTQjRJWkFad2luQ0JrcWZJM2FpWkVUeG0?oc=5",
-   "when": "2026-11-28T13:08:49+09:00",
-   "source": "Inkorr",
-   "sources": [
-    "Inkorr"
-   ],
-   "snippet": "FDA Approves Giredestrant, First New Breast Cancer Hormone Therapy in Two Decades    Inkorr",
-   "cat": "reg",
-   "breast": true,
-   "score": 5.79,
-   "lang": "en",
-   "members": [
-    {
-     "title": "FDA Approves Giredestrant, First New Breast Cancer Hormone Therapy in Two Decades - Inkorr",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSTQ0MEdxOWJZRDVyRXNGdW5BSFpGaUU0T291OUZINzBMdXljZERUaC1rbXZtNHd3VlB5UHVfNnJSamY0aU1ldmpwZHZuZ0N1dkRselRPbjJ4RkN5NTN4VEUwLWxWZXZHcHJ6azRyRUp3WjI1Z1lvcEhjU05wYm5FTmJOOVBYejZGSVhCeENaX2RuVEFNVzFlMnVLbjQ1b0V6S3hVMV96Xzd0QzdBOWtwNFdsS1pISGvSAbwBQVVfeXFMTWRVWGRqc0xKX3VpOFc5Y2tTRkdPYlJRUndiY0RjYjdzaEYxOVNjNkR5QjR2dE9zQWtScUhwb01OSXVZdWZOZnZDbWR0SGpuQUdfbkZmMzBSQ3M1WjdHM3VNU1llR3NzN1BPUTNmOF9lQzU1d3gwcURHbG5wTDhLVXNXRXE1UEpqRE95bFYzZW9zdkNhcUpUQVBrYUtqZWlGZHBKdkVTQjRJWkFad2luQ0JrcWZJM2FpWkVUeG0?oc=5",
-     "source": "Inkorr"
-    }
-   ]
-  },
-  {
-   "id": 46,
-   "title": "유방암 재발 위험 30% 뚝…20년 만에 FDA 새 호르몬 치료제 승인 - 매일신문",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRWjdjN0JLaGs5UzhhLXhaZjN2bjZ6REQxXzF3TFllOXZVYkJzbk0yT1VDMkRDYXhLaVUyeFI1MUQ0WmlIT3oxVTVVRXUtQUpnU0VyNm9Tb3VXSmV0WDdRQ0FB?oc=5",
-   "when": "2026-11-27T16:58:17+09:00",
-   "source": "매일신문",
-   "sources": [
-    "매일신문"
-   ],
-   "snippet": "유방암 재발 위험 30% 뚝…20년 만에 FDA 새 호르몬 치료제 승인    매일신문",
-   "cat": "reg",
-   "breast": true,
-   "score": 5.51,
+   "score": 4.82,
    "lang": "ko",
    "members": [
     {
-     "title": "유방암 재발 위험 30% 뚝…20년 만에 FDA 새 호르몬 치료제 승인 - 매일신문",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRWjdjN0JLaGs5UzhhLXhaZjN2bjZ6REQxXzF3TFllOXZVYkJzbk0yT1VDMkRDYXhLaVUyeFI1MUQ0WmlIT3oxVTVVRXUtQUpnU0VyNm9Tb3VXSmV0WDdRQ0FB?oc=5",
-     "source": "매일신문"
+     "title": "트로델비, 삼중음성 유방암 1차 치료 허가···PD-L1 발현 관계없이 사용 - 메디칼업저버",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzOGl4QkdBVGtFVnd5V19JQllCMTM0ei1PVGtnU05PbF81TWtJdFg5TkxmZTZ2UjdmTENfaW9SWlRMMHR5ZUdfV0cxaWw2NEFlbkFVZ1BsM3NtUnM3WWxMTTdtYjI0SnJDeEtZ?oc=5",
+     "source": "메디칼업저버"
+    },
+    {
+     "title": "트로델비, 삼중음성 유방암 1차 치료 허가···PD-L1 발현 관계없이 사용 - 메디칼업저버",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzOGl4QkdBVGtFVnd5V19JQllCMTM0ei1PVGtnU05PbF81TWtJdFg5TkxmZTZ2UjdmTENfaW9SWlRMMHR5ZUdfV0cxaWw2NEFlbkFVZ1BsM3NtUnM3WWxMTTdtYjI0SnJDeEtZ?oc=5",
+     "source": "메디칼업저버"
     }
-   ]
+   ],
+   "title_ko": "트로델비, 삼중음성 유방암 1차 치료 허가…PD-L1 발현과 무관하게 사용",
+   "summary": "트로델비가 삼중음성 유방암 1차 치료로 허가를 받았으며 PD-L1 발현 여부와 관계없이 사용할 수 있습니다."
   }
  ],
- "total_clusters": 414
+ "total_clusters": 480
 }
