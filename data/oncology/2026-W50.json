@@ -1,0 +1,506 @@
+{
+ "week": "2026-W50",
+ "start": "2026-12-06",
+ "end": "2026-12-13",
+ "headline": "대웅제약은 미국 카이뮨과 이중항체 및 차세대 면역항암제를 공동 개발하며 항암 연구를 확대하고 있습니다. 에이비엘바이오의 면역항암제와 ABL503이 미국 패스트트랙 지정을 받는 등 국산 신약 개발 소식도 이어졌습니다.",
+ "demo": false,
+ "trend": {
+  "CAR-T": 59,
+  "ADC": 23,
+  "bispecific": 43,
+  "radioligand": 2,
+  "KRAS": 1,
+  "PD-1": 4,
+  "HER2": 27,
+  "TROP2": 3,
+  "in vivo CAR-T": 4,
+  "GLP-1": 2,
+  "TCE": 4,
+  "CDK4/6": 5,
+  "PROTAC": 0,
+  "mRNA vaccine": 1
+ },
+ "top": [
+  {
+   "id": 230,
+   "title": "[대웅제약] 美 카이뮨과 이중항체 항암제 개발…독점 도입 옵션 확보 - 뉴스더보이스헬스케어",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4V2ZIcDNXUTE4ZUFXMmVOVGw1N0cwaWRrYWZLZE50M2YwLXRLdFpLRk9sMkZlRDZqWFVOalUxT3lyQnpWbG91a1N4RXYzaFlaX0pKelAxOEg4eEF6aVdRWWIyUW51TUE0YzI4dFVYcw?oc=5",
+   "when": "2026-12-10T09:19:58+09:00",
+   "source": "뉴스더보이스헬스케어",
+   "sources": [
+    "Chosunbiz",
+    "뉴데일리 경제",
+    "뉴스1",
+    "뉴스더보이스헬스케어",
+    "머니투데이",
+    "메디팜스투데이",
+    "팍스메디컬뉴스",
+    "한국의약통신",
+    "헬스오"
+   ],
+   "snippet": "[대웅제약] 美 카이뮨과 이중항체 항암제 개발…독점 도입 옵션 확보    뉴스더보이스헬스케어",
+   "cat": "biz",
+   "breast": false,
+   "score": 18.95,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "[대웅제약] 美 카이뮨과 이중항체 항암제 개발…독점 도입 옵션 확보 - 뉴스더보이스헬스케어",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4V2ZIcDNXUTE4ZUFXMmVOVGw1N0cwaWRrYWZLZE50M2YwLXRLdFpLRk9sMkZlRDZqWFVOalUxT3lyQnpWbG91a1N4RXYzaFlaX0pKelAxOEg4eEF6aVdRWWIyUW51TUE0YzI4dFVYcw?oc=5",
+     "source": "뉴스더보이스헬스케어"
+    },
+    {
+     "title": "대웅제약, 美 카이뮨과 손잡고 이중항체 항암제 개발… 독점 라이선스 도입 옵션 확보 - 한국의약통신",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XU0V5cGt6NHNZVGdTRDM1S2psYnJOM2h4WGRIaGM5ZGs5Q0RxU1dDVXV3bExyS3QxQ1FJS3hnd2Z0cmMxUHcyLXo0c1dYTFFVVndkeURIakdqWUxacllMcTNlRjBiRl9fOGhZ?oc=5",
+     "source": "한국의약통신"
+    },
+    {
+     "title": "대웅제약, 美 카이뮨과 이중항체 항암제 공동개발 … 독점 도입 옵션 확보 - 뉴데일리 경제",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQndmc05oMEFtRm5SR2ZkYmRiZWVrYVRTTEZDTzRGMDhBUXh4RXVrbENNczF2eWRaaHVYSEhZcEpvMmQ3WHJFa1ZJamZvaW9hN2R4Z2wxY1g5UmlBNUZtMWhUX180cThFUVNYUXFmTUZNcjJhaENUdm1hRXJPZ0o1U9IBgAFBVV95cUxPQndmc05oMEFtRm5SR2ZkYmRiZWVrYVRTTEZDTzRGMDhBUXh4RXVrbENNczF2eWRaaHVYSEhZcEpvMmQ3WHJFa1ZJamZvaW9hN2R4Z2wxY1g5UmlBNUZtMWhUX180cThFUVNYUXFmTUZNcjJhaENUdm1hRXJPZ0o1Uw?oc=5",
+     "source": "뉴데일리 경제"
+    },
+    {
+     "title": "대웅제약, 카이뮨과 이중항체 항암제 공동개발…독점 도입 옵션 확보 - 팍스메디컬뉴스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VWFN1T3A3YzFsYnZqR1lrWVNvLTlFdFo4QVY2bmxFMElJVDJNc1lYel9KMFZOQndNSzB5QjJxYUY2VHBaX2tjWGhZV255ajRjQVF4cldRNnRUOTFuczBfSGdPV18yNGFvRW50OHNXN3Y?oc=5",
+     "source": "팍스메디컬뉴스"
+    },
+    {
+     "title": "대웅제약, 美 카이뮨과 이중항체 항암제 공동개발…독점 도입 옵션 확보 - 메디팜스투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13MnRSNG5VNlRqY2FMa0c5MVRnN19FWS12OGozQllhc2V2WTJWd3hjVXRCYXRkSEFYOWlQdDNlQjM3RW5XWlVMSlNWTHZ2SGpmUXNIQjZwX3FaTlV5Mk53VVY5bFM4Y1po?oc=5",
+     "source": "메디팜스투데이"
+    }
+   ],
+   "title_ko": "대웅제약, 미국 카이뮨과 이중항체 항암제 개발 및 독점 도입 옵션 확보",
+   "summary": "대웅제약이 미국 카이뮨과 이중항체 항암제를 개발하고 독점 도입 옵션을 확보했습니다."
+  },
+  {
+   "id": 66,
+   "title": "FDA Expands Treatment Options for Relapsed or Refractory Multiple Myeloma - Cancer Nursing Today",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc0dRVHpuV281djJ6eHUtVVhaUFpncG5hdnp0aU9uSk5fbHcwaEJBQllYdElxbUdKQVFDUVlxTEJwU0J4UUZjeUVVWURYaG5Qbm55VFFzTkRXTURsS1NCY1MyR1RBaWFJNkg4MVY5ekp4eGxULWQ3V2JiMGFKckxkanQ2MTlVWlg1NDIwVjFwM2VGdW16bzgxVlpOUEt4akNCcjBfNG1pT3NmVlpzZVRqaVB6VQ?oc=5",
+   "when": "2026-12-12T05:54:07+09:00",
+   "source": "Cancer Nursing Today",
+   "sources": [
+    "Cancer Nursing Today",
+    "Targeted Oncology",
+    "U.S. Food and Drug Administration (.gov)"
+   ],
+   "snippet": "FDA Expands Treatment Options for Relapsed or Refractory Multiple Myeloma    Cancer Nursing Today",
+   "cat": "reg",
+   "breast": false,
+   "score": 9.57,
+   "lang": "en",
+   "members": [
+    {
+     "title": "FDA Expands Treatment Options for Relapsed or Refractory Multiple Myeloma - Cancer Nursing Today",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc0dRVHpuV281djJ6eHUtVVhaUFpncG5hdnp0aU9uSk5fbHcwaEJBQllYdElxbUdKQVFDUVlxTEJwU0J4UUZjeUVVWURYaG5Qbm55VFFzTkRXTURsS1NCY1MyR1RBaWFJNkg4MVY5ekp4eGxULWQ3V2JiMGFKckxkanQ2MTlVWlg1NDIwVjFwM2VGdW16bzgxVlpOUEt4akNCcjBfNG1pT3NmVlpzZVRqaVB6VQ?oc=5",
+     "source": "Cancer Nursing Today"
+    },
+    {
+     "title": "FDA Approves Teclistamab for Relapsed or Refractory Multiple Myeloma - Targeted Oncology",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcXg4dTU3bU9hc1F6cDRXUkdkQW9UTkxBWFpiZFRtVEU5cXZPTE9hSnZqMGljdVQzY1pCU3Fsd0ZxUlE3akQyTmVNTXA0cGptNFBXVVdRQklUM1RlWnFFM1AycncwMDFyNTdkMW5UcjF5Zkt1UmFfcWZqMmwtRi1mMDdVQ0NMQTRSYmlxc2x3?oc=5",
+     "source": "Targeted Oncology"
+    },
+    {
+     "title": "FDA approves teclistamab for relapsed or refractory multiple myeloma - U.S. Food and Drug Administration (.gov)",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ2l2dDE3cThhUENQVHJOYVBGLWoweWVNakhYR3pmSmJQTURJSHZ4ZlVRUHN3cHVMMXR2U2xaN3NXSzBRa00tTkdKcVFqNVBKUTZwaklNUW81UUhOd3dlZ29KYUdMbE95ZlhfMm00XzA4YjVlMnNyM1NfOWpoNHVGM0p2X3E4THJPMVdNYkZNNDROM1psX21aUm9ZcE9TaXBfSTV6NV9id1M1M00?oc=5",
+     "source": "U.S. Food and Drug Administration (.gov)"
+    }
+   ],
+   "title_ko": "FDA, 재발·불응성 다발성골수종 치료 옵션 확대 승인",
+   "summary": "FDA가 재발 또는 불응성 다발성골수종 치료 옵션을 확대했습니다."
+  },
+  {
+   "id": 395,
+   "title": "타그리소-항암 병용, EGFR 변이 진행성 폐암 5년 생존율 41% - 후생신보",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9YQnRYQzAzZnU2TW9WamF4Y0dFTi1KaFZlM2txeEpocW1tbVgxemVsTVQ4ckFHVGpVZ2Yza0VkLWdSSE0zbUE?oc=5",
+   "when": "2026-12-08T12:11:00+09:00",
+   "source": "후생신보",
+   "sources": [
+    "더바이오",
+    "메디소비자뉴스",
+    "의약일보",
+    "후생신보"
+   ],
+   "snippet": "타그리소-항암 병용, EGFR 변이 진행성 폐암 5년 생존율 41%    후생신보",
+   "cat": "trial",
+   "breast": false,
+   "score": 8.32,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "타그리소-항암 병용, EGFR 변이 진행성 폐암 5년 생존율 41% - 후생신보",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9YQnRYQzAzZnU2TW9WamF4Y0dFTi1KaFZlM2txeEpocW1tbVgxemVsTVQ4ckFHVGpVZ2Yza0VkLWdSSE0zbUE?oc=5",
+     "source": "후생신보"
+    },
+    {
+     "title": "타그리소·항암화학 병용, EGFR 변이 폐암 5년 생존율 41% 기록 : 병원·제약 - 의약일보",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPQnJEcmREZ25SaWJLcUZhdHJMTTB2TUV0WjFXYndaOVk0Qmhya29vcjFYNnUtNzBHVHRDSzYwNUcwc2M1ZW1lUVZMUEo1ZWp0Y1RDQg?oc=5",
+     "source": "의약일보"
+    },
+    {
+     "title": "‘타그리소’ 병용 EGFR 변이 진행성 폐암 5년 생존율 41%…사망 위험 28%↓ - 더바이오",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sQk5sU1hyOEt4LW9JVi1xb2xHaDNCblIzYUwzWENlQ2ZpWEhLdnhhSlRINldzUXFkcXVMbEN5RDdsUWFKMzMtLW9kSmFQcktEa3BJdlF3c19RdzhHaG9LeUVPazlOTVNGaE1HZ9IBcEFVX3lxTE5DQTZYdE1RbXhmNmw2Y3NzeC1Yc0FUd1FGTTJ2U3BsOGFKRlJsczZrbXZMdlFIWFE2a1hreWRrcUt2WnAyTzVXQ2hMaXhPY3dDR20ySFl1MWJ5V18wWVpSR0tkY0xTV1NIVmk5YU9LVnQ?oc=5",
+     "source": "더바이오"
+    },
+    {
+     "title": "‘타그리소’ 병용 EGFR 변이 진행성 폐암 5년 생존율 41%…사망 위험 28%↓ - 더바이오",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sQk5sU1hyOEt4LW9JVi1xb2xHaDNCblIzYUwzWENlQ2ZpWEhLdnhhSlRINldzUXFkcXVMbEN5RDdsUWFKMzMtLW9kSmFQcktEa3BJdlF3c19RdzhHaG9LeUVPazlOTVNGaE1HZ9IBcEFVX3lxTE5DQTZYdE1RbXhmNmw2Y3NzeC1Yc0FUd1FGTTJ2U3BsOGFKRlJsczZrbXZMdlFIWFE2a1hreWRrcUt2WnAyTzVXQ2hMaXhPY3dDR20ySFl1MWJ5V18wWVpSR0tkY0xTV1NIVmk5YU9LVnQ?oc=5",
+     "source": "더바이오"
+    },
+    {
+     "title": "타그리소 병용요법, EGFR 변이 폐암 5년 생존율 41% - 메디소비자뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCdWIxN09iemVCcXFRd1lmMHE0LVd5VGwyZE5QbmFZSUV0dV81ald6WXVCTGZ5eG9tMUlQdG15NnhpalNqdWprQXZNeng5dkdaZUxUaFJDTUVKQzVuN2stcUJhQ0pjZ29pTDczb0NDLVU4d9IBdkFVX3lxTE5jcDdfWkhXU01kLVYzRXpJV2hHN0trN3V0eDRuRTZZdjVMaWkyMGVvcUJYM2RFb2pyZUgxN3Z2UGVlSHR2Yk94SmNxcVR6SmY0WDIwRldYZmhkYWF4R2ExeU5DamlyUlJiTmplT1BvVzl5VTVreEE?oc=5",
+     "source": "메디소비자뉴스"
+    }
+   ],
+   "title_ko": "타그리소 항암 병용, EGFR 변이 진행성 폐암 5년 생존율 41%",
+   "summary": "타그리소와 항암제를 병용한 치료에서 EGFR 변이 진행성 폐암 환자의 5년 생존율이 41%로 보고됐습니다."
+  },
+  {
+   "id": 460,
+   "title": "대구경북첨단의료산업진흥재 국산 면역항암제 임상 2상 지원 나서 - 신경북뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPd1l5azluSjliLXdrMm05Z1NEUGZEbUpVb25MRENNdzlXMFMtdmIxRGVyVVJ6UWRocTBBTWttRlBIYzV0Z3MzUEw5S2tGSTRaM3hwZFgxYVo?oc=5",
+   "when": "2026-12-07T15:10:19+09:00",
+   "source": "신경북뉴스",
+   "sources": [
+    "경북도민일보",
+    "매일일보",
+    "신경북뉴스",
+    "한국경제"
+   ],
+   "snippet": "대구경북첨단의료산업진흥재 국산 면역항암제 임상 2상 지원 나서    신경북뉴스",
+   "cat": "other",
+   "breast": false,
+   "score": 8.03,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "대구경북첨단의료산업진흥재 국산 면역항암제 임상 2상 지원 나서 - 신경북뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPd1l5azluSjliLXdrMm05Z1NEUGZEbUpVb25MRENNdzlXMFMtdmIxRGVyVVJ6UWRocTBBTWttRlBIYzV0Z3MzUEw5S2tGSTRaM3hwZFgxYVo?oc=5",
+     "source": "신경북뉴스"
+    },
+    {
+     "title": "케이메디허브, 국산 면역항암제 임상 2상 지원 나서 - 한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53NVAzUHBqVkxmaEp0QW96MUd4LUNnZGNoZUZDTmZIaFl6NGJSMXdkalFsN1c5S2phZFNWMkJxbHRMdzNVZnNUSUZUajl1ZWdFLXpraUlfOTFLQQ?oc=5",
+     "source": "한국경제"
+    },
+    {
+     "title": "케이메디허브, 국산 면역항암제 임상 2상 지원 나서 - 한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53NVAzUHBqVkxmaEp0QW96MUd4LUNnZGNoZUZDTmZIaFl6NGJSMXdkalFsN1c5S2phZFNWMkJxbHRMdzNVZnNUSUZUajl1ZWdFLXpraUlfOTFLQQ?oc=5",
+     "source": "한국경제"
+    },
+    {
+     "title": "케이메디허브, 국산 면역항암제 임상 2상 지원 나서 - 경북도민일보",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9acDdvYjRhNDUyRWs3anlfdkVqZnJpOFV2S2FDd1VyY3h0dlVvb0loZ09wMGMzaDFrSTdHTVV3Nk0tN0VKdlNvbEJORndXNXdTYmlwcERIX0dDSUJtMktJQk5MYkxLYTFPcGc?oc=5",
+     "source": "경북도민일보"
+    },
+    {
+     "title": "케이메디허브, 국산 면역항암제 임상 2상 지원 나서 - 매일일보",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TaGJQVDZ3SU13LXlSX0lodXg3X3pRV0xJQzRuQUY4bnB5WXRJUUhYVGZ3eHJTbllJM3NUckZUZkpES2VKckpHbHJ2Z3U0dDZvS3RneFVlM3VVYkkwYVNvZFZXNi0?oc=5",
+     "source": "매일일보"
+    }
+   ],
+   "title_ko": "대구경북첨단의료산업진흥재단, 국산 면역항암제 임상 2상 지원",
+   "summary": "대구경북첨단의료산업진흥재단이 국산 면역항암제의 임상 2상을 지원하고 나섰습니다."
+  },
+  {
+   "id": 469,
+   "title": "에이비엘바이오 \"면역항암제 美패스트트랙 지정\" - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ZVJCLTRrZEtyZEJkV0lNSkhHV1oyNy11bmtTUDRsTzBqV1RHYlFRMUdHOC1CdExQQmJtSm9iTUVybTI3Z2w4emxzd2RkR1Brck52SU5hbmtnS2lYTU9SWtIBeEFVX3lxTE95c1k2TFlka2VxZDBNRC1aNFluTmFaTkhuNlJGeUxSaEVvNUdERHJ1OEZDNTZaUTBVVFB2enJvRWllNzJucEhxaTliRTBoUm9rNzJYcHd5UnRiRFJVWGJPUHhTQnNIRVFBLVFJUU1zUzR5RFNCTjBwbw?oc=5",
+   "when": "2026-12-07T09:20:38+09:00",
+   "source": "뉴시스",
+   "sources": [
+    "Chosunbiz",
+    "PRESS9",
+    "뉴스1",
+    "뉴시스"
+   ],
+   "snippet": "에이비엘바이오 \"면역항암제 美패스트트랙 지정\"    뉴시스",
+   "cat": "reg",
+   "breast": false,
+   "score": 8,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "에이비엘바이오 \"면역항암제 美패스트트랙 지정\" - 뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ZVJCLTRrZEtyZEJkV0lNSkhHV1oyNy11bmtTUDRsTzBqV1RHYlFRMUdHOC1CdExQQmJtSm9iTUVybTI3Z2w4emxzd2RkR1Brck52SU5hbmtnS2lYTU9SWtIBeEFVX3lxTE95c1k2TFlka2VxZDBNRC1aNFluTmFaTkhuNlJGeUxSaEVvNUdERHJ1OEZDNTZaUTBVVFB2enJvRWllNzJucEhxaTliRTBoUm9rNzJYcHd5UnRiRFJVWGJPUHhTQnNIRVFBLVFJUU1zUzR5RFNCTjBwbw?oc=5",
+     "source": "뉴시스"
+    },
+    {
+     "title": "에이비엘바이오 \"면역항암제 美패스트트랙 지정\" - 뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ZVJCLTRrZEtyZEJkV0lNSkhHV1oyNy11bmtTUDRsTzBqV1RHYlFRMUdHOC1CdExQQmJtSm9iTUVybTI3Z2w4emxzd2RkR1Brck52SU5hbmtnS2lYTU9SWtIBeEFVX3lxTE95c1k2TFlka2VxZDBNRC1aNFluTmFaTkhuNlJGeUxSaEVvNUdERHJ1OEZDNTZaUTBVVFB2enJvRWllNzJucEhxaTliRTBoUm9rNzJYcHd5UnRiRFJVWGJPUHhTQnNIRVFBLVFJUU1zUzR5RFNCTjBwbw?oc=5",
+     "source": "뉴시스"
+    },
+    {
+     "title": "에이비엘바이오 면역항암제 ‘ABL503’, FDA 패스트트랙 지정 - Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVMzbzJ1Zl9xMHUzdmRNczBZSzZDRzhnY05uSTM0cEtES1FqTy1hcjUyQXllVG5mRWpmSVktLTN1Q0FOeGVZcklsaUZ2dHZFckJTdjA4dTdwZDBTaGF0QTJVU19Oc0p0TjlVUkV2bFpzNVd6X3Yxcl9yOFA2bXVfQm1XVVhSelHSAZsBQVVfeXFMTUVadVljZWV3MTdCdEtIX1pmSTFnXzMxbWV3Qi1sSXdmSVBKaU9MYzA4OHRyRXdsR3RXeHU5NjdBZl9yVVZCZHpkaWpmY09IaXdPTXJsQWFFYkNkemx1UEY3OFpiN2ZUV3RpTlZVWTNDTWpEYWhNVEhUTURZTm5DYmNBYTR2VWFPS3h3OGc5MDJhSGptSUdhZGYwclk?oc=5",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "에이비엘바이오, 면역항암제 ABL503 美 패스트트랙 확보 - PRESS9",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vVjJlQURQR0xDSnBRQkhOdXY0QVNtTDlmcTVrTkUxdTc5WTRYbnc1dklnd0NTWVNJTE5BNW9jeWJTdlZJSWs4THBqTTJ4dTkyODFZb3FXanZGS2F2OThjZUlOQXBXZw?oc=5",
+     "source": "PRESS9"
+    },
+    {
+     "title": "에이비엘바이오, 면역항암제 ABL503 美 패스트트랙 확보 - PRESS9",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vVjJlQURQR0xDSnBRQkhOdXY0QVNtTDlmcTVrTkUxdTc5WTRYbnc1dklnd0NTWVNJTE5BNW9jeWJTdlZJSWs4THBqTTJ4dTkyODFZb3FXanZGS2F2OThjZUlOQXBXZw?oc=5",
+     "source": "PRESS9"
+    }
+   ],
+   "title_ko": "에이비엘바이오, 면역항암제 미국 패스트트랙 지정",
+   "summary": "에이비엘바이오의 면역항암제가 미국에서 패스트트랙 지정을 받았습니다."
+  },
+  {
+   "id": 289,
+   "title": "대웅제약, 美 카이뮨과 차세대 면역항암제 공동개발…항암 R&D 확대 - 더퍼블릭",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54RE9OekRVOTZNNE1DZk82V2RlX0RkOWZrckNTVHJNR3ltRm1vMlZQWUxXXzdSdkZpQXNzYlptS196MjA1bm1rR3Q5UzNTVDFZQnM4OXhtSk1yYmlxa1dWRnZ3Z0ZHMUdvTk5mT1VId9IBb0FVX3lxTE54RE9OekRVOTZNNE1DZk82V2RlX0RkOWZrckNTVHJNR3ltRm1vMlZQWUxXXzdSdkZpQXNzYlptS196MjA1bm1rR3Q5UzNTVDFZQnM4OXhtSk1yYmlxa1dWRnZ3Z0ZHMUdvTk5mT1VIdw?oc=5",
+   "when": "2026-12-09T21:37:50+09:00",
+   "source": "더퍼블릭",
+   "sources": [
+    "Korea IT Times",
+    "더퍼블릭",
+    "스마트경제"
+   ],
+   "snippet": "대웅제약, 美 카이뮨과 차세대 면역항암제 공동개발…항암 R&D 확대    더퍼블릭",
+   "cat": "biz",
+   "breast": false,
+   "score": 6.79,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "대웅제약, 美 카이뮨과 차세대 면역항암제 공동개발…항암 R&D 확대 - 더퍼블릭",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54RE9OekRVOTZNNE1DZk82V2RlX0RkOWZrckNTVHJNR3ltRm1vMlZQWUxXXzdSdkZpQXNzYlptS196MjA1bm1rR3Q5UzNTVDFZQnM4OXhtSk1yYmlxa1dWRnZ3Z0ZHMUdvTk5mT1VId9IBb0FVX3lxTE54RE9OekRVOTZNNE1DZk82V2RlX0RkOWZrckNTVHJNR3ltRm1vMlZQWUxXXzdSdkZpQXNzYlptS196MjA1bm1rR3Q5UzNTVDFZQnM4OXhtSk1yYmlxa1dWRnZ3Z0ZHMUdvTk5mT1VIdw?oc=5",
+     "source": "더퍼블릭"
+    },
+    {
+     "title": "대웅제약, 美 카이뮨과 차세대 면역항암제 공동개발…항암 R&D 확대 - 더퍼블릭",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54RE9OekRVOTZNNE1DZk82V2RlX0RkOWZrckNTVHJNR3ltRm1vMlZQWUxXXzdSdkZpQXNzYlptS196MjA1bm1rR3Q5UzNTVDFZQnM4OXhtSk1yYmlxa1dWRnZ3Z0ZHMUdvTk5mT1VId9IBb0FVX3lxTE54RE9OekRVOTZNNE1DZk82V2RlX0RkOWZrckNTVHJNR3ltRm1vMlZQWUxXXzdSdkZpQXNzYlptS196MjA1bm1rR3Q5UzNTVDFZQnM4OXhtSk1yYmlxa1dWRnZ3Z0ZHMUdvTk5mT1VIdw?oc=5",
+     "source": "더퍼블릭"
+    },
+    {
+     "title": "대웅제약, 美 카이뮨과 차세대 면역항암제 공동개발…항암 R&D 확대 - 더퍼블릭",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54RE9OekRVOTZNNE1DZk82V2RlX0RkOWZrckNTVHJNR3ltRm1vMlZQWUxXXzdSdkZpQXNzYlptS196MjA1bm1rR3Q5UzNTVDFZQnM4OXhtSk1yYmlxa1dWRnZ3Z0ZHMUdvTk5mT1VId9IBb0FVX3lxTE54RE9OekRVOTZNNE1DZk82V2RlX0RkOWZrckNTVHJNR3ltRm1vMlZQWUxXXzdSdkZpQXNzYlptS196MjA1bm1rR3Q5UzNTVDFZQnM4OXhtSk1yYmlxa1dWRnZ3Z0ZHMUdvTk5mT1VIdw?oc=5",
+     "source": "더퍼블릭"
+    },
+    {
+     "title": "대웅제약, 美 카이뮨과 차세대 면역항암제 공동개발… TCE 신약 확보 나서 - Korea IT Times",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53VlBWaGptWHd3YzFnWmVQX3lMcFl4bjAyUWJIS2U5Yl8tcUpSMjlyQ3poZEVPcG5VQ1FQWHRJTnhhbk9DU1pWcnRGVUZMV0NFVlprY3R3cmc4RzZta1AxcE4wUWk4VlF1S3JJSWhuNk0?oc=5",
+     "source": "Korea IT Times"
+    },
+    {
+     "title": "대웅제약, 美 카이뮨과 차세대 면역항암제 공동개발… TCE 신약 확보 나서 - Korea IT Times",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53VlBWaGptWHd3YzFnWmVQX3lMcFl4bjAyUWJIS2U5Yl8tcUpSMjlyQ3poZEVPcG5VQ1FQWHRJTnhhbk9DU1pWcnRGVUZMV0NFVlprY3R3cmc4RzZta1AxcE4wUWk4VlF1S3JJSWhuNk0?oc=5",
+     "source": "Korea IT Times"
+    }
+   ],
+   "title_ko": "대웅제약, 미국 카이뮨과 차세대 면역항암제 공동개발",
+   "summary": "대웅제약이 미국 카이뮨과 차세대 면역항암제를 공동개발하며 항암 연구개발을 확대합니다."
+  },
+  {
+   "id": 414,
+   "title": "말기 요로상피암·자궁경부암 신약 후보, 임상 3상서 효과 입증…허가 절차 착수 - 바이오북미디어",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MMFZmSlJqdHh4RjRwOU5JX1F0NDQ1eE5OT3VMTTUzMENHdTM3bFp5QUJ0ZV9wM0MxZU9TaWg4R0xNSHpiQ3ZEU1otbU5wOWJfTjhHWjRn?oc=5",
+   "when": "2026-12-08T04:07:00+09:00",
+   "source": "바이오북미디어",
+   "sources": [
+    "바이오북미디어"
+   ],
+   "snippet": "말기 요로상피암·자궁경부암 신약 후보, 임상 3상서 효과 입증…허가 절차 착수    바이오북미디어",
+   "cat": "reg",
+   "breast": false,
+   "score": 6.21,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "말기 요로상피암·자궁경부암 신약 후보, 임상 3상서 효과 입증…허가 절차 착수 - 바이오북미디어",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MMFZmSlJqdHh4RjRwOU5JX1F0NDQ1eE5OT3VMTTUzMENHdTM3bFp5QUJ0ZV9wM0MxZU9TaWg4R0xNSHpiQ3ZEU1otbU5wOWJfTjhHWjRn?oc=5",
+     "source": "바이오북미디어"
+    }
+   ],
+   "title_ko": "말기 요로상피암·자궁경부암 신약 후보, 임상 3상서 효과 입증 후 허가 절차 착수",
+   "summary": "말기 요로상피암과 자궁경부암 신약 후보가 임상 3상에서 효과를 입증하고 허가 절차에 들어갔습니다."
+  },
+  {
+   "id": 472,
+   "title": "ABL Bio's ABL503 receives FDA fast-track designation for acral melanoma - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZDVrM0FOSXVHLW9zU1pXVURtWWlfTDN0LTJFS052d0FRTzFBVTRJaUoyWmRlV1BlR2d1dFpJUUc0ZVlyX2dvVmIxa1A5WVZwWGtuUnFIS0tDRUZwRlpmc1FHeC01MlVvMkJDNUlHRXdWdGVuVDIyc3FZMjJhR1lBONIBlAFBVV95cUxOT2gwQllQOTBmN20wY0ljaWFaNnJHVU55dXltN1NNTFQxc2lINENkY21aRm1VSm1tVXRuTGZXQ2hOQ2NKNFBDQmNicEcxTXJRaFFmYWNxZUE0MVVWa1lZeVEydUlDeE9HUTd0VlNrYmZLTGdjQXphUDFhdGV0eWVBOElEaXJ0Q2ZGZ0lFNlh3QnhiZGNa?oc=5",
+   "when": "2026-12-07T09:00:00+09:00",
+   "source": "Chosunbiz",
+   "sources": [
+    "Chosunbiz",
+    "헤럴드경제"
+   ],
+   "snippet": "ABL Bio's ABL503 receives FDA fast-track designation for acral melanoma    Chosunbiz",
+   "cat": "reg",
+   "breast": false,
+   "score": 6,
+   "lang": "en",
+   "members": [
+    {
+     "title": "ABL Bio's ABL503 receives FDA fast-track designation for acral melanoma - Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZDVrM0FOSXVHLW9zU1pXVURtWWlfTDN0LTJFS052d0FRTzFBVTRJaUoyWmRlV1BlR2d1dFpJUUc0ZVlyX2dvVmIxa1A5WVZwWGtuUnFIS0tDRUZwRlpmc1FHeC01MlVvMkJDNUlHRXdWdGVuVDIyc3FZMjJhR1lBONIBlAFBVV95cUxOT2gwQllQOTBmN20wY0ljaWFaNnJHVU55dXltN1NNTFQxc2lINENkY21aRm1VSm1tVXRuTGZXQ2hOQ2NKNFBDQmNicEcxTXJRaFFmYWNxZUE0MVVWa1lZeVEydUlDeE9HUTd0VlNrYmZLTGdjQXphUDFhdGV0eWVBOElEaXJ0Q2ZGZ0lFNlh3QnhiZGNa?oc=5",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "ABL Bio's bispecific anticancer drug ABL503 receives FDA fast track designation - 헤럴드경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wQk1PQzMtdlktU0VWNTl6YW9DTUduOVFpd1o4b2lCT2wzb1BiOWRjMWNJRmRWVkNqbUJJbDNNODgtSXRGYVNMQ1Q5V09CNmxoaUNLS2dR?oc=5",
+     "source": "헤럴드경제"
+    }
+   ],
+   "title_ko": "에이비엘바이오 ABL503, 말단흑색종 FDA 패스트트랙 지정",
+   "summary": "에이비엘바이오의 ABL503이 말단흑색종 적응증에 대해 FDA 패스트트랙 지정을 받았습니다."
+  },
+  {
+   "id": 4,
+   "title": "같은 위암인데 왜 면역항암제 효과 다를까…'헬리코박터균'에 주목 - 중도일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYdTA4Q3kwemZhRERkNDgyaFdnRUR6TmRwdFZKeFRSU0FHa25UbkxuSnJ6c1ZvaUNxSU1YWk1XMURHVDMxdTlwUVdxN19sczQ5TGFOdUFSbEN2Q3RacjlLem1HOWk?oc=5",
+   "when": "2026-12-13T12:18:44+09:00",
+   "source": "중도일보",
+   "sources": [
+    "머니투데이",
+    "중도일보"
+   ],
+   "snippet": "같은 위암인데 왜 면역항암제 효과 다를까…'헬리코박터균'에 주목    중도일보",
+   "cat": "io",
+   "breast": false,
+   "score": 5.99,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "같은 위암인데 왜 면역항암제 효과 다를까…'헬리코박터균'에 주목 - 중도일보",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYdTA4Q3kwemZhRERkNDgyaFdnRUR6TmRwdFZKeFRSU0FHa25UbkxuSnJ6c1ZvaUNxSU1YWk1XMURHVDMxdTlwUVdxN19sczQ5TGFOdUFSbEN2Q3RacjlLem1HOWk?oc=5",
+     "source": "중도일보"
+    },
+    {
+     "title": "같은 위암인데 면역항암제 효과 왜 다를까…헬리코박터균서 단서 발견 - 머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXWUhNTjlCWDM0QkdHa3BDSWJZUWlTRTUxd2l4aXJpVndIWnJPRkx6eTd5Vzg0ZllDdVRMRnJicEFYYWdKQ2d3Z1hidlZqLWlnemFtcW5MNmdrQVhKc292UkVneThJZkXSAWxBVV95cUxNLTBIaWloTUZERzZDdHJfeUM5cV9hbHVLSmw1LU9EX0dVNGp4T0pIRXVteFdmbHVoMzRyRDJvUWlVWDFvTWsxMUJlUl9aY0p0eWRPbVVPYnR0U1FHbGw0cEFNWVVLbDJqZnl0bFY?oc=5",
+     "source": "머니투데이"
+    }
+   ],
+   "title_ko": "같은 위암인데 면역항암제 효과가 다른 이유, 헬리코박터균에 주목",
+   "summary": "같은 위암이라도 면역항암제 효과가 다른 이유로 헬리코박터균이 주목받고 있습니다."
+  },
+  {
+   "id": 15,
+   "title": "Nearly 40% of Patients Initiating CAR T Cell Therapy or Bispecifi - The National Law Review",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS1dpRlItZnJFVkRWUVpMbmJhX1dLME1KR3NlLWVmbUthbTFPTjN1MW1OTEZ1ZWd4cmZHdkVONnpjOGZORW5RdUpWd2I3NDVVYlVTVTZTVmtodkk2OVhmU2RoVjAxX09aam9QdEl1ZVc1V3NISzlUaEY3MXBlcU1ubDFmMHRiekl1UEJWalp2ejNTLVNUb3lHTVVwQmtmTWI0bThkRWg4YnlzdnNFMHhIT0VsOA?oc=5",
+   "when": "2026-12-13T09:55:32+09:00",
+   "source": "The National Law Review",
+   "sources": [
+    "City of Hope",
+    "The National Law Review"
+   ],
+   "snippet": "Nearly 40% of Patients Initiating CAR T Cell Therapy or Bispecifi    The National Law Review",
+   "cat": "cart",
+   "breast": false,
+   "score": 5.96,
+   "lang": "en",
+   "members": [
+    {
+     "title": "Nearly 40% of Patients Initiating CAR T Cell Therapy or Bispecifi - The National Law Review",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS1dpRlItZnJFVkRWUVpMbmJhX1dLME1KR3NlLWVmbUthbTFPTjN1MW1OTEZ1ZWd4cmZHdkVONnpjOGZORW5RdUpWd2I3NDVVYlVTVTZTVmtodkk2OVhmU2RoVjAxX09aam9QdEl1ZVc1V3NISzlUaEY3MXBlcU1ubDFmMHRiekl1UEJWalp2ejNTLVNUb3lHTVVwQmtmTWI0bThkRWg4YnlzdnNFMHhIT0VsOA?oc=5",
+     "source": "The National Law Review"
+    },
+    {
+     "title": "Nearly 40% of Patients Initiating CAR T Cell Therapy or Bispecific Antibodies - City of Hope",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0syY24tVDZrcm9CLTBWYkVQNEhLaGh2UDZtZ1VDa3pDT0RFTG9WT05STXdVUmROaXhMeHBmUm8yR3JtcGZvdDk1Z2lvYnctdHJ5UFBLc0YxOFlGd3hFM0VudjFQbW9ENUtNOXhCV2ZIM1pHZ1c2bzB5OE5GN21aLTBSSGJORHlGbV8yc0FzaWFXSVFUNXRwMU5GMHg4YWItdkNJcFM3eWQ0QQ?oc=5",
+     "source": "City of Hope"
+    }
+   ],
+   "title_ko": "CAR-T 또는 이중항체 치료를 시작하는 환자의 약 40%",
+   "summary": "CAR-T 세포치료 또는 이중항체 치료를 시작하는 환자 중 약 40%에 관한 보고입니다."
+  }
+ ],
+ "breast": [
+  {
+   "id": 57,
+   "title": "Upfront Camizestrant Misses PFS End Point in ER+/HER2– Breast Cancer - CancerNetwork",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUXB0MTNYNDJzQVVoSktGNzg3Ujh1RXZaM0VmWW1BYVlhS2tUWTV5STMzamxKQmo3ZG9fMUpuYUpoMFptNGV4WTg1SU1sdzg0VUM3SWF1YlhqX2ZNRTJTV0pZbGpidEYxV1didjZ0d21PY29IVnA4c1NFWXZhbEJQM2xhQm1iUndYR2ZybDJyUUpSaF9uQURqZDg1NWVsa0FGanZZ?oc=5",
+   "when": "2026-12-12T07:47:45+09:00",
+   "source": "CancerNetwork",
+   "sources": [
+    "CancerNetwork",
+    "OncLive"
+   ],
+   "snippet": "Upfront Camizestrant Misses PFS End Point in ER+/HER2– Breast Cancer    CancerNetwork",
+   "cat": "trial",
+   "breast": true,
+   "score": 5.6,
+   "lang": "en",
+   "members": [
+    {
+     "title": "Upfront Camizestrant Misses PFS End Point in ER+/HER2– Breast Cancer - CancerNetwork",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUXB0MTNYNDJzQVVoSktGNzg3Ujh1RXZaM0VmWW1BYVlhS2tUWTV5STMzamxKQmo3ZG9fMUpuYUpoMFptNGV4WTg1SU1sdzg0VUM3SWF1YlhqX2ZNRTJTV0pZbGpidEYxV1didjZ0d21PY29IVnA4c1NFWXZhbEJQM2xhQm1iUndYR2ZybDJyUUpSaF9uQURqZDg1NWVsa0FGanZZ?oc=5",
+     "source": "CancerNetwork"
+    },
+    {
+     "title": "Upfront Camizestrant Misses PFS End Point in ER+/HER2– Breast Cancer - CancerNetwork",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUXB0MTNYNDJzQVVoSktGNzg3Ujh1RXZaM0VmWW1BYVlhS2tUWTV5STMzamxKQmo3ZG9fMUpuYUpoMFptNGV4WTg1SU1sdzg0VUM3SWF1YlhqX2ZNRTJTV0pZbGpidEYxV1didjZ0d21PY29IVnA4c1NFWXZhbEJQM2xhQm1iUndYR2ZybDJyUUpSaF9uQURqZDg1NWVsa0FGanZZ?oc=5",
+     "source": "CancerNetwork"
+    },
+    {
+     "title": "First-Line Camizestrant Plus Palbociclib Misses PFS End Point in ER+/HER2– Advanced Breast Cancer - OncLive",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDBBQmx4MWhhcUQtekJvQ3JuVXJMMDd5N0Z0Vmx0MUs0RVN1U21TUzI3cUFmQWdkMjhXU2F5dndxeERCak4wTEJEUzVva2o3RUJfbFRtSDZPellmY0V4aTBKdV9ONlVVWE1KcEoxYkdMZlFZUnhFQzk5dm9mV2Z1TDQyUzlfaDRRUjhFVmQxTk96VXNvaWtXLWljUUpQdU44cm9xNnNPMm9DS3BHd1pwR2JvX1M4cnZFV2NIQzRRVVdKQQ?oc=5",
+     "source": "OncLive"
+    }
+   ],
+   "title_ko": "카미제스트란트, ER+/HER2- 유방암 1차 치료 임상서 PFS 평가변수 미충족",
+   "summary": "카미제스트란트 1차 치료가 ER+/HER2- 유방암 임상에서 무진행생존기간 평가변수를 충족하지 못했습니다."
+  },
+  {
+   "id": 91,
+   "title": "머크·켈룬, 삼중음성유방암 ADC 사크-TMT 3상서 질병 진행·사망 위험 59%↓ - 바이오북미디어",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMQjZZNW56d18xTjJqX2pIRTh0Uy1BSTFEOUIyc2hmYncxcl8zRUc2aVpURWo0NVl0T0pCZThjYzR5ZVUzR05lWjdSd0NXaVFPc0NWZEVn?oc=5",
+   "when": "2026-12-11T23:10:00+09:00",
+   "source": "바이오북미디어",
+   "sources": [
+    "바이오북미디어"
+   ],
+   "snippet": "머크·켈룬, 삼중음성유방암 ADC 사크-TMT 3상서 질병 진행·사망 위험 59%↓    바이오북미디어",
+   "cat": "trial",
+   "breast": true,
+   "score": 5.48,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "머크·켈룬, 삼중음성유방암 ADC 사크-TMT 3상서 질병 진행·사망 위험 59%↓ - 바이오북미디어",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMQjZZNW56d18xTjJqX2pIRTh0Uy1BSTFEOUIyc2hmYncxcl8zRUc2aVpURWo0NVl0T0pCZThjYzR5ZVUzR05lWjdSd0NXaVFPc0NWZEVn?oc=5",
+     "source": "바이오북미디어"
+    }
+   ],
+   "title_ko": "머크·켈룬, 삼중음성유방암 ADC 사크-TMT 3상서 질병 진행·사망 위험 59% 감소",
+   "summary": "머크와 켈룬의 ADC 사크-TMT가 삼중음성유방암 3상에서 질병 진행 또는 사망 위험을 59% 낮췄습니다."
+  },
+  {
+   "id": 186,
+   "title": "Roche data strengthen Wilserdly’s potential as new standard of care in early-stage breast cancer - Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaGFZUGdOTHFLZmRXblN3NWN5OGVlaGFub1J3QlRiaEpXejgwMEtXU3NBWlVVclEzNElHWWZ6WFVacXM3VFpZN1R1VE1jOG5sMVFneldSQ09RcV9OUVVkY0JVMk1RNE9DR01OQ251cFY1ZGVQOTdIejE0b0ZaZEFleTd4RWVrVjBxOUEwbURabDdOMXJFMFpaTnFhcG13aVZMM0F5d0RneXdFS0MyVzNhbE9zUmxXUURibHcxeDRzODhpRmVhY19CeE5YMWM0Y2NCM05QZndaX0N3YWw0SklRZktlU1VGQ0o0VmJn0gHrAUFVX3lxTE5oYVlQZ05McUtmZFduU3c1Y3k4ZWVoYW5vUndCVGJoSld6ODAwS1dTc0FaVVVyUTM0SUdZZnpYVVpxczdUWlk3VHVUTWM4bmwxUWd6V1JDT1FxX05RVWRjQlUyTVE0T0NHTU5DbnVwVjVkZVA5N0h6MTRvRlpkQWV5N3hFZWtWMHE5QTBtRFpsN04xckUwWlpOcWFwbXdpVkwzQXl3RGd5d0VLQzJXM2FsT3NSbFdRRGJsdzF4NHM4OGlGZWFjX0J4TlgxYzRjY0IzTlBmd1pfQ3dhbDRKSVFmS2VTVUZDSjRWYmc?oc=5",
+   "when": "2026-12-10T22:00:00+09:00",
+   "source": "Indian Pharma Post",
+   "sources": [
+    "Indian Pharma Post",
+    "The Manila Times"
+   ],
+   "snippet": "Roche data strengthen Wilserdly’s potential as new standard of care in early-stage breast cancer    Indian Pharma Post",
+   "cat": "trial",
+   "breast": true,
+   "score": 5.13,
+   "lang": "en",
+   "members": [
+    {
+     "title": "Roche data strengthen Wilserdly’s potential as new standard of care in early-stage breast cancer - Indian Pharma Post",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaGFZUGdOTHFLZmRXblN3NWN5OGVlaGFub1J3QlRiaEpXejgwMEtXU3NBWlVVclEzNElHWWZ6WFVacXM3VFpZN1R1VE1jOG5sMVFneldSQ09RcV9OUVVkY0JVMk1RNE9DR01OQ251cFY1ZGVQOTdIejE0b0ZaZEFleTd4RWVrVjBxOUEwbURabDdOMXJFMFpaTnFhcG13aVZMM0F5d0RneXdFS0MyVzNhbE9zUmxXUURibHcxeDRzODhpRmVhY19CeE5YMWM0Y2NCM05QZndaX0N3YWw0SklRZktlU1VGQ0o0VmJn0gHrAUFVX3lxTE5oYVlQZ05McUtmZFduU3c1Y3k4ZWVoYW5vUndCVGJoSld6ODAwS1dTc0FaVVVyUTM0SUdZZnpYVVpxczdUWlk3VHVUTWM4bmwxUWd6V1JDT1FxX05RVWRjQlUyTVE0T0NHTU5DbnVwVjVkZVA5N0h6MTRvRlpkQWV5N3hFZWtWMHE5QTBtRFpsN04xckUwWlpOcWFwbXdpVkwzQXl3RGd5d0VLQzJXM2FsT3NSbFdRRGJsdzF4NHM4OGlGZWFjX0J4TlgxYzRjY0IzTlBmd1pfQ3dhbDRKSVFmS2VTVUZDSjRWYmc?oc=5",
+     "source": "Indian Pharma Post"
+    },
+    {
+     "title": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer - The Manila Times",
+     "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQb2V2VGRNRUNhY2FaaFVVZ01vVGFqQ2lOR0RTbVRBLVgzTjBzOVZVd3FXVFNiSm04LUVnS1l2NUJQQXA0bkZNSGk2WlJPNW9TTHZLaUNDU2poSWI5bUNiZS1UMmRZSzI1VjMyT3ZRNXJpYzd1WUpCUmhPRHc3emQybXhzVU1BYWx0aUJBLUNxQ1l5SDFIZ2FlckMxQU1fdFdxVlU3bHFiWnQ3SFlzeDEwUm9tMU9TY054ZEhNVldKcFJvbEVWMVJER1RzNm5ocWpNTVN5b0VwZm1MMlA2cWtkTFpmOTZDNC1mc1ZTRW5IOFMxNkFzNDdmd09sNE9ncFBIQmt4b3VaYTAyMkZyU3dzVDNBUER1Z20zY3daeW5iMVR6TFdJeWFkLTA1WkzSAbICQVVfeXFMT01wNnBRbFZjNG5aaDJDdlhPV0VJZGg0eFEydW95VUF0TE1QODk2ZE9uYUJnQ2JxZTdFSGJpeGVBNXoyWlN1dmpwajRQaVhxYy00VmFkczdxSEJwaDJtaGlZTFFRVUIwTWxTOC1yX3N6VXE1SUV6YTdBQUpZTFRuQTUtSlh3UzhhbEdJdHlwTUttZXozSUlUdFVrUHlNOHB2dVFpZ3FELVl6cUZ4U3Z5NmRDM3IzeUw3aHNPV3dYVnBOc1EtaE4zbVBlSUcwdkZqcnhKR2xjVV80Z1VDczNXU01FRzN5eUh2cFFRN0ZBZHVKQzJHYnVYXzIyZUxHZWZ4eEt5WEpndEV4LWNFczJwT3NCRE03Z0hTZ3RwS1FJUnZqOTd6bTU5SFJNc2wtZFhuWUVn?oc=5",
+     "source": "The Manila Times"
+    }
+   ],
+   "title_ko": "로슈 데이터, 윌서들리의 초기 유방암 새 표준치료 가능성 강화",
+   "summary": "로슈의 데이터가 윌서들리가 초기 유방암의 새로운 표준치료가 될 잠재력을 강화했습니다."
+  }
+ ],
+ "total_clusters": 498
+}
