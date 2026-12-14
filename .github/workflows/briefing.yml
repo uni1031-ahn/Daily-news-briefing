@@ -76,6 +76,8 @@ jobs:
           
       - name: 누적 데이터 저장 (data/ 커밋)
         if: ${{ !cancelled() && steps.guard.outputs.skip != 'true' }}
+        env:
+          MAIL_SENT: ${{ (github.event_name == 'schedule' || inputs.send_mail) && '1' || '0' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -83,7 +85,12 @@ jobs:
           if git diff --cached --quiet; then
             echo "저장할 변경 없음"
           else
-            git commit -m "archive: $(TZ=Asia/Seoul date +%F)"
+            # 메일을 보낸 실행만 'archive: 날짜'로 기록합니다(메일 없는 테스트 실행이 오늘 분 발송을 막지 않도록).
+            if [ "$MAIL_SENT" = "1" ]; then
+              git commit -m "archive: $(TZ=Asia/Seoul date +%F)"
+            else
+              git commit -m "archive-nomail: $(TZ=Asia/Seoul date +%F)"
+            fi
             git pull --rebase --autostash
             git push
           fi
