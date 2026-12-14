@@ -13,6 +13,10 @@ on:
         description: "브리핑 메일을 실제로 발송 (끄면 저장만 하고 발송 안 함)"
         type: boolean
         default: false
+      only_if_missing:
+        description: "오늘 분이 이미 처리됐으면 건너뛰기 (Apps Script 자동 요청용)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # data/ 폴더에 누적 저장 결과를 커밋하기 위해 필요
@@ -35,7 +39,7 @@ jobs:
         run: |
           TODAY=$(TZ=Asia/Seoul date +%F)
           SKIP=false
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.only_if_missing }}" = "true" ]; then
             if git log --format=%s -n 60 | grep -qx "archive: $TODAY"; then
               SKIP=true
               echo "오늘($TODAY) 분은 이미 처리됨 - 건너뜁니다"
