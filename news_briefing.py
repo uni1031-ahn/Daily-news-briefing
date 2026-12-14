@@ -56,7 +56,7 @@ PER_CATEGORY = int(os.getenv("PER_CATEGORY", "5") or "5")          # 카테고�
 SUMMARY_CHARS = int(os.getenv("SUMMARY_CHARS", "230") or "230")    # 요약문 최대 글자 수 (줄이면 메일이 촘촘해짐)
 ROW_PAD = int(os.getenv("ROW_PAD", "4") or "4")                    # 표 행의 위아래 여백(px). 작을수록 촘촘함
 RUN_INFO = {"note": "", "warn": False}     # 메일 상단에 표시할 수집 현황(2차 수집 모듈이 채움)
-BUILD = "v3.28-contra"                                             # 메일 맨 아래에 표시되는 버전 (새 코드 적용 확인용)
+BUILD = "v3.29-contra"                                             # 메일 맨 아래에 표시되는 버전 (새 코드 적용 확인용)
 
 SOURCES = {
     "보험": {
@@ -1032,6 +1032,8 @@ def ai_merge_same_event(field: str, clusters) -> int:
             plan.append(sorted(idx))
     if sum(len(g) - 1 for g in plan) > 0.3 * len(cand):
         print(f"[AI 이상·{field}·1차] {len(cand)}건 중 {sum(len(g) - 1 for g in plan)}건을 합치라는 결과는 과도해 쓰지 않습니다")
+        for g in plan[:12]:                    # 원인 확인용: 어떤 묶음을 제안했는지 남깁니다
+            print("   · 제안 묶음: " + " | ".join(cand[i]["articles"][0]["title"][:28] for i in g))
         return 0
     removed = set()
     for g in plan:
