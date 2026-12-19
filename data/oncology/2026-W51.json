@@ -1,0 +1,418 @@
+{
+ "week": "2026-W51",
+ "start": "2026-12-13",
+ "end": "2026-12-20",
+ "headline": "위암 속 헬리코박터균이 면역항암제 효과를 떨어뜨린다는 연구와 계명대 연구팀의 면역항암제 효과 증진 신물질 개발 소식이 있었습니다. FDA는 ALK 융합 동반진단 검사 MI Cancer Seek과 50세 이상 다중암 검출 검사를 승인했으며, 림프종 3상에서는 엡코리타맙과 레날리도마이드 조합이 진행 위험을 60% 낮췄습니다.",
+ "demo": false,
+ "trend": {
+  "CAR-T": 59,
+  "ADC": 8,
+  "bispecific": 16,
+  "radioligand": 0,
+  "KRAS": 0,
+  "PD-1": 1,
+  "HER2": 11,
+  "TROP2": 1,
+  "in vivo CAR-T": 3,
+  "GLP-1": 1,
+  "TCE": 1,
+  "CDK4/6": 1,
+  "PROTAC": 0,
+  "mRNA vaccine": 6
+ },
+ "top": [
+  {
+   "id": 184,
+   "title": "위암 속 헬리코박터균, 면역항암제 효과 떨어뜨린다 - 시사저널",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzUXhCUmdraUVQaVJJV0tYZkVURVA2dVNTTVQ2N1BWQWVHWWRxRUNPLWl1cEk5bE1hajRNQm1XT0tYOWhFam5TNnF0Umc2TEZueVNodFhYbTdiTVQyWktzQWw3S29nQlVmeC0yU0pzb9IBc0FVX3lxTFA2RS1LZm1DWUh0ODIzTmNpSjk1Wm5yNjdHbzlyQWwtcG5Uc0RadGpiR3BZZ0pVNXJDbVRoRFhiM1o4RDlkc1A1Snc3WlpXS3gzcjNyXzk2VXBKZ0J4VUwza0pRSk9sdlBVY25QWFpRdTE3TjQ?oc=5",
+   "when": "2026-12-16T09:39:57+09:00",
+   "source": "시사저널",
+   "sources": [
+    "e-의료정보",
+    "www.twig24.com",
+    "동아일보",
+    "메디컬투데이",
+    "시사저널",
+    "아이뉴스24",
+    "전남일보|진일보",
+    "지디넷코리아",
+    "캔서앤서",
+    "후생신보"
+   ],
+   "snippet": "위암 속 헬리코박터균, 면역항암제 효과 떨어뜨린다    시사저널",
+   "cat": "io",
+   "breast": false,
+   "score": 20.78,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "위암 속 헬리코박터균, 면역항암제 효과 떨어뜨린다 - 시사저널",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzUXhCUmdraUVQaVJJV0tYZkVURVA2dVNTTVQ2N1BWQWVHWWRxRUNPLWl1cEk5bE1hajRNQm1XT0tYOWhFam5TNnF0Umc2TEZueVNodFhYbTdiTVQyWktzQWw3S29nQlVmeC0yU0pzb9IBc0FVX3lxTFA2RS1LZm1DWUh0ODIzTmNpSjk1Wm5yNjdHbzlyQWwtcG5Uc0RadGpiR3BZZ0pVNXJDbVRoRFhiM1o4RDlkc1A1Snc3WlpXS3gzcjNyXzk2VXBKZ0J4VUwza0pRSk9sdlBVY25QWFpRdTE3TjQ?oc=5",
+     "source": "시사저널"
+    },
+    {
+     "title": "위암 조직에 남은 헬리코박터균, 면역항암제 효과 떨어뜨릴 수 있다 - 캔서앤서",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2a0dHZEhLOUdmSkRqV0JRYlVCTkdlM2pqQXZJX3ZBOWtDdFdMaE9IN2ZfT09nRkQ5NlRFTmczdzZlR2ZMZ0Y4UG02bDNOM1F1UXJfOGpYaDg2NzdBbElKeHlWUTNoSnNGSnFmeFlDM1o?oc=5",
+     "source": "캔서앤서"
+    },
+    {
+     "title": "위암 유발 헬리코박터균, 면역항암제 효과도 떨어뜨린다 - 후생신보",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0wZW5qUFpndGthRnR4aE9uM0xMOUpPNE1yOUJuelAwS0t5UVpfU1JHaXdjZU0yWVBGVkIxRVVYOUdRTG5D?oc=5",
+     "source": "후생신보"
+    },
+    {
+     "title": "위암 유발 헬리코박터균, 면역항암제 효과도 떨어뜨린다 - 동아일보",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGUkdGd0NyZWxaODc1WlQyeWRaeVBsd3prRkhyYm1meWpsRHdxSEZHYUMweWxyQWtrZFZYeGdkQ3F2SHZueGFyYmpHLXBsVlIzb29STWg4cmF5U1lELW43QTNsaERmU0NzbWU1NEVJa9IBZkFVX3lxTE1nWVN6WGd5Vk9JWGg5RUZySXhxbVhJdFhaYXozZzh1ODlKQ3ZVdndhV3ZkLWR6QmpXRjh4Zjk3aG9nTnFaZVVvU0hCbTE4enFndEFsbTE3UUNCaWFIOVVMQVNxVGVTdw?oc=5",
+     "source": "동아일보"
+    },
+    {
+     "title": "위암 조직에 남은 헬리코박터균, 면역항암제 치료 효과 떨어뜨린다 - www.twig24.com",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XazNKNThhVWZlejk1d1BvX2l0enZrcGRNRG13cFFPdnV4X0FFTDFueUtwMFF0ZTR3cHk1cXNibUV5aGxNZXJQcFNTQ3NzU0kycENJX2N0WjFkSXZCczBUN2oyUUdaNWlPcFQyVkdhNlFEYmgtWThEbE5R?oc=5",
+     "source": "www.twig24.com"
+    }
+   ],
+   "title_ko": "위암 속 헬리코박터균, 면역항암제 효과 떨어뜨려",
+   "summary": "위암 조직 속 헬리코박터균이 면역항암제의 효과를 떨어뜨린다는 내용입니다."
+  },
+  {
+   "id": 118,
+   "title": "계명대 연구팀, 면역항암제 효과 높이는 신물질 개발 - 경북신문",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyTFdxazNCWnExUm1DcHV2SkhWdWdvN0FWaHdoNzhSTElNTkJwOGVIQVBqZWVQcDZPX2ZtZXQwVmY2ZTcyWGpKVFNrOFpSQ0tCZ2M0TFFQcG0?oc=5",
+   "when": "2026-12-17T12:52:00+09:00",
+   "source": "경북신문",
+   "sources": [
+    "경북신문",
+    "교수신문",
+    "국제i저널",
+    "뉴시스",
+    "매일신문"
+   ],
+   "snippet": "계명대 연구팀, 면역항암제 효과 높이는 신물질 개발    경북신문",
+   "cat": "io",
+   "breast": false,
+   "score": 11.16,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "계명대 연구팀, 면역항암제 효과 높이는 신물질 개발 - 경북신문",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyTFdxazNCWnExUm1DcHV2SkhWdWdvN0FWaHdoNzhSTElNTkJwOGVIQVBqZWVQcDZPX2ZtZXQwVmY2ZTcyWGpKVFNrOFpSQ0tCZ2M0TFFQcG0?oc=5",
+     "source": "경북신문"
+    },
+    {
+     "title": "계명대 교수팀, 면역항암제 치료 효과 높이는 신물질 개발 - 국제i저널",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tZHRUQTF4cnRqUXNFaXRELXA3WDUwc3VhV0t5bFFTUG1MZTBaU19EVFU2emVEUURzTkx2WmM4dUw5blhVYVF5Yjdrd0N3cjRFVW42ZVkwUHJmVDhLMHgxTVRQRGR6VDQ?oc=5",
+     "source": "국제i저널"
+    },
+    {
+     "title": "계명대 서지혜·서영호 교수팀, 면역항암제 효과 높이는 신물질 개발 - 교수신문",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44VUsxUjM1MEsxRFpybHpxbmRDdkFlZ1ZmZktsRF95Vmw5MVBIUHJ3bkNPYjhOV0Q1OHRqeDlwanhEbnYxMkctZ25iR2cwY2lWdGNXbjRZbEc3YU13cmRGclNLZUJVTXM?oc=5",
+     "source": "교수신문"
+    },
+    {
+     "title": "계명대, 면역항암제 치료효과 향상 신물질 개발 - 뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LazVDYXFBN3JxNVlWWTFacXJXTUxiVFIzWEhyeHRkZG1tblJvLUQ0U0NLejB2TGUtdEY2d00zQU1SQlhRMkRYdF9pRTdRMEdHUHdXWU1RZExCTDZaR1pBb9IBeEFVX3lxTE03Z2ZsR2tVQ0tHT3QyUDBRN291M0RzcXdselhlcmpVaW93Y0pFX3Myak5iWWFDa2VTUWdSMlZHQWZDT3BjV2RGbVNwMk9oUGxxLWZGQU9kbXhJMDRmSmROZXJPMUhOb3RBc01PZTVDYmlpSmVQY1FOVQ?oc=5",
+     "source": "뉴시스"
+    },
+    {
+     "title": "암세포 환경 바꿔 면역항암제 효과↑… 계명대 연구팀, 신물질 개발 - 매일신문",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92Vm1DckdfMlhncDNCNjlzMFN0SjBTR2hRcU9SZkF2RWhSRlc2OVNNOXAtdzhpU2ZlYWQ5ZFVHSmVqRXg0TDFJZlYwTDZleDJUc1AtaVE5UENpRTU5V0dVeTRn?oc=5",
+     "source": "매일신문"
+    }
+   ],
+   "title_ko": "계명대 연구팀, 면역항암제 효과 높이는 신물질 개발",
+   "summary": "계명대 연구팀이 면역항암제의 효과를 높이는 신물질을 개발했습니다."
+  },
+  {
+   "id": 44,
+   "title": "진행성 간암·만성콩팥병 대상 첨단재생의료 임상연구 2건 승인 - 경기메디뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTMUFJaHp6WkZWSlB2V1poZWh3LXRPdWxUU3p5emVjS0FnMTQtSFpCUUpKQTFSZ2JvMXAwaUpvQWVLS2xXbVpFOGQ4eGNIMTJUOVpqRWdiREdMQ2o0NlVMXzcxaHZfdlFGckE?oc=5",
+   "when": "2026-12-18T16:17:21+09:00",
+   "source": "경기메디뉴스",
+   "sources": [
+    "경기메디뉴스",
+    "뉴스더보이스헬스케어"
+   ],
+   "snippet": "진행성 간암·만성콩팥병 대상 첨단재생의료 임상연구 2건 승인    경기메디뉴스",
+   "cat": "reg",
+   "breast": false,
+   "score": 7.54,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "진행성 간암·만성콩팥병 대상 첨단재생의료 임상연구 2건 승인 - 경기메디뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTMUFJaHp6WkZWSlB2V1poZWh3LXRPdWxUU3p5emVjS0FnMTQtSFpCUUpKQTFSZ2JvMXAwaUpvQWVLS2xXbVpFOGQ4eGNIMTJUOVpqRWdiREdMQ2o0NlVMXzcxaHZfdlFGckE?oc=5",
+     "source": "경기메디뉴스"
+    },
+    {
+     "title": "간암·만성콩팥병 환자 대상 첨단재생의료 임상연구 '승인' - 뉴스더보이스헬스케어",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vV1BQWnFXZHJYaVktbmZVR1hTc2p4M21xZWZXcUl0Wm9TWGVxMzM1ckpsLUFzZkdnWDNrS3dqa3oxbGI3OTI3cHRrNGFpMXVvckI5V0xPWDF1NGxaYmo2b3ZDS1k5aDVuTVNsaWFXOA?oc=5",
+     "source": "뉴스더보이스헬스케어"
+    }
+   ],
+   "title_ko": "진행성 간암·만성콩팥병 대상 첨단재생의료 임상연구 2건 승인",
+   "summary": "진행성 간암과 만성콩팥병을 대상으로 한 첨단재생의료 임상연구 2건이 승인되었습니다."
+  },
+  {
+   "id": 49,
+   "title": "현대바이오, 전립선암 치료제 '치료목적 사용승인' 최대 24명 신청 - 생생비즈플러스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6TlBCakFMLW1nR3ZGU3JheHdGaHRHbmluYkxHVUtVR0F0UFNFUzdvOTNLMWc2VDRpeDdjaTNkV2JhY2gyVFlEb3Y4d3EtN0pBRHZ1VXZhMmlfeHVnSFB0LWUzUlQ4TjkydzFYaw?oc=5",
+   "when": "2026-12-18T14:56:15+09:00",
+   "source": "생생비즈플러스",
+   "sources": [
+    "생생비즈플러스",
+    "포인트경제"
+   ],
+   "snippet": "현대바이오, 전립선암 치료제 '치료목적 사용승인' 최대 24명 신청    생생비즈플러스",
+   "cat": "reg",
+   "breast": false,
+   "score": 7.52,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "현대바이오, 전립선암 치료제 '치료목적 사용승인' 최대 24명 신청 - 생생비즈플러스",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6TlBCakFMLW1nR3ZGU3JheHdGaHRHbmluYkxHVUtVR0F0UFNFUzdvOTNLMWc2VDRpeDdjaTNkV2JhY2gyVFlEb3Y4d3EtN0pBRHZ1VXZhMmlfeHVnSFB0LWUzUlQ4TjkydzFYaw?oc=5",
+     "source": "생생비즈플러스"
+    },
+    {
+     "title": "현대바이오, 전립선암 치료목적 사용승인 신청…최대 24명 무상 공급 - 포인트경제",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hVWF1Z3I1d0lVX3ZzRUZxZ3E3Mm8xeGRFWlpBM0YzQTYxYXhrR2I1cjlNeUlHOEphS1JDVUc3aklEbmVDb25JUWlTeTZYZ1VjLWU4aUNHQVdQSnh3cnE2VTRDRGxzYUFEOVE?oc=5",
+     "source": "포인트경제"
+    }
+   ],
+   "title_ko": "현대바이오, 전립선암 치료제 '치료목적 사용승인' 최대 24명 신청",
+   "summary": "현대바이오가 전립선암 치료제에 대해 치료목적 사용승인을 최대 24명까지 신청했습니다."
+  },
+  {
+   "id": 68,
+   "title": "수원특례시, 30호 기업 유치…차세대 면역항암제 개발기업 머스트바이오(주) - 시사 앤 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XWGNvS0U2WTlFUm5fdDFBdFlGOHpWMHJnRzFYczVXU2JScDRReWRjNTQ2VFk0MURvQ3pvdVZEVHlMaUdTamFqYXhweFk?oc=5",
+   "when": "2026-12-18T10:12:32+09:00",
+   "source": "시사 앤 뉴스",
+   "sources": [
+    "경기뉴스광장",
+    "시사 앤 뉴스",
+    "연합뉴스"
+   ],
+   "snippet": "수원특례시, 30호 기업 유치…차세대 면역항암제 개발기업 머스트바이오(주)    시사 앤 뉴스",
+   "cat": "biz",
+   "breast": false,
+   "score": 7.45,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "수원특례시, 30호 기업 유치…차세대 면역항암제 개발기업 머스트바이오(주) - 시사 앤 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XWGNvS0U2WTlFUm5fdDFBdFlGOHpWMHJnRzFYczVXU2JScDRReWRjNTQ2VFk0MURvQ3pvdVZEVHlMaUdTamFqYXhweFk?oc=5",
+     "source": "시사 앤 뉴스"
+    },
+    {
+     "title": "수원시, 30호 기업 유치…차세대 면역항암제 개발기업 머스트바이오 - 경기뉴스광장",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sNGwtV2RfakN2RGE5QzVQRXQzSm1zN2M5SUx6OVFuLXYzeThwelpQTGRPaE1oY0xzbGRGTGZmVkcxbGg3UzZpdUFzRTAxSC1hOE92U0YtZUdBdGxKNjRaMC1n?oc=5",
+     "source": "경기뉴스광장"
+    },
+    {
+     "title": "수원특례시, 30호 기업 유치…차세대 면역항암제 개발기업 머스트바이오(주) - 연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XRkdJTnVGZDhBTUxwOXA5dW5BOThudU5MbjdqT3ZXSHYwSklaYXhtdDZveHVqMFFubUJSTy10eE5td2JkY2RvTHdRNjA3dmtYMU83MW1sTGFQbXM?oc=5",
+     "source": "연합뉴스"
+    }
+   ],
+   "title_ko": "수원특례시, 30호 기업 유치…차세대 면역항암제 개발기업 머스트바이오",
+   "summary": "수원특례시가 차세대 면역항암제 개발기업 머스트바이오를 30호 기업으로 유치했습니다."
+  },
+  {
+   "id": 145,
+   "title": "FDA Approves MI Cancer Seek as Companion Diagnostic for ALK Fusions in NSCLC - OncLive",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT21IZ051Nkc0aUpNRzN3YXE1VDNFQ2l2LXU4UXpSUHJudDZHNTVMN0pLNDhJU1NYNUtpbHhoNHdUY21FaUk3bnJmNWpLcWhGNzhFb2RidXVlM0cxRnRCX2p1aVdUeDdJODJLb0ZrZUJ6YWEwT2lSNm9GZHBabHRWc0pxclJ5VHpmOXpxTzV1QmtoQTNsa2tySS00UllwMGsyazhVeEJJbmM?oc=5",
+   "when": "2026-12-17T04:14:52+09:00",
+   "source": "OncLive",
+   "sources": [
+    "Clinical Lab Products",
+    "OncLive"
+   ],
+   "snippet": "FDA Approves MI Cancer Seek as Companion Diagnostic for ALK Fusions in NSCLC    OncLive",
+   "cat": "reg",
+   "breast": false,
+   "score": 7.04,
+   "lang": "en",
+   "members": [
+    {
+     "title": "FDA Approves MI Cancer Seek as Companion Diagnostic for ALK Fusions in NSCLC - OncLive",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT21IZ051Nkc0aUpNRzN3YXE1VDNFQ2l2LXU4UXpSUHJudDZHNTVMN0pLNDhJU1NYNUtpbHhoNHdUY21FaUk3bnJmNWpLcWhGNzhFb2RidXVlM0cxRnRCX2p1aVdUeDdJODJLb0ZrZUJ6YWEwT2lSNm9GZHBabHRWc0pxclJ5VHpmOXpxTzV1QmtoQTNsa2tySS00UllwMGsyazhVeEJJbmM?oc=5",
+     "source": "OncLive"
+    },
+    {
+     "title": "FDA Approves RNA-Based Companion Diagnostic for ALK Fusions in Lung Cancer - Clinical Lab Products",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1F6WFRPZDg1ZXFmYzF2Y2g1S2FQWjlhRVdhTS1SS0JGcjEtUGtsalFkXzZldkZ1bFl2REVGWXJoYUo5N2tOZ0t4dkJCeGNKSG5mVjBPWEVzSjIxaVJYQXhvc2VLUGxXWmpBV2JKemNGdFZlLU1oZ2tiN2RqdlEwNmN3VmhTbmR1VGlYaFRWNWZwT09TV1MxdWpOd2Q1UUNqOHVpcUhHODRoNUx4ZDJJUk0zNy1wdw?oc=5",
+     "source": "Clinical Lab Products"
+    }
+   ],
+   "title_ko": "FDA, NSCLC 내 ALK 융합 동반진단으로 MI Cancer Seek 승인",
+   "summary": "FDA가 비소세포폐암의 ALK 융합 동반진단 검사로 MI Cancer Seek을 승인했습니다."
+  },
+  {
+   "id": 152,
+   "title": "CStone and FDA Align on Phase 3 Trials of CS2009 Versus Pembrolizumab in First-Line Lung Cancer - Oncodaily",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GSjl6MTNhZW9KUVhFSGh3SVo4c0dlWU9CWjRIRTFOR3JfOWRUUEpKUENzaldIRDRCQ256SVJWdmxiWlFaYjVIWVZranl1Nzd1cExJeF9nUHdHWUJxb3FlOTVJSUZKNkt2djZlQlZ1bWo?oc=5",
+   "when": "2026-12-17T02:11:16+09:00",
+   "source": "Oncodaily",
+   "sources": [
+    "Oncodaily"
+   ],
+   "snippet": "CStone and FDA Align on Phase 3 Trials of CS2009 Versus Pembrolizumab in First-Line Lung Cancer    Oncodaily",
+   "cat": "trial",
+   "breast": false,
+   "score": 7.01,
+   "lang": "en",
+   "members": [
+    {
+     "title": "CStone and FDA Align on Phase 3 Trials of CS2009 Versus Pembrolizumab in First-Line Lung Cancer - Oncodaily",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GSjl6MTNhZW9KUVhFSGh3SVo4c0dlWU9CWjRIRTFOR3JfOWRUUEpKUENzaldIRDRCQ256SVJWdmxiWlFaYjVIWVZranl1Nzd1cExJeF9nUHdHWUJxb3FlOTVJSUZKNkt2djZlQlZ1bWo?oc=5",
+     "source": "Oncodaily"
+    }
+   ],
+   "title_ko": "CStone과 FDA, 1차 폐암에서 CS2009 대 펨브롤리주맙 3상 설계에 합의",
+   "summary": "CStone이 FDA와 1차 폐암 치료에서 CS2009와 펨브롤리주맙을 비교하는 3상 임상시험 설계에 합의했습니다."
+  },
+  {
+   "id": 155,
+   "title": "Cancer therapy triggers broad immune response against solid tumors - EurekAlert!",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWNDFfNkV6R2FBcTRDNjMwUERId0ZZVHNLb1ZaQ0p0V240cE80NE9GejZkSHU0T0JNY2Q2SFJlMUphYzVzT0tZQktYMkxRLWtKRi1vNUFkM2hkSlA2?oc=5",
+   "when": "2026-12-17T01:48:44+09:00",
+   "source": "EurekAlert!",
+   "sources": [
+    "EurekAlert!",
+    "Newswise",
+    "WashU Medicine"
+   ],
+   "snippet": "Cancer therapy triggers broad immune response against solid tumors    EurekAlert!",
+   "cat": "io",
+   "breast": false,
+   "score": 7.0,
+   "lang": "en",
+   "members": [
+    {
+     "title": "Cancer therapy triggers broad immune response against solid tumors - EurekAlert!",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWNDFfNkV6R2FBcTRDNjMwUERId0ZZVHNLb1ZaQ0p0V240cE80NE9GejZkSHU0T0JNY2Q2SFJlMUphYzVzT0tZQktYMkxRLWtKRi1vNUFkM2hkSlA2?oc=5",
+     "source": "EurekAlert!"
+    },
+    {
+     "title": "Cancer therapy triggers broad immune response against solid tumors - WashU Medicine",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWmhBX1JWUHNsVmZvcTYyN2U0WVBzVmxLM2c2dG1xX3VIMXJxTnNfbU45OTYtNFJ1Ym8xU09UTHJIcTIydF8taFFpeHRMR2piakg1NnEzb2psVmdvNTRvb3JWZVJ0YS1QOGRmQWdzbDFoenRMYVc5WDZydXM2aGlRZ3o3SWtiTU5vVmh0TkdCXzBqMi1nRW1TSGlNZkJGd2pK?oc=5",
+     "source": "WashU Medicine"
+    },
+    {
+     "title": "Cancer Therapy Triggers Broad Immune Response Against Solid Tumors | Newswise - Newswise",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ3dJR0dVSWpjV2xzS0pfcHBQSFBIRkxoRXc1elBWWF9SZXlQTkNZc2tSRmpTUVhCQUNtd25HTHpKcGlQRzd3X3JXWnU5RmhSdG1PYWpUQU9RQ1JILTBSOVVOY19TbldGQmlDNkFqZkk2eV9hb0ZPY2U4dExrdm1SXzdhRm5FdVpHNC1FenNvQVJNOFBSN0RybzlWRHRSR285anQ0aGY0N004MndYVWxBbE4wc3ZKMjRiZ0ww0gG7AUFVX3lxTE5nd0lHR1VJamNXbHNLSl9wcFBIUEhGTGhFdzV6UFZYX1JleVBOQ1lza1JGalNRWEJBQ213bkdMekpwaVBHN3dfcldadTlGaFJ0bU9halRBT1FDUkgtMFI5VU5jX1NuV0ZCaUM2QWpmSTZ5X2FvRk9jZTh0TGt2bVJfN2FGbkV1Wkc0LUV6c29BUk04UFI3RHJvOVZEdFJHbzlqdDRoZjQ3TTgyd1hVbEFsTjBzdkoyNGJnTDA?oc=5",
+     "source": "Newswise"
+    }
+   ],
+   "title_ko": "암 치료가 고형암에 대한 광범위한 면역 반응을 유발",
+   "summary": "특정 암 치료가 고형암에 대해 넓은 범위의 면역 반응을 일으킨다는 연구 소식입니다."
+  },
+  {
+   "id": 205,
+   "title": "FDA Approves Multi-Cancer Detection Test For Adults 50 Years and Older - CancerNetwork",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalBVNGpsUktUMmY4R3kxQ21yWTlva09OT3Nzcm9xN0RfVzlxLUFLM2VDWGw0RWlHZXlFODZOWE05WW9WVjRFU3h1V1FzMDQ2YjIxNXVONTRrN3NfN1l0M1hGU0dkLVRvY0wxaGozRGpMck9fRm1GNm56NFV0M0RlOWdaY1RZZHNxdHMtdV8wMzFRT1FkOFE4YlZka1B4LXhRWUZlcFVieTE?oc=5",
+   "when": "2026-12-16T02:35:33+09:00",
+   "source": "CancerNetwork",
+   "sources": [
+    "CancerNetwork",
+    "U.S. Food and Drug Administration (.gov)"
+   ],
+   "snippet": "FDA Approves Multi-Cancer Detection Test For Adults 50 Years and Older    CancerNetwork",
+   "cat": "reg",
+   "breast": false,
+   "score": 6.68,
+   "lang": "en",
+   "members": [
+    {
+     "title": "FDA Approves Multi-Cancer Detection Test For Adults 50 Years and Older - CancerNetwork",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalBVNGpsUktUMmY4R3kxQ21yWTlva09OT3Nzcm9xN0RfVzlxLUFLM2VDWGw0RWlHZXlFODZOWE05WW9WVjRFU3h1V1FzMDQ2YjIxNXVONTRrN3NfN1l0M1hGU0dkLVRvY0wxaGozRGpMck9fRm1GNm56NFV0M0RlOWdaY1RZZHNxdHMtdV8wMzFRT1FkOFE4YlZka1B4LXhRWUZlcFVieTE?oc=5",
+     "source": "CancerNetwork"
+    },
+    {
+     "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older - U.S. Food and Drug Administration (.gov)",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUE0dldaaGdVZ01mWWljQmxoaFQ5S2xpR2tEQ09VY1NjQlpVWDI0SWlpc292dzBRVThkdHlhenhvcXFqRHFIVDJoQWZEWGRUU3U3RFY5MWFWcE1vQUpia0lvdkVTMVQ1dkJPZUxxT1V1ZFh4aDlBVWduZkt6OHlrVFNrVVpIZnVWYkVhZFd2UmphMHQxSmpVZUg1X180blFVVEpZbG5UMWlsUEJuNDhXS0VwNFdnNVJDaXQySDBGbk5EZ21Nc053cg?oc=5",
+     "source": "U.S. Food and Drug Administration (.gov)"
+    }
+   ],
+   "title_ko": "FDA, 50세 이상 성인 대상 다중암 검출 검사 승인",
+   "summary": "FDA가 50세 이상 성인을 대상으로 한 다중암 검출 검사를 승인했습니다."
+  },
+  {
+   "id": 4,
+   "title": "림프종 진행 위험 60% 낮춰… 엡코리타맙·레날리도마이드 3상 ‘청신호’ - 코리아헬스로그",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FMjgyTnRPbnRqUkl1aHVjOUhqR2E1ZUY0MENtTEw0U1JPWk8wbG9XRWwzNHh1TGpiYmExTEV6aGhxN1ExbW0tT1BHMjZQZU5vVkhHR0lPMm1EYUtGSXh2TVBvN3FDTDRERWhKN3pDTDNNZ9IBdkFVX3lxTFBTTXZYeXJKV2M4bTRHVEJNc2RJZFp5bHctLXlLN1hIWEdJcWk2Vm1lMEp1MXZJSU9xMDNCaUV0ZU53Tjc3YVZHOVNrcnBLQ0V4VHkzVTlzLXk5MnllTjhnTmhBdTZqeUFNZmZwSnM2TllJY0Nad1E?oc=5",
+   "when": "2026-12-19T11:58:59+09:00",
+   "source": "코리아헬스로그",
+   "sources": [
+    "코리아헬스로그"
+   ],
+   "snippet": "림프종 진행 위험 60% 낮춰… 엡코리타맙·레날리도마이드 3상 ‘청신호’    코리아헬스로그",
+   "cat": "trial",
+   "breast": false,
+   "score": 5.81,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "림프종 진행 위험 60% 낮춰… 엡코리타맙·레날리도마이드 3상 ‘청신호’ - 코리아헬스로그",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FMjgyTnRPbnRqUkl1aHVjOUhqR2E1ZUY0MENtTEw0U1JPWk8wbG9XRWwzNHh1TGpiYmExTEV6aGhxN1ExbW0tT1BHMjZQZU5vVkhHR0lPMm1EYUtGSXh2TVBvN3FDTDRERWhKN3pDTDNNZ9IBdkFVX3lxTFBTTXZYeXJKV2M4bTRHVEJNc2RJZFp5bHctLXlLN1hIWEdJcWk2Vm1lMEp1MXZJSU9xMDNCaUV0ZU53Tjc3YVZHOVNrcnBLQ0V4VHkzVTlzLXk5MnllTjhnTmhBdTZqeUFNZmZwSnM2TllJY0Nad1E?oc=5",
+     "source": "코리아헬스로그"
+    }
+   ],
+   "title_ko": "림프종 진행 위험 60% 낮춰… 엡코리타맙·레날리도마이드 3상 청신호",
+   "summary": "엡코리타맙과 레날리도마이드 조합이 림프종 진행 위험을 60% 낮춘 3상 결과가 나왔습니다."
+  }
+ ],
+ "breast": [
+  {
+   "id": 14,
+   "title": "Partial Breast Irradiation, Radiation Omission, and Smarter De-escalation - CancerNetwork",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMDVETHdCT1FVOFF0bks3RXFqRkxVRHE5NllZZjNodFd5Wkh1dnlJRzlKdUNrZWQ4b1g5U3ItV3hrZ3RGcUtOajZ4R2ZDM2YzOENacUgwcTdmSmRxclE0T19yWmV4TjdTdnhBZGV2Y2FFWmN0eVBXd0lHWjd2cUplN0cyQldhRkppbmxCU0F6T3lXek9HTGMxSEVuWmxkNUtlSTJ2ZlRHMVJmdw?oc=5",
+   "when": "2026-12-19T06:06:22+09:00",
+   "source": "CancerNetwork",
+   "sources": [
+    "CancerNetwork"
+   ],
+   "snippet": "Partial Breast Irradiation, Radiation Omission, and Smarter De-escalation    CancerNetwork",
+   "cat": "other",
+   "breast": true,
+   "score": 3.73,
+   "lang": "en",
+   "members": [
+    {
+     "title": "Partial Breast Irradiation, Radiation Omission, and Smarter De-escalation - CancerNetwork",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMDVETHdCT1FVOFF0bks3RXFqRkxVRHE5NllZZjNodFd5Wkh1dnlJRzlKdUNrZWQ4b1g5U3ItV3hrZ3RGcUtOajZ4R2ZDM2YzOENacUgwcTdmSmRxclE0T19yWmV4TjdTdnhBZGV2Y2FFWmN0eVBXd0lHWjd2cUplN0cyQldhRkppbmxCU0F6T3lXek9HTGMxSEVuWmxkNUtlSTJ2ZlRHMVJmdw?oc=5",
+     "source": "CancerNetwork"
+    }
+   ],
+   "title_ko": "부분 유방 방사선치료, 방사선 생략 및 탈확대 전략",
+   "summary": "부분 유방 방사선치료와 방사선 생략, 치료 강도를 낮추는 전략을 다룬 기사입니다.",
+   "vague": true
+  },
+  {
+   "id": 78,
+   "title": "SABCS 2026: Key Metastatic and Adjuvant Updates in HR+/HER2- Breast Cancer - Medscape",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3JNc3h2c05JdmZMOWozMmp5VjB3YUYyNEFhdG5XTGJXcTlPX0lRdFYxWDZ3a256YUdBWmw4dUFWS1NrS3NCLUVKU3hvZkVZQ1pQSmxOZVVQUDhuVzN1MEFLOGZldkdJOUNrOGxFMlBrQmo3dHlTZC1HSnI2TjBxWEcwcmI1cEVNd3hoX3I1NnpnQzBWcUZscjNOaUp5WjBEVnhPeFRIakFkMTZQ?oc=5",
+   "when": "2026-12-18T06:51:00+09:00",
+   "source": "Medscape",
+   "sources": [
+    "Medscape"
+   ],
+   "snippet": "SABCS 2026: Key Metastatic and Adjuvant Updates in HR+/HER2- Breast Cancer    Medscape",
+   "cat": "other",
+   "breast": true,
+   "score": 3.41,
+   "lang": "en",
+   "members": [
+    {
+     "title": "SABCS 2026: Key Metastatic and Adjuvant Updates in HR+/HER2- Breast Cancer - Medscape",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3JNc3h2c05JdmZMOWozMmp5VjB3YUYyNEFhdG5XTGJXcTlPX0lRdFYxWDZ3a256YUdBWmw4dUFWS1NrS3NCLUVKU3hvZkVZQ1pQSmxOZVVQUDhuVzN1MEFLOGZldkdJOUNrOGxFMlBrQmo3dHlTZC1HSnI2TjBxWEcwcmI1cEVNd3hoX3I1NnpnQzBWcUZscjNOaUp5WjBEVnhPeFRIakFkMTZQ?oc=5",
+     "source": "Medscape"
+    }
+   ],
+   "title_ko": "SABCS 2026: HR+/HER2- 유방암의 전이성·보조요법 주요 업데이트",
+   "summary": "SABCS 2026에서 발표된 HR+/HER2- 유방암의 전이성 및 보조요법 주요 업데이트를 정리한 기사입니다."
+  }
+ ],
+ "total_clusters": 395
+}
