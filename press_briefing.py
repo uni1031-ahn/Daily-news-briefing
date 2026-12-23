@@ -28,7 +28,8 @@ import re
 import sys
 import time
 from datetime import date, datetime, timedelta, timezone, time as dtime
-from urllib.parse import urljoin
+import base64
+from urllib.parse import urljoin, urlparse
 
 import requests
 from lxml import html as LH
@@ -38,7 +39,7 @@ WINDOW_HOURS = int(os.getenv("WINDOW_HOURS", "48") or "48")
 MAX_PER_INST = int(os.getenv("MAX_PER_INST", "30") or "30")
 SUMMARY_CHARS = int(os.getenv("SUMMARY_CHARS", "130") or "130")
 ROW_PAD = int(os.getenv("ROW_PAD", "4") or "4")
-BUILD = "press-v1.0"
+BUILD = "press-v1.1"
 
 KST = timezone(timedelta(hours=9))
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -143,6 +144,42 @@ def make_session():
     return s
 
 
+# 해외(GitHub) 서버에서 접속이 안 되는 한국 공공기관 사이트를 Apps Script(구글 서버)가 대신 읽어 오는 경로.
+# 직접 접속이 모두 실패했을 때만 사용합니다. PRESS_PROXY=0 이면 끔. (Apps Script에 action=fetch 처리가 있어야 동작)
+PROXY_ON = os.getenv("PRESS_PROXY", "1") != "0"
+PROXY_HOSTS = ("fsc.go.kr", "fss.or.kr", "kidi.or.kr", "klia.or.kr", "mohw.go.kr", "hira.or.kr", "nhis.or.kr",
+               "longtermcare.or.kr", "kdca.go.kr", "mfds.go.kr", "knia.or.kr")
+
+
+class _ProxyResp:
+    """requests 응답처럼 쓸 수 있게 감싼 Apps Script 경유 응답."""
+    def __init__(self, status, content, ctype, url):
+        self.status_code, self.content, self.url = status, content, url
+        self.headers = {"content-type": ctype or ""}
+
+
+def proxy_get(url, timeout=90):
+    if not PROXY_ON:
+        return None
+    host = (urlparse(url).hostname or "").lower()
+    if not any(host == h or host.endswith("." + h) for h in PROXY_HOSTS):
+        return None
+    purl = (os.getenv("APPS_SCRIPT_URL") or "").strip()
+    token = (os.getenv("APPS_SCRIPT_TOKEN") or "").strip()
+    if not (purl and token):
+        return None
+    try:
+        r = requests.post(purl, json={"token": token, "action": "fetch", "url": url}, timeout=timeout, allow_redirects=True)
+        res = r.json()
+        if not res.get("ok"):
+            print(f"[프록시] {host} 실패: {str(res.get('error'))[:80]}")
+            return None
+        return _ProxyResp(int(res.get("status") or 0), base64.b64decode(res.get("b64") or ""), res.get("ctype") or "", url)
+    except Exception as ex:
+        print(f"[프록시] {host} 호출 오류: {type(ex).__name__}: {str(ex)[:80]}")
+        return None
+
+
 def http_get(session, url, retries=2, timeout=(12, 30)):
     """(응답, 오류문구). 일시 오류는 2회까지 재시도. 차단·인증서 오류는 그대로 보고(우회하지 않음)."""
     last = ""
@@ -159,6 +196,10 @@ def http_get(session, url, retries=2, timeout=(12, 30)):
         except requests.exceptions.RequestException as ex:
             last = f"{type(ex).__name__}: {str(ex)[:120]}"
             time.sleep(3 + 3 * i)
+    pr = proxy_get(url)                  # 직접 접속이 모두 실패 → 구글 서버(Apps Script)를 거쳐 한 번 더 시도
+    if pr is not None:
+        print(f"[프록시] {urlparse(url).hostname} 직접 접속 실패 → Apps Script 경유로 읽음 (HTTP {pr.status_code}, {round(len(pr.content) / 1024)}KB)")
+        return pr, ""
     return None, last
 
 
