@@ -56,7 +56,7 @@ PER_CATEGORY = int(os.getenv("PER_CATEGORY", "5") or "5")          # 카테고�
 SUMMARY_CHARS = int(os.getenv("SUMMARY_CHARS", "230") or "230")    # 요약문 최대 글자 수 (줄이면 메일이 촘촘해짐)
 ROW_PAD = int(os.getenv("ROW_PAD", "4") or "4")                    # 표 행의 위아래 여백(px). 작을수록 촘촘함
 RUN_INFO = {"note": "", "warn": False}     # 메일 상단에 표시할 수집 현황(2차 수집 모듈이 채움)
-BUILD = "v3.29-contra"                                             # 메일 맨 아래에 표시되는 버전 (새 코드 적용 확인용)
+BUILD = "v3.30-contra"                                             # 메일 맨 아래에 표시되는 버전 (새 코드 적용 확인용)
 
 SOURCES = {
     "보험": {
@@ -1494,6 +1494,92 @@ def article_id(field: str, source: str, title: str) -> str:
     return hashlib.sha1(f"{field}|{source}|{norm(title)}".encode("utf-8")).hexdigest()[:16]
 
 
+# ───────────────────────── 날짜 간 중복 방지 (이전에 메일로 보낸 기사는 다시 싣지 않음) ─────────────────────────
+XDAY_DEDUP = os.getenv("XDAY_DEDUP", "1") != "0"                 # 0이면 끔(문제가 생기면 바로 끄는 용도)
+XDAY_DAYS = int(os.getenv("XDAY_DAYS", "14") or "14")            # 최근 며칠 안에 보낸 기사를 다시 싣지 않을지
+SENT_LOG_PATH = os.getenv("SENT_LOG_PATH", "data/primary_sent.json")
+
+
+def _xday_keys(field, c):
+    """이슈(대표 제목 해시)와 기사(분야+신문사+제목 해시)의 식별값 모음."""
+    keys = {"c:" + hashlib.sha1(c["norm"].encode("utf-8")).hexdigest()[:10]}
+    for a in c.get("articles", []):
+        keys.add("a:" + article_id(field, a["source"], a["title"]))
+    return keys
+
+
+def load_sent_keys(today):
+    """오늘 이전에 메일로 보낸 1차 기사의 식별값. 발송 기록 파일 + (처음 도입 시) 누적 저장 CSV의 in_briefing=1 행을 함께 봅니다.
+    오늘 날짜 분은 제외하므로 같은 날 다시 실행해도 오늘 기사가 사라지지 않습니다."""
+    keys = set()
+    day = f"{today:%Y-%m-%d}"
+    cutoff = f"{today - timedelta(days=XDAY_DAYS):%Y-%m-%d}"
+    try:
+        if os.path.exists(SENT_LOG_PATH):
+            with open(SENT_LOG_PATH, encoding="utf-8") as f:
+                for d, ks in (json.load(f) or {}).items():
+                    if cutoff <= d < day:
+                        keys |= set(ks)
+    except Exception as ex:
+        print(f"[날짜간중복] 발송 기록을 읽지 못했습니다: {ex}")
+    try:
+        import csv
+        months = {f"{today:%Y-%m}", f"{(today.replace(day=1) - timedelta(days=1)):%Y-%m}"}
+        for m in months:
+            path = os.path.join(ARCHIVE_DIR, f"{m}.csv")
+            if not os.path.exists(path):
+                continue
+            with open(path, encoding="utf-8-sig", newline="") as f:
+                for r in csv.DictReader(f):
+                    if r.get("in_briefing") == "1" and cutoff <= (r.get("first_seen") or "") < day:
+                        if r.get("id"):
+                            keys.add("a:" + r["id"])
+                        if r.get("cluster"):
+                            keys.add("c:" + r["cluster"])
+    except Exception as ex:
+        print(f"[날짜간중복] 누적 저장 파일을 읽지 못했습니다: {ex}")
+    return keys
+
+
+def drop_already_sent(field, clusters, sent_keys):
+    """이전에 이미 메일로 보낸 기사(같은 신문사·같은 제목)나 같은 이슈는 '제외'로 돌려 다시 싣지 않는다. 제외한 이슈 수 반환."""
+    if not sent_keys:
+        return 0
+    n = 0
+    for c in clusters:
+        if c.get("cat") == "제외" or not c.get("articles"):
+            continue
+        if _xday_keys(field, c) & sent_keys:
+            c["cat"], c["cat_how"] = "제외", "이전 발송분과 중복"
+            n += 1
+            print(f"[날짜간중복·{field}] 이미 보낸 기사라 제외: {c['articles'][0]['title'][:45]}")
+    if n:
+        print(f"[날짜간중복·{field}] 최근 {XDAY_DAYS}일 안에 보낸 기사 {n}건을 제외했습니다")
+    return n
+
+
+def record_sent(items, today):
+    """메일을 실제로 보낸 1차 기사의 식별값을 날짜별로 기록한다(실패해도 발송에는 영향 없음)."""
+    try:
+        log = {}
+        if os.path.exists(SENT_LOG_PATH):
+            with open(SENT_LOG_PATH, encoding="utf-8") as f:
+                log = json.load(f) or {}
+        day = f"{today:%Y-%m-%d}"
+        ks = set(log.get(day, []))
+        for field, c in items:
+            ks |= _xday_keys(field, c)
+        log[day] = sorted(ks)
+        keep_from = f"{today - timedelta(days=XDAY_DAYS * 2):%Y-%m-%d}"
+        log = {d: v for d, v in log.items() if d >= keep_from}
+        os.makedirs(os.path.dirname(SENT_LOG_PATH) or ".", exist_ok=True)
+        with open(SENT_LOG_PATH, "w", encoding="utf-8") as f:
+            json.dump(log, f, ensure_ascii=False)
+        print(f"[날짜간중복] 오늘 보낸 1차 기사 {len(ks)}개 식별값을 기록했습니다 ({SENT_LOG_PATH})")
+    except Exception as ex:
+        print(f"[날짜간중복] 발송 기록 저장 실패(무시): {ex}")
+
+
 def archive_articles(all_clusters, chosen_ids):
     """수집된 모든 기사를 data/articles/YYYY-MM.csv 에 추가 (이미 저장된 기사는 건너뜀)."""
     import csv
@@ -1673,6 +1759,8 @@ def main():
     sections = {}
     all_clusters, chosen_ids = {}, set()      # 누적 저장용
     primary_all = []                          # 2차 수집이 1차와 겹침을 가릴 때 쓰는 1차 기사 전체
+    sent_keys = load_sent_keys(datetime.now(KST)) if (XDAY_DEDUP and not args.check and not args.sections) else set()
+    sent_rec = []                             # 오늘 메일에 실린 1차 이슈 (발송 성공 시 기록용)
     for field, srcs in SOURCES.items():
         items, excluded = collect_field(field, srcs)
         primary_all += items
@@ -1691,10 +1779,12 @@ def main():
             ai_filter_scope_all(field, clusters)      # 보험: 섹션이 정해진 기사도 인보험 범위 밖이 분명하면 제외(은행 검사·금감원 인사 등)
             if args.sections:
                 continue
+            drop_already_sent(field, clusters, sent_keys)      # 최근 며칠 안에 이미 메일로 보낸 기사는 다시 싣지 않음
             ai_merge_same_event(field, clusters)      # 1차: 제목이 달라도 같은 사건을 다룬 기사는 한 이슈로(매체 수가 늘어 순위도 반영됨)
             selected = select_by_category(clusters, field, PER_CATEGORY)
             chosen = [c for _, top in selected for c in top]
             chosen_ids |= {id(c) for c in chosen}
+            sent_rec += [(field, c) for c in chosen]
             for c in chosen:
                 summarize(c)
             drop_repeated_summaries(chosen)
@@ -1782,6 +1872,8 @@ def main():
             sent.append(send_email(html_body, text_body))
     if not any(sent):
         print("발송되지 않아 briefing.html만 저장했습니다.")
+    elif XDAY_DEDUP:
+        record_sent(sent_rec, datetime.now(KST))
 
 
 if __name__ == "__main__":
