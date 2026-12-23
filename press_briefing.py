@@ -39,7 +39,7 @@ WINDOW_HOURS = int(os.getenv("WINDOW_HOURS", "48") or "48")
 MAX_PER_INST = int(os.getenv("MAX_PER_INST", "30") or "30")
 SUMMARY_CHARS = int(os.getenv("SUMMARY_CHARS", "130") or "130")
 ROW_PAD = int(os.getenv("ROW_PAD", "4") or "4")
-BUILD = "press-v1.1"
+BUILD = "press-v1.2"
 
 KST = timezone(timedelta(hours=9))
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -49,6 +49,10 @@ HEADERS = {"User-Agent": UA, "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.5",
 
 # 엑셀 목록(12개 기관). insurance_only=True 인 기관은 보험 분야 보도자료만 표시.
 # link_fmt: 목록의 링크가 javascript:함수('번호') 형태일 때 상세 주소를 만드는 틀 ({id} 자리에 번호)
+# 해외(GitHub·구글) 접속이 막혀 자동 수집이 불가능한 기관: 실패 시 경고 대신 안내 문구를 표시
+BLOCKED_NOTE = "해외 IP 접속 차단 — 뉴스 검색 생략, 직접 확인 바랍니다"
+BLOCKED_NAMES = ("손해보험협회", "신용정보원")
+
 INSTITUTIONS = [
     dict(field="보험", name="금융위원회", url="https://www.fsc.go.kr/no010101", topic="보험"),
     dict(field="보험", name="금융감독원", url="https://www.fss.or.kr/fss/bbs/B0000188/list.do?menuNo=200218",
@@ -680,8 +684,9 @@ def build_email_html(results, now) -> str:
         if not st["ok"]:
             out.append(
                 "<tr><td style='padding:0 24px 6px;'><div style='font-size:12.5px;color:#92400e;background:#fffbeb;"
-                f"border:1px solid #fde68a;padding:6px 10px;line-height:1.4;'>⚠ 수집 실패 — {esc(st['error'][:160])} "
-                f"<a href='{esc(inst['url'], quote=True)}' style='color:#1a56db;'>[사이트에서 직접 확인]</a></div></td></tr>")
+                f"border:1px solid #fde68a;padding:6px 10px;line-height:1.4;'>"
+                + (f"ℹ {esc(BLOCKED_NOTE)} " if inst["name"] in BLOCKED_NAMES else f"⚠ 수집 실패 — {esc(st['error'][:160])} ")
+                + f"<a href='{esc(inst['url'], quote=True)}' style='color:#1a56db;'>[사이트에서 직접 확인]</a></div></td></tr>")
             continue
         if not items:
             out.append(
@@ -718,8 +723,9 @@ def build_email_html(results, now) -> str:
     foot = ("이 메일은 자동으로 발송되었습니다. 게시일 기준 최근 "
             f"{WINDOW_HOURS}시간 이내 보도자료이며, 금융위원회·금융감독원은 보험 분야만, 식품의약품안전처는 의료·제약·진단기기 분야만(식품·화장품 제외) 표시합니다. "
             "요약문은 보도자료 본문 앞부분을 바탕으로 만들어져 원문과 다를 수 있으니 중요한 내용은 원문을 확인하세요.")
-    if failed:
-        foot += f" <b style='color:#92400e;'>수집 실패 기관: {esc(', '.join(failed))}</b>"
+    real_failed = [n for n in failed if n not in BLOCKED_NAMES]
+    if real_failed:
+        foot += f" <b style='color:#92400e;'>수집 실패 기관: {esc(', '.join(real_failed))}</b>"
     out.append("<tr><td style='padding:14px 24px;font-size:12px;color:#888;line-height:1.5;border-top:1px solid #eee;'>"
                f"{foot} <span style='color:#bbb;'>[{BUILD}]</span></td></tr>")
     out.append("</table></td></tr></table></body></html>")
@@ -732,7 +738,7 @@ def build_text(results, now) -> str:
         inst, st, items = r["inst"], r["st"], r["items"]
         lines.append(f"━━ [{inst['field']}] {inst['name']} ({len(items)}건) ━━")
         if not st["ok"]:
-            lines.append(f"   ⚠ 수집 실패: {st['error']}")
+            lines.append(f"   ℹ {BLOCKED_NOTE}" if inst["name"] in BLOCKED_NAMES else f"   ⚠ 수집 실패: {st['error']}")
         elif not items:
             lines.append("   (새 보도자료 없음)")
         for i, it in enumerate(items, 1):
