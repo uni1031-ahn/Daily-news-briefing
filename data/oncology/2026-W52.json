@@ -1,0 +1,401 @@
+{
+ "week": "2026-W52",
+ "start": "2026-12-20",
+ "end": "2026-12-27",
+ "headline": "이번 주 항암 소식은 다발골수종과 CAR-T 치료제 승인, 흑색종 병용요법 우선 심사, ROS1 폐암 동반진단 승인 등 규제 진전이 두드러졌습니다. 아울러 중국의 아미반타맙 주사제 승인과 셀트리온 베그젤마의 유럽 처방 1위 등 시장 동향도 함께 주목받았습니다.",
+ "demo": false,
+ "trend": {
+  "CAR-T": 77,
+  "ADC": 9,
+  "bispecific": 16,
+  "radioligand": 3,
+  "KRAS": 0,
+  "PD-1": 0,
+  "HER2": 12,
+  "TROP2": 3,
+  "in vivo CAR-T": 3,
+  "GLP-1": 1,
+  "TCE": 0,
+  "CDK4/6": 3,
+  "PROTAC": 0,
+  "mRNA vaccine": 5
+ },
+ "top": [
+  {
+   "id": 194,
+   "title": "FDA Approves Anito-Cel for R/R Multiple Myeloma - OncLive",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONmJYQjBlTXh4YUtvUVIwaEgyYnNUb2NvYVFwTEZvaGZhbC1lS2FDYm9IaEI3Qll0NlFtc1lSNm51c2dHLTJmUFBJOEtQdC1JMWdhbWZzQ1VBbldnUzQ5TVM2RzVyVlR4RmJ6OUQ4a2Ntck1kZlA2YzNJR3lCTDBYWm5R?oc=5",
+   "when": "2026-12-23T05:21:47+09:00",
+   "source": "OncLive",
+   "sources": [
+    "OncLive",
+    "Oncology News Central",
+    "Oncology Nursing News",
+    "Targeted Oncology"
+   ],
+   "snippet": "FDA Approves Anito-Cel for R/R Multiple Myeloma    OncLive",
+   "cat": "cart",
+   "breast": false,
+   "score": 10.71,
+   "lang": "en",
+   "members": [
+    {
+     "title": "FDA Approves Anito-Cel for R/R Multiple Myeloma - OncLive",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONmJYQjBlTXh4YUtvUVIwaEgyYnNUb2NvYVFwTEZvaGZhbC1lS2FDYm9IaEI3Qll0NlFtc1lSNm51c2dHLTJmUFBJOEtQdC1JMWdhbWZzQ1VBbldnUzQ5TVM2RzVyVlR4RmJ6OUQ4a2Ntck1kZlA2YzNJR3lCTDBYWm5R?oc=5",
+     "source": "OncLive"
+    },
+    {
+     "title": "FDA Approves Anito-Cel for R/R Multiple Myeloma - OncLive",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONmJYQjBlTXh4YUtvUVIwaEgyYnNUb2NvYVFwTEZvaGZhbC1lS2FDYm9IaEI3Qll0NlFtc1lSNm51c2dHLTJmUFBJOEtQdC1JMWdhbWZzQ1VBbldnUzQ5TVM2RzVyVlR4RmJ6OUQ4a2Ntck1kZlA2YzNJR3lCTDBYWm5R?oc=5",
+     "source": "OncLive"
+    },
+    {
+     "title": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma - Oncology News Central",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa291MjYwdTVoXzh6Q2xUVmUzWmFTWWxGQWtfQzM5RzdtTW1WODZnbkZtaGdQVWNLaVJCSXhrLTJWaTczNUJERGdYdWtvVE92TnE5c283QW4xZW9YcGQwRVE0NjF5clRucDZpQ1pnOG43LVpRSTBtb1dKZkZGbi1ibnNReFFabFFUYThBR3NYWU9EQ3RSaUxmR1U0YlBlTmt3dlFLQWgxWEtSV0pJbTNZ?oc=5",
+     "source": "Oncology News Central"
+    },
+    {
+     "title": "FDA Approves Anito-Cel CAR T for Relapsed/Refractory Multiple Myeloma - Oncology Nursing News",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQkwtOVdTbjdSaThkZFlra1lLSWxseHQzdmVLRzlzZHpKNDZSdnVNaFczZWFxS01ZNHNvNDQ4QkRmYXBHUE1sQy0zajhUbG1scGdQdlJJMEV1NkVQV2ZpVExsYWZ6TlVxOXktSVNidzc1aER2VXE4VTVHNHhSdWRzNGNJeFhaQlF5T1BCMUNDcTNha0MtZXEzNG01RkpVbmNoajRYc1I4bFE?oc=5",
+     "source": "Oncology Nursing News"
+    },
+    {
+     "title": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma - Targeted Oncology",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOExmOFlNZkw4NUt3OFNPUXZoSnpOYXVvUVdLb0NDRGpSMi1GRGpTOHJHSnBtVDgwQlBpMklLN1k5amN4NkFQX1lkT3BMYi1jX1puN0ZvRkJsUVRvT0JHTDVZRE9RdDE3ZkRpOW9WMDF6RXA2dTlsRloyaXY0YURLUVZsd0xnTDFXaWt1X3Z0R2FBWGctLW0w?oc=5",
+     "source": "Targeted Oncology"
+    }
+   ],
+   "title_ko": "FDA, 재발·불응성 다발골수종 대상 Anito-Cel 승인",
+   "summary": "FDA가 재발 또는 불응성 다발골수종 치료제 Anito-Cel을 승인했습니다."
+  },
+  {
+   "id": 109,
+   "title": "Gilead Wins FDA Accelerated Approval for CAR T-cell Therapy Zenddmya - Zacks Investment Research",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU0o4Z2poSHg2VzNZM2JRVkFxUlYtNElPRkswYThtVnRWeFN4aDZYcDc3MzZpVjd2bzFra2pFNnVfdkxvRWtZd2JwcUhZWVlKQl9FU2J1RXp4Qm5uZlBleVVjVllFeVpWMW00ckNseW9MekxBdkZFSzNvamZycDRIcFVFQl9GUkZZQm9aVGdWeFk4dGVVTWp6TC1aNXRsMWpzRkFSMV80bEV2WDQ4V3c?oc=5",
+   "when": "2026-12-23T23:46:51+09:00",
+   "source": "Zacks Investment Research",
+   "sources": [
+    "Yahoo! Finance Canada",
+    "Zacks Investment Research",
+    "더파마뉴스"
+   ],
+   "snippet": "Gilead Wins FDA Accelerated Approval for CAR T-cell Therapy Zenddmya    Zacks Investment Research",
+   "cat": "reg",
+   "breast": false,
+   "score": 8.96,
+   "lang": "en",
+   "members": [
+    {
+     "title": "Gilead Wins FDA Accelerated Approval for CAR T-cell Therapy Zenddmya - Zacks Investment Research",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU0o4Z2poSHg2VzNZM2JRVkFxUlYtNElPRkswYThtVnRWeFN4aDZYcDc3MzZpVjd2bzFra2pFNnVfdkxvRWtZd2JwcUhZWVlKQl9FU2J1RXp4Qm5uZlBleVVjVllFeVpWMW00ckNseW9MekxBdkZFSzNvamZycDRIcFVFQl9GUkZZQm9aVGdWeFk4dGVVTWp6TC1aNXRsMWpzRkFSMV80bEV2WDQ4V3c?oc=5",
+     "source": "Zacks Investment Research"
+    },
+    {
+     "title": "Gilead Wins FDA Accelerated Approval for CAR T-cell Therapy Zenddmya - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM0RPQk1abzFlQlJQTlZQY0huUTJCbkloVDlnNnB3a19JZ3JpamxxcHVRNzJONVVORDNFOGw1ZnZSeE5YZFF2OVdRbjRoWFhtSlk1d1ZLbXRqNjVEOXpNNk5UejcyV2JjaFNEMjdiWFRIblN2bjlfNVVVZ1h0SS1lajR1Z2ZQTnNUWURZLWl3?oc=5",
+     "source": "Yahoo! Finance Canada"
+    },
+    {
+     "title": "Gilead CAR-T Zenddmya wins FDA accelerated approval for myeloma - 더파마뉴스",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03S0F6RzlxbnY3TkhkaGt2aURaQlhQc0VaOTdUM3EzdHo4SFZzZUJnOThLY1pOLUMzYUlqQ3BSSW1aLVhNTFNQdFJldUthdkl2TVdKSjJjMHR6aWV3ay12aFc3WTlUVlF2YURGSFRUYmxXVEV3a0tmc2plUEdtbzg?oc=5",
+     "source": "더파마뉴스"
+    }
+   ],
+   "title_ko": "길리어드, CAR-T 치료제 '젠드마이아' FDA 가속승인 획득",
+   "summary": "길리어드가 CAR-T 치료제 젠드마이아(Zenddmya)에 대해 FDA 가속승인을 받았습니다."
+  },
+  {
+   "id": 152,
+   "title": "셀트리온, 유럽 항암제 시장 입지 강화…베그젤마 2년 연속 처방 1위 - 스마트경제",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xem1oYWZnZDNMZ3BhcDM4bUdNYWU4cml2aTFjdVFQV2dIek1xbThDNmo5Wlo5a2tCaVNRbEI4Z1N6djNQSXlJSTRVcVpoYVVFeWRWZnZqUGdUYlQxMmVZZUR4REI2ZVVmQWpzR3NySQ?oc=5",
+   "when": "2026-12-23T11:40:14+09:00",
+   "source": "스마트경제",
+   "sources": [
+    "스마트경제",
+    "코메디닷컴",
+    "파이낸셜포스트"
+   ],
+   "snippet": "셀트리온, 유럽 항암제 시장 입지 강화…베그젤마 2년 연속 처방 1위    스마트경제",
+   "cat": "biz",
+   "breast": false,
+   "score": 6.8,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "셀트리온, 유럽 항암제 시장 입지 강화…베그젤마 2년 연속 처방 1위 - 스마트경제",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xem1oYWZnZDNMZ3BhcDM4bUdNYWU4cml2aTFjdVFQV2dIek1xbThDNmo5Wlo5a2tCaVNRbEI4Z1N6djNQSXlJSTRVcVpoYVVFeWRWZnZqUGdUYlQxMmVZZUR4REI2ZVVmQWpzR3NySQ?oc=5",
+     "source": "스마트경제"
+    },
+    {
+     "title": "셀트리온, 유럽 항암제 시장 입지 확대⋯‘베그젤마’, 2년 연속 유럽 처방 1위 - 코메디닷컴",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Fb2p6aVFtOW1XZFJYajk1OE04a3BvYUJ1NW9reUlCY2lfU3ppTlRLS0hjd3pvZFpwSHRLMVlrUmhCUQ?oc=5",
+     "source": "코메디닷컴"
+    },
+    {
+     "title": "셀트리온, 유럽 항암제 시장 입지 강화…베그젤마 2년 연속 처방 1위 - 파이낸셜포스트",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Cbl80RHBBVzdzQWVSWnVnOEpOb1pjaVZYVkkwY18zbG8yRTJMMFdKVTNNVkpmQ19VSjRyZV9QRkl3ZHVxemxkT3hrSVRta0t6bEVtRDhFeDRUUGdueVVMYUpTbEhmRnF4cUNUYjJwb1RxSW1L?oc=5",
+     "source": "파이낸셜포스트"
+    },
+    {
+     "title": "셀트리온, 유럽 항암제 시장 입지 강화…베그젤마 2년 연속 처방 1위 - 파이낸셜포스트",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Cbl80RHBBVzdzQWVSWnVnOEpOb1pjaVZYVkkwY18zbG8yRTJMMFdKVTNNVkpmQ19VSjRyZV9QRkl3ZHVxemxkT3hrSVRta0t6bEVtRDhFeDRUUGdueVVMYUpTbEhmRnF4cUNUYjJwb1RxSW1L?oc=5",
+     "source": "파이낸셜포스트"
+    }
+   ],
+   "title_ko": "셀트리온, 유럽 항암제 시장 입지 강화…베그젤마 2년 연속 처방 1위",
+   "summary": "셀트리온의 베그젤마가 유럽에서 2년 연속 처방 1위를 기록했습니다."
+  },
+  {
+   "id": 201,
+   "title": "FDA Grants Priority Review to Intismeran/Pembrolizumab in Melanoma - OncLive",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaWpnSWlEWVNCYkdXakZBM3dnWGxLaU5mZFVSWHhEbXVWc1VwYzBBb094Q1gxcmg4T3liLWY5bk1LTV9mWVQzMWJNLTFQQ0d3cWNWUF95T095WmczS3BUYlV3cjhrUVVXaDMxREdFRmg2REFGWjRLSHROUHhtLXA0R2c1aE9TdG0yOE1xMGtVZHF6ZVpnUUJxOVFFOA?oc=5",
+   "when": "2026-12-23T04:01:45+09:00",
+   "source": "OncLive",
+   "sources": [
+    "OncLive",
+    "Targeted Oncology"
+   ],
+   "snippet": "FDA Grants Priority Review to Intismeran/Pembrolizumab in Melanoma    OncLive",
+   "cat": "reg",
+   "breast": false,
+   "score": 6.69,
+   "lang": "en",
+   "members": [
+    {
+     "title": "FDA Grants Priority Review to Intismeran/Pembrolizumab in Melanoma - OncLive",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaWpnSWlEWVNCYkdXakZBM3dnWGxLaU5mZFVSWHhEbXVWc1VwYzBBb094Q1gxcmg4T3liLWY5bk1LTV9mWVQzMWJNLTFQQ0d3cWNWUF95T095WmczS3BUYlV3cjhrUVVXaDMxREdFRmg2REFGWjRLSHROUHhtLXA0R2c1aE9TdG0yOE1xMGtVZHF6ZVpnUUJxOVFFOA?oc=5",
+     "source": "OncLive"
+    },
+    {
+     "title": "Intismeran Plus Pembrolizumab Gets FDA Priority Review in Melanoma - Targeted Oncology",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTFIaVptZjZsZ0tiTFBmSkM3TlVnOV9ya21Pa0JXMzhoc3lyZFdnZm94VHpKTUhyOFZ3SjhsZTJvb2hxR1dHWXI3YWxadzFxREhoaTlENVhlTGg2YmcwRDVJMV84dmxUcHVzajEtMXVDbFloMjlnWFM1RjA1UmEtbW95TWw3eUdWeWVEbk5EME1qQVl1QVE?oc=5",
+     "source": "Targeted Oncology"
+    }
+   ],
+   "title_ko": "FDA, 흑색종 대상 Intismeran/Pembrolizumab 우선 심사 지정",
+   "summary": "FDA가 흑색종을 대상으로 한 Intismeran/Pembrolizumab 병용요법에 우선 심사를 부여했습니다."
+  },
+  {
+   "id": 223,
+   "title": "FDA Approves FoundationOne CDx as The First Companion Diagnostic for Repotrectinib in ROS1-Positive Lung Cancer - Oncodaily",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xQlVvTzFrTXQwbWNCdW5IZEVsLUFGNmNvWkR3OVpGR3d0Wno0RWRoOFQxaWRIN2wyOHFLM1ZVN0MxajJVeUdSR2piMjQxNFUxcWpBMktpdUNHMWdha1NYcGxRUGExZnVLMDhqeGJ4S29Jdw?oc=5",
+   "when": "2026-12-22T23:41:15+09:00",
+   "source": "Oncodaily",
+   "sources": [
+    "BioSpace",
+    "Oncodaily"
+   ],
+   "snippet": "FDA Approves FoundationOne CDx as The First Companion Diagnostic for Repotrectinib in ROS1-Positive Lung Cancer    Oncodaily",
+   "cat": "reg",
+   "breast": false,
+   "score": 6.63,
+   "lang": "en",
+   "members": [
+    {
+     "title": "FDA Approves FoundationOne CDx as The First Companion Diagnostic for Repotrectinib in ROS1-Positive Lung Cancer - Oncodaily",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xQlVvTzFrTXQwbWNCdW5IZEVsLUFGNmNvWkR3OVpGR3d0Wno0RWRoOFQxaWRIN2wyOHFLM1ZVN0MxajJVeUdSR2piMjQxNFUxcWpBMktpdUNHMWdha1NYcGxRUGExZnVLMDhqeGJ4S29Jdw?oc=5",
+     "source": "Oncodaily"
+    },
+    {
+     "title": "FDA Approves FoundationOne®CDx as the First Companion Diagnostic in the U.S. for Augtyro® (repotrectinib) for ROS1+ Advanced Non-Small Cell Lung Cancer - BioSpace",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOT0kzNnR3RThvTEhobkliaU9UbjMwUUJJRUhyckx0UnVYQUtfVUpvbjlfYjBfeF9TQm1OWjZKekR0UVQzREo2YzlIUzVfNHN1bHdoME9NTXY0aFlzeG9rOURnWVNKOWthYXl6UWVxU3I2YkM2SjFFdGNYSm1BU1JNVW5FcVBpeW1Vc0UzRmhmY3czQlNHdnZVaXZpVXhVOU5pN3BPcEVZN01WdkE0T1J3Xy1SUUlOdF82NC1WMkI1cmxWcFVkMUJoVnF0SmFfMmNsS3hjYjBYTVo2NFRaVE1UNjRRMXAtdWc5NHJrQU5Ra3FPZjByc1gtMWRkV2VlcndDb1V5UVVSWmM0dldLbTJkWlBSSzY?oc=5",
+     "source": "BioSpace"
+    }
+   ],
+   "title_ko": "FDA, 리페트렉티닙 ROS1 양성 폐암 동반진단으로 FoundationOne CDx 승인",
+   "summary": "FDA가 FoundationOne CDx를 ROS1 양성 폐암 환자의 리페트렉티닙 치료를 위한 최초의 동반진단으로 승인했습니다."
+  },
+  {
+   "id": 264,
+   "title": "파로스아이바이오, 항암제 ‘PHI-501’ 임상 1상 IND 변경 승인 - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPclNMQ0xudi03bzRfUkZ3eDgwZk84bzV3c0xwWGlwMmNPZE4tMU1URjA3WW9uSmhGeHl1Ty1iMVBiNmQ0c0xCaXZOa1NLdnFrU2JYaENXcnVseGZJWV84ai15XzMxVGM4VWpDTUQ0LTZWRDZHRXJYTWI5RW9OVVlnSg?oc=5",
+   "when": "2026-12-22T16:19:02+09:00",
+   "source": "이데일리",
+   "sources": [
+    "Traders Union",
+    "이데일리"
+   ],
+   "snippet": "파로스아이바이오, 항암제 ‘PHI-501’ 임상 1상 IND 변경 승인    이데일리",
+   "cat": "reg",
+   "breast": false,
+   "score": 6.53,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "파로스아이바이오, 항암제 ‘PHI-501’ 임상 1상 IND 변경 승인 - 이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPclNMQ0xudi03bzRfUkZ3eDgwZk84bzV3c0xwWGlwMmNPZE4tMU1URjA3WW9uSmhGeHl1Ty1iMVBiNmQ0c0xCaXZOa1NLdnFrU2JYaENXcnVseGZJWV84ai15XzMxVGM4VWpDTUQ0LTZWRDZHRXJYTWI5RW9OVVlnSg?oc=5",
+     "source": "이데일리"
+    },
+    {
+     "title": "파로스아이바이오, 항암제 ‘PHI-501’ 임상 1상 IND 변경 승인 - 이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPclNMQ0xudi03bzRfUkZ3eDgwZk84bzV3c0xwWGlwMmNPZE4tMU1URjA3WW9uSmhGeHl1Ty1iMVBiNmQ0c0xCaXZOa1NLdnFrU2JYaENXcnVseGZJWV84ai15XzMxVGM4VWpDTUQ0LTZWRDZHRXJYTWI5RW9OVVlnSg?oc=5",
+     "source": "이데일리"
+    },
+    {
+     "title": "파로스아이바이오, 항암제 ‘PHI-501’ 임상 1상 IND 변경 승인 - 이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPclNMQ0xudi03bzRfUkZ3eDgwZk84bzV3c0xwWGlwMmNPZE4tMU1URjA3WW9uSmhGeHl1Ty1iMVBiNmQ0c0xCaXZOa1NLdnFrU2JYaENXcnVseGZJWV84ai15XzMxVGM4VWpDTUQ0LTZWRDZHRXJYTWI5RW9OVVlnSg?oc=5",
+     "source": "이데일리"
+    },
+    {
+     "title": "파로스아이바이오, 표적항암제 PHI-501 임상 1상 변경 승인 - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2lISlVhbktYN1lGbTkyNllTTGNHUlY0eGd2ZzFaNVJmeEhhVU5qWU1KRE9rY1FkdUZ5MDR1VUp5dDlVQUx1X3pkYVg0MVV1MTNLMnE0TnZwLVhXcUY3X29hSWR5Rkg1R3g1Rm1UNk5GYTlURHJWbnUwQnFiVUF3ZG9RVkp5QzJZQ20yQnJsRTRDUklY?oc=5",
+     "source": "Traders Union"
+    }
+   ],
+   "title_ko": "파로스아이바이오, 항암제 'PHI-501' 임상 1상 IND 변경 승인",
+   "summary": "파로스아이바이오의 항암제 PHI-501에 대한 임상 1상 IND 변경이 승인되었습니다."
+  },
+  {
+   "id": 15,
+   "title": "China Approves Amivantamab Injections for EGFR-Mutated Lung Cancer After Chemotherapy - Oncodaily",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBESnpUWGxVLS1hbFBpVF8zZ3pFM1BUYWdvTmVCekV2M3VEYnNUMjd0cnhWeTRxem9nTXo2TTBFa2hHWWpEaHV0eWRoenBYMFJ5M0tCUkZWTmxMODdHcmNZbWM3WktfQV9XUHhwYw?oc=5",
+   "when": "2026-12-26T04:42:09+09:00",
+   "source": "Oncodaily",
+   "sources": [
+    "Oncodaily"
+   ],
+   "snippet": "China Approves Amivantamab Injections for EGFR-Mutated Lung Cancer After Chemotherapy    Oncodaily",
+   "cat": "reg",
+   "breast": false,
+   "score": 5.7,
+   "lang": "en",
+   "members": [
+    {
+     "title": "China Approves Amivantamab Injections for EGFR-Mutated Lung Cancer After Chemotherapy - Oncodaily",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBESnpUWGxVLS1hbFBpVF8zZ3pFM1BUYWdvTmVCekV2M3VEYnNUMjd0cnhWeTRxem9nTXo2TTBFa2hHWWpEaHV0eWRoenBYMFJ5M0tCUkZWTmxMODdHcmNZbWM3WktfQV9XUHhwYw?oc=5",
+     "source": "Oncodaily"
+    }
+   ],
+   "title_ko": "중국, 화학요법 후 EGFR 변이 폐암 대상 아미반타맙 주사제 승인",
+   "summary": "중국에서 화학요법 이후 EGFR 변이 폐암 환자를 대상으로 아미반타맙 주사제가 승인되었습니다."
+  },
+  {
+   "id": 22,
+   "title": "Recapping Breast Cancer at ESMO 2026: Standout Data From Phase 1 to Phase 3 - CancerNetwork",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuTm92Wm5Jak5kRGs0OUd0bU1RM0dnUV9VYWJ4b1JkREI1WGVKc2ZEVEE5TUdWX1RJdXZpM0tGN0pSVkVacXZiZFktTjlyZHJTRzRyTHk1eHNHWHVXZHlDYjNkS0FjVzM2UzU2d1BhNlhMcGFveURMdzBhUGxxcTFIMzdNanNLUVphc04yaVJYT2pxaVVIenY1WXJ3OE5ibW9fRDJ5TGlPVDREZnc?oc=5",
+   "when": "2026-12-25T18:39:04+09:00",
+   "source": "CancerNetwork",
+   "sources": [
+    "CancerNetwork"
+   ],
+   "snippet": "Recapping Breast Cancer at ESMO 2026: Standout Data From Phase 1 to Phase 3    CancerNetwork",
+   "cat": "trial",
+   "breast": true,
+   "score": 5.56,
+   "lang": "en",
+   "members": [
+    {
+     "title": "Recapping Breast Cancer at ESMO 2026: Standout Data From Phase 1 to Phase 3 - CancerNetwork",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuTm92Wm5Jak5kRGs0OUd0bU1RM0dnUV9VYWJ4b1JkREI1WGVKc2ZEVEE5TUdWX1RJdXZpM0tGN0pSVkVacXZiZFktTjlyZHJTRzRyTHk1eHNHWHVXZHlDYjNkS0FjVzM2UzU2d1BhNlhMcGFveURMdzBhUGxxcTFIMzdNanNLUVphc04yaVJYT2pxaVVIenY1WXJ3OE5ibW9fRDJ5TGlPVDREZnc?oc=5",
+     "source": "CancerNetwork"
+    },
+    {
+     "title": "Recapping Breast Cancer at ESMO 2026: Standout Data From Phase 1 to Phase 3 - CancerNetwork",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuTm92Wm5Jak5kRGs0OUd0bU1RM0dnUV9VYWJ4b1JkREI1WGVKc2ZEVEE5TUdWX1RJdXZpM0tGN0pSVkVacXZiZFktTjlyZHJTRzRyTHk1eHNHWHVXZHlDYjNkS0FjVzM2UzU2d1BhNlhMcGFveURMdzBhUGxxcTFIMzdNanNLUVphc04yaVJYT2pxaVVIenY1WXJ3OE5ibW9fRDJ5TGlPVDREZnc?oc=5",
+     "source": "CancerNetwork"
+    }
+   ],
+   "title_ko": "ESMO 2026 유방암 연구 주요 데이터 정리(1상~3상)",
+   "summary": "ESMO 2026에서 발표된 1상부터 3상까지의 유방암 주요 데이터를 정리한 기사입니다."
+  },
+  {
+   "id": 36,
+   "title": "Moderna Up 755% as FDA Weighs Melanoma Therapy With Merck - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZS01TjRuaVVmZFgwNEU3emNyYmtWMWlWVENjNUJtNXhHR293eVJWN0pBUkhtRzFhMlZMTjRXd1dGUTNUZl9Fcm5nU2g0dXZnd0NVTzVCWmhoR3l5aTRDcG8yOGNZS29XYlNkTTBkNUdqTGRPblZVX1Rqb0dIclAxWnFkYzJfbDFDcDZfZmhGZXhTNlQ2OFlZYWQ3ZldpeThzRnRQb3FGc0hkNk9VS2xn?oc=5",
+   "when": "2026-12-25T03:05:03+09:00",
+   "source": "JournalArta",
+   "sources": [
+    "JournalArta"
+   ],
+   "snippet": "Moderna Up 755% as FDA Weighs Melanoma Therapy With Merck    JournalArta",
+   "cat": "reg",
+   "breast": false,
+   "score": 5.34,
+   "lang": "en",
+   "members": [
+    {
+     "title": "Moderna Up 755% as FDA Weighs Melanoma Therapy With Merck - JournalArta",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZS01TjRuaVVmZFgwNEU3emNyYmtWMWlWVENjNUJtNXhHR293eVJWN0pBUkhtRzFhMlZMTjRXd1dGUTNUZl9Fcm5nU2g0dXZnd0NVTzVCWmhoR3l5aTRDcG8yOGNZS29XYlNkTTBkNUdqTGRPblZVX1Rqb0dIclAxWnFkYzJfbDFDcDZfZmhGZXhTNlQ2OFlZYWQ3ZldpeThzRnRQb3FGc0hkNk9VS2xn?oc=5",
+     "source": "JournalArta"
+    }
+   ],
+   "title_ko": "FDA, 모더나·머크 흑색종 치료제 검토 중…모더나 주가 급등",
+   "summary": "FDA가 모더나와 머크의 흑색종 치료제를 검토 중이며, 이에 모더나 주가가 크게 올랐습니다."
+  },
+  {
+   "id": 43,
+   "title": "Grit Bio and Vivacta Bio Announce that FDA Granted Orphan Drug Designation to In Vivo CAR-T Therapy GT801 in Systemic Sclerosis - Morningstar",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQYTlGa0R5MWEwTkdPMzh4ZnBwT2dmdVVXZmtZeTBoMXZjeVlrdF9rejdkSzQxZ3dmWndlUVRIMXc1SU05aDY2NEhVeEkwcVYyNzI1YkdrVDlRWkJROXAtUVBHX3NFWkw4T050YXltWDZablNWREZnNHZaZTFZXzdMT2l1anRWY0hYTFBDcUpzSmo2X2toOXNrSy1XRHZPUWJaN2l2ek5KSTRIN0FEbHZ1RFg5eHBWRmduS1ExRXBUTmtjTXZ4SU9JNGJGeGl1RTdTN3dibnNUUzRaUFpoemlSZTNwMktiRUgxdHktenlBSVQwcmpDTFA5b2tsanpCTF8zRmNQeVNCNTJiQmlQZW04S3lodkZHQVk?oc=5",
+   "when": "2026-12-24T22:15:00+09:00",
+   "source": "Morningstar",
+   "sources": [
+    "Morningstar"
+   ],
+   "snippet": "Grit Bio and Vivacta Bio Announce that FDA Granted Orphan Drug Designation to In Vivo CAR-T Therapy GT801 in Systemic Sclerosis    Morningstar",
+   "cat": "other",
+   "breast": false,
+   "score": 5.28,
+   "lang": "en",
+   "members": [
+    {
+     "title": "Grit Bio and Vivacta Bio Announce that FDA Granted Orphan Drug Designation to In Vivo CAR-T Therapy GT801 in Systemic Sclerosis - Morningstar",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQYTlGa0R5MWEwTkdPMzh4ZnBwT2dmdVVXZmtZeTBoMXZjeVlrdF9rejdkSzQxZ3dmWndlUVRIMXc1SU05aDY2NEhVeEkwcVYyNzI1YkdrVDlRWkJROXAtUVBHX3NFWkw4T050YXltWDZablNWREZnNHZaZTFZXzdMT2l1anRWY0hYTFBDcUpzSmo2X2toOXNrSy1XRHZPUWJaN2l2ek5KSTRIN0FEbHZ1RFg5eHBWRmduS1ExRXBUTmtjTXZ4SU9JNGJGeGl1RTdTN3dibnNUUzRaUFpoemlSZTNwMktiRUgxdHktenlBSVQwcmpDTFA5b2tsanpCTF8zRmNQeVNCNTJiQmlQZW04S3lodkZHQVk?oc=5",
+     "source": "Morningstar"
+    }
+   ],
+   "title_ko": "Grit Bio·Vivacta Bio, 전신경화증 대상 in vivo CAR-T GT801에 희귀의약품 지정",
+   "summary": "FDA가 전신경화증을 대상으로 한 in vivo CAR-T 치료제 GT801에 희귀의약품 지정을 부여했습니다."
+  }
+ ],
+ "breast": [
+  {
+   "id": 3,
+   "title": "Positioning TROP2-Directed ADCs in Metastatic Lung and Breast Cancers - CancerNetwork",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ2N0RGhKRmF1ampob0xjd0c4OERHYnRwLXJHcDkxNmUwTVcwUkVXWXRyaV9hUkh2TjNtdHlLbXBDcGF3TGs3Njhsak14bWwwWlBEWFYzb3lxY3ZMcjhuYjlTcnZJNGpuY3VjZ3V5TXB0ZDF1dUpuYTJUTUdoS2ZoakdtT3BEeE9iWTh2V2ZYUmJwWmJ4Mk1yT2ltXy1YbkRWNlF2WnQzYw?oc=5",
+   "when": "2026-12-27T00:05:59+09:00",
+   "source": "CancerNetwork",
+   "sources": [
+    "CancerNetwork"
+   ],
+   "snippet": "Positioning TROP2-Directed ADCs in Metastatic Lung and Breast Cancers    CancerNetwork",
+   "cat": "trial",
+   "breast": true,
+   "score": 3.97,
+   "lang": "en",
+   "members": [
+    {
+     "title": "Positioning TROP2-Directed ADCs in Metastatic Lung and Breast Cancers - CancerNetwork",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ2N0RGhKRmF1ampob0xjd0c4OERHYnRwLXJHcDkxNmUwTVcwUkVXWXRyaV9hUkh2TjNtdHlLbXBDcGF3TGs3Njhsak14bWwwWlBEWFYzb3lxY3ZMcjhuYjlTcnZJNGpuY3VjZ3V5TXB0ZDF1dUpuYTJUTUdoS2ZoakdtT3BEeE9iWTh2V2ZYUmJwWmJ4Mk1yT2ltXy1YbkRWNlF2WnQzYw?oc=5",
+     "source": "CancerNetwork"
+    }
+   ],
+   "title_ko": "전이성 폐암·유방암에서 TROP2 표적 ADC의 위치 설정",
+   "summary": "전이성 폐암과 유방암에서 TROP2 표적 항체약물접합체(ADC)의 치료적 위치를 다룬 기사입니다."
+  },
+  {
+   "id": 52,
+   "title": "Dr Callahan on HER2-CR Data and the Clinical Role of ctDNA Testing in HER2+ Metastatic Breast Cancer - OncLive",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGVHZ3ZRdko2WDJaOTY5dmRNS0tmaGJzcVZuVEdJMmY5amFtcFhKRXVhc1R0Vk1NeENMUm50ZHdlUHRlNGF3Y05EWlRBclpSNjFSZGFlWnVMVVFHb2JMU0hZdUpHTEp4Z3ZsTEZDdTdIZTBRTkRMU2VLQlhxdWdUZlNPanVqUnA1M0l1TzRuNHd3LXAwTkF4S0F1QkNKQloyV3pnclA3ZTRNUERpTEEtTjZoU3B6dWJnempjTW9tV3ZUM091a2Vz?oc=5",
+   "when": "2026-12-24T14:06:48+09:00",
+   "source": "OncLive",
+   "sources": [
+    "OncLive"
+   ],
+   "snippet": "Dr Callahan on HER2-CR Data and the Clinical Role of ctDNA Testing in HER2+ Metastatic Breast Cancer    OncLive",
+   "cat": "trial",
+   "breast": true,
+   "score": 3.16,
+   "lang": "en",
+   "members": [
+    {
+     "title": "Dr Callahan on HER2-CR Data and the Clinical Role of ctDNA Testing in HER2+ Metastatic Breast Cancer - OncLive",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGVHZ3ZRdko2WDJaOTY5dmRNS0tmaGJzcVZuVEdJMmY5amFtcFhKRXVhc1R0Vk1NeENMUm50ZHdlUHRlNGF3Y05EWlRBclpSNjFSZGFlWnVMVVFHb2JMU0hZdUpHTEp4Z3ZsTEZDdTdIZTBRTkRMU2VLQlhxdWdUZlNPanVqUnA1M0l1TzRuNHd3LXAwTkF4S0F1QkNKQloyV3pnclA3ZTRNUERpTEEtTjZoU3B6dWJnempjTW9tV3ZUM091a2Vz?oc=5",
+     "source": "OncLive"
+    }
+   ],
+   "title_ko": "HER2 양성 전이성 유방암에서 HER2-CR 데이터와 ctDNA 검사의 임상적 역할",
+   "summary": "Callahan 박사가 HER2-CR 데이터와 HER2 양성 전이성 유방암에서 ctDNA 검사의 임상적 역할을 설명했습니다."
+  }
+ ],
+ "total_clusters": 394
+}
