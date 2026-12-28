@@ -21,7 +21,7 @@
 선택 환경변수
   EXTRA_HOURS       조회 범위(시간). 기본 48
   EXTRA_PER_FIELD   분야별 최대 게재 건수. 기본 5 (보험 5 + 의료 5 = 최대 10건)
-  EXTRA_PAGES       키워드당 최대 조회 페이지 수. 기본 3 (한 페이지 100건, 범위를 벗어나면 중간에 멈춤)
+  EXTRA_PAGES       키워드당 최대 조회 페이지 수. 기본 10, 최대 10 (한 페이지 20건, 범위를 벗어나면 중간에 멈춤)
   MIN_PRIMARY_ITEMS 1차 수집 건수가 이 값보다 적으면 경고. 기본 15
 
 설정 파일 (저장소 config/ 폴더, GitHub 화면에서 직접 수정 가능)
@@ -56,7 +56,9 @@ PRIMARY_KEEP_HOURS = 96   # 1차 기사 기억 기간 (조회 범위 48시간보
 
 HOURS = int(os.getenv("EXTRA_HOURS", "48") or "48")
 PER_FIELD = int(os.getenv("EXTRA_PER_FIELD", "5") or "5")
-PAGES = int(os.getenv("EXTRA_PAGES", "3") or "3")
+PAGES = min(int(os.getenv("EXTRA_PAGES", "10") or "10"), 10)   # start 최대 181 = 10페이지
+DISPLAY = 20               # 네이버 API HUB 새 한도(2027-01-25 16시 적용)
+SORT_CHANGE_AT = datetime(2027, 1, 25, 16, 0, tzinfo=KST)   # 이때부터 sort=date 미제공
 MIN_PRIMARY = int(os.getenv("MIN_PRIMARY_ITEMS", "15") or "15")
 MAX_SECONDS = 240          # 2차 전체 제한시간(초). 넘으면 그때까지 모은 것만 사용
 
@@ -229,14 +231,15 @@ def save_recent_primary(now, primary_items):
 
 
 # ───────────── API 호출 ─────────────
-def fetch_query(session, query, cid, key, cutoff, pages=PAGES, display=100):
+def fetch_query(session, query, cid, key, cutoff, pages=PAGES, display=DISPLAY):
     out = []
+    sort = "date" if datetime.now(KST) < SORT_CHANGE_AT else "sim"
     for p in range(pages):
         try:
             r = session.get(
                 API_URL,
                 params={"query": query, "display": display, "start": 1 + p * display,
-                        "sort": "date", "format": "json"},
+                        "sort": sort, "format": "json"},
                 headers={"X-NCP-APIGW-API-KEY-ID": cid, "X-NCP-APIGW-API-KEY": key},
                 timeout=15)
         except requests.RequestException as ex:
@@ -259,7 +262,7 @@ def fetch_query(session, query, cid, key, cutoff, pages=PAGES, display=100):
             out.append({"title": clean(e.get("title", "")), "origin": url, "link": url,
                         "desc": clean(e.get("description", "")), "pub": pub,
                         "direct": False, "extra": True})
-        if len(items) < display or (oldest is not None and oldest < cutoff):
+        if len(items) < display or (sort == "date" and oldest is not None and oldest < cutoff):
             break
         time.sleep(0.2)
     return out
