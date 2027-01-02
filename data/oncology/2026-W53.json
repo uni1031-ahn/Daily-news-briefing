@@ -1,0 +1,418 @@
+{
+ "week": "2026-W53",
+ "start": "2026-12-27",
+ "end": "2027-01-03",
+ "headline": "이번 주 항암 소식은 국산 CAR-T 치료제 림카토의 첫 상업 투여와 키트루다 피하주사의 건강보험 적용, 그리고 FDA의 다발성 골수종 신규 CAR-T 승인 등 치료 접근성과 세포치료제 개발이 함께 주목받았습니다. 국내외 허가와 보험 적용 확대도 이어졌습니다.",
+ "demo": false,
+ "trend": {
+  "CAR-T": 71,
+  "ADC": 4,
+  "bispecific": 4,
+  "radioligand": 0,
+  "KRAS": 2,
+  "PD-1": 2,
+  "HER2": 4,
+  "TROP2": 3,
+  "in vivo CAR-T": 2,
+  "GLP-1": 1,
+  "TCE": 0,
+  "CDK4/6": 3,
+  "PROTAC": 0,
+  "mRNA vaccine": 0
+ },
+ "top": [
+  {
+   "id": 127,
+   "title": "큐로셀, 국산 1호 CAR-T 치료제 ‘림카토’ 첫 상업 투여 - 마이데일리",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0d0JQb1NlOFlHWEtWaFNNU2g1OTBvaHkxclltUG95UXI2MW1qMVJMaDd0ODFwWWR5UlNwTVh1OXhGdC16ck5oamN4NU51U3JCU2lab3RBYUhJTGd5Y25aag?oc=5",
+   "when": "2026-12-30T17:48:39+09:00",
+   "source": "마이데일리",
+   "sources": [
+    "CWN",
+    "FETV",
+    "마이데일리",
+    "메디포뉴스",
+    "비욘드포스트",
+    "서울경제TV",
+    "파이낸셜뉴스"
+   ],
+   "snippet": "큐로셀, 국산 1호 CAR-T 치료제 ‘림카토’ 첫 상업 투여    마이데일리",
+   "cat": "cart",
+   "breast": false,
+   "score": 14.87,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "큐로셀, 국산 1호 CAR-T 치료제 ‘림카토’ 첫 상업 투여 - 마이데일리",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0d0JQb1NlOFlHWEtWaFNNU2g1OTBvaHkxclltUG95UXI2MW1qMVJMaDd0ODFwWWR5UlNwTVh1OXhGdC16ck5oamN4NU51U3JCU2lab3RBYUhJTGd5Y25aag?oc=5",
+     "source": "마이데일리"
+    },
+    {
+     "title": "큐로셀, 국산 첫 CAR-T 치료제 ‘림카토’ 상업 투여 시작 - 서울경제TV",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NU3E0cDhXR0dYS29kdUsxUXliRGRUZEo0dVBHbEdjTXh5VmdZYTRMREY5OEdpUFMxUDJiWFV0VEtQVVpFNHd0Rk5XNFRGZlBiNFRLX0dQVGxLMkdJWWNCUlZnNmo?oc=5",
+     "source": "서울경제TV"
+    },
+    {
+     "title": "국산 CAR-T 치료제 시대 열렸다...큐로셀 '림카토' 첫 환자 투여 - 파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOTlgtMkRqbDI5aFhScGpMZm0zblFSZVQwTW1xVlRQMkNXcVpDVjlIUmk0d09xNU14MUtpeGFDWDNWM0lKZTc4RmdfQ3lpeUxsNTdEME5WX3NtZw?oc=5",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "큐로셀, CAR-T 치료제 ‘림카토’ 급여 적용 후 첫 상업 투여 - 메디포뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uVDQwUTF1QlJYb2pmTFhoOVJzUFg1ZDZLVmFSNE92YVV4ZnBMSmdIbkhtVkVWRndtam5RTGVVdkU4cWZvZTJpRmFsdk5Da1o3Tm95X2w2RVVtdE4wV2l2LTYxWHg?oc=5",
+     "source": "메디포뉴스"
+    },
+    {
+     "title": "큐로셀, 국산 CAR-T 치료제 첫 상업 처방...‘림카토’ 환자 투여 - CWN",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXaHJiOGRBYWsxM09ZQzNudlluRUNSNThnSm83T2gwNTB2eUdPbG1XR1Qyd3U5VmtsQmNacUNvWXdQaHd1TUJvb013ZXJqTUtFQl8wN2lHY05qRW9mZWhaa0pB?oc=5",
+     "source": "CWN"
+    }
+   ],
+   "title_ko": "큐로셀, 국산 1호 CAR-T 치료제 '림카토' 첫 상업 투여",
+   "summary": "큐로셀의 국산 1호 CAR-T 치료제 '림카토'가 첫 상업 투여됐다는 소식입니다."
+  },
+  {
+   "id": 267,
+   "title": "셀트리온, 日서 혈액암 치료제 ‘트룩시마’ 품목허가 - 인더스트리뉴스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92X0hFSFJ3VGhZMFdiU0hTR19DSDQyaXVYc1Noc28zVmwxdGlWeG1GN3JvcUw4YkNRaHdvbFpUbVZ2akZMbkxqVWpRTXlkSEZTMnNQODdoWlJGV05NcjFBRkk0SmJ4M2hRZnRmcGJqR0M2QQ?oc=5",
+   "when": "2026-12-28T17:19:19+09:00",
+   "source": "인더스트리뉴스",
+   "sources": [
+    "뉴시스",
+    "연합뉴스",
+    "이투데이",
+    "인더스트리뉴스"
+   ],
+   "snippet": "셀트리온, 日서 혈액암 치료제 ‘트룩시마’ 품목허가    인더스트리뉴스",
+   "cat": "reg",
+   "breast": false,
+   "score": 10.2,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "셀트리온, 日서 혈액암 치료제 ‘트룩시마’ 품목허가 - 인더스트리뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92X0hFSFJ3VGhZMFdiU0hTR19DSDQyaXVYc1Noc28zVmwxdGlWeG1GN3JvcUw4YkNRaHdvbFpUbVZ2akZMbkxqVWpRTXlkSEZTMnNQODdoWlJGV05NcjFBRkk0SmJ4M2hRZnRmcGJqR0M2QQ?oc=5",
+     "source": "인더스트리뉴스"
+    },
+    {
+     "title": "[BioS]셀트리온, 혈액암 치료제 ‘트룩시마’ 日시판허가 - 이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xbFQwWUZqS1dtczA1UW5DMmhWaTNlQXUtYWdneFdfbkg0RWRwWTRkSjRWdEx3ZTk5RFB3cWJDc2ljaVJBejFrUDJXajhpaFQ2ZHdnQw?oc=5",
+     "source": "이투데이"
+    },
+    {
+     "title": "셀트리온 혈액암 치료제 '트룩시마' 일본 품목허가 획득 - 연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VUlRLVDhydXFtb0hZYW5WdVZZWHFmWGJvanRrcDJFYW02OWdCeTdwN2x6QUxJNnhPdXRQRVZBVW1lS2I0aGR4THROR1RLRTZDYXFZc3pkbDNGd1nSAWBBVV95cUxQZjJSQ1BidWpfX0lQeGRmaGUwb3BlaHJaRE04Z3NxQklOelFLZVNoSE9tMmlpN2JvNVdtTzNFQWZJYl9kQnNXWXJhV3pDXzMwYk01ZkNrSlBHcUFTRXVOSUE?oc=5",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "셀트리온, '혈액암 치료제' 트룩시마 日품목허가 - 뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeThVcXV2d21kbHZlb3NBd181YjVIX3JvTi1ETE5WS1F3eGFvczdnVzVyZmVkOEdmVXRDcHZqQ1pzSDlQY3NsQ2lKSW5oWVpTamlXbXBKTWpsMVZHVzJWZtIBeEFVX3lxTE4wZm90c3A5c3NRRFZaRVRid0hxR2RMS0FiZW5YY2p3aDFsTDFqWUlFQng5TmZmb2g0Tm1DS3J6YnVZekJqZlU0bjUzY3JtOE9SN1FEV0YycW9ERUJoQVFUUTdsanNqNFUwMHRzcVlRMUs2RXpBQU8xaw?oc=5",
+     "source": "뉴시스"
+    }
+   ],
+   "title_ko": "셀트리온, 일본서 혈액암 치료제 '트룩시마' 품목허가",
+   "summary": "셀트리온이 혈액암 치료제 '트룩시마'에 대해 일본에서 품목허가를 받았습니다."
+  },
+  {
+   "id": 187,
+   "title": "면역항암제 ‘키트루다 피하주사’ 1월부터 건보 적용 - 코리아 이슈저널",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12QjRobEFvVmVTQmhrS2Fhc3BLSi1jOThYTXl3S2ZjWU16V1FsTEs1d2QzNERrN0g5T3NKTFhJX28xUFppd29LWDg4RG9uYUtlQlJvLUpRSWdwd0RiSUlHemstS1R1ajZFU0JvZnNja3BvazVoeF9HaURfS1DSAXZBVV95cUxNWlg3Uk40Y1hZQ01RMno4RTNIRy1qNURlTTNaS2E4dDh5YmFvYVl3VXlrdkxaUy0wUF9jcGVLWVFFSS1fUmJJbXRVeUxjQTE1dkNKemoyOExEd2pWWVY4WWpoNUpobEtsRXpvU0JZaFU0aThESExn?oc=5",
+   "when": "2026-12-29T21:24:03+09:00",
+   "source": "코리아 이슈저널",
+   "sources": [
+    "Dosya Haber",
+    "동아일보",
+    "연합뉴스",
+    "코리아 이슈저널"
+   ],
+   "snippet": "면역항암제 ‘키트루다 피하주사’ 1월부터 건보 적용    코리아 이슈저널",
+   "cat": "reg",
+   "breast": false,
+   "score": 8.59,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "면역항암제 ‘키트루다 피하주사’ 1월부터 건보 적용 - 코리아 이슈저널",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12QjRobEFvVmVTQmhrS2Fhc3BLSi1jOThYTXl3S2ZjWU16V1FsTEs1d2QzNERrN0g5T3NKTFhJX28xUFppd29LWDg4RG9uYUtlQlJvLUpRSWdwd0RiSUlHemstS1R1ajZFU0JvZnNja3BvazVoeF9HaURfS1DSAXZBVV95cUxNWlg3Uk40Y1hZQ01RMno4RTNIRy1qNURlTTNaS2E4dDh5YmFvYVl3VXlrdkxaUy0wUF9jcGVLWVFFSS1fUmJJbXRVeUxjQTE1dkNKemoyOExEd2pWWVY4WWpoNUpobEtsRXpvU0JZaFU0aThESExn?oc=5",
+     "source": "코리아 이슈저널"
+    },
+    {
+     "title": "면역항암제 ‘키트루다 피하주사’ 1월부터 건보 적용 - 코리아 이슈저널",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12QjRobEFvVmVTQmhrS2Fhc3BLSi1jOThYTXl3S2ZjWU16V1FsTEs1d2QzNERrN0g5T3NKTFhJX28xUFppd29LWDg4RG9uYUtlQlJvLUpRSWdwd0RiSUlHemstS1R1ajZFU0JvZnNja3BvazVoeF9HaURfS1DSAXZBVV95cUxNWlg3Uk40Y1hZQ01RMno4RTNIRy1qNURlTTNaS2E4dDh5YmFvYVl3VXlrdkxaUy0wUF9jcGVLWVFFSS1fUmJJbXRVeUxjQTE1dkNKemoyOExEd2pWWVY4WWpoNUpobEtsRXpvU0JZaFU0aThESExn?oc=5",
+     "source": "코리아 이슈저널"
+    },
+    {
+     "title": "면역항암제 ‘키트루다 피하주사’ 내년부터 건강보험 적용 - 동아일보",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhTFV3RGJrU09vaXQ5YkxTMmUyZlRua2xmNU5pQmw5WUpoSlRBMm1xb0dlbFdWTDhUbUV1dk1wb2FzR3dQUDdldjl1UXcxMjVJOVlTMVMwY2txd0EzS1VxczZobG94am1EQ0NtT1V1NW1GbVA1TUHSAWZBVV95cUxPZ1QxQXFZbVIxZG9MYnlmaFNTdXY3a3B6RjlMSTZFZzBPc0NfNlpQZU5RY3JEMC1GVFdBWXF0YTJBRFIzMWZ4M09BS3JfbzRvQVBfTjdrOE4wRkhaRzM3TkhGWFBNUHc?oc=5",
+     "source": "동아일보"
+    },
+    {
+     "title": "면역항암제 ‘키트루다 피하주사’ 내년부터 건강보험 적용 - 동아일보",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhTFV3RGJrU09vaXQ5YkxTMmUyZlRua2xmNU5pQmw5WUpoSlRBMm1xb0dlbFdWTDhUbUV1dk1wb2FzR3dQUDdldjl1UXcxMjVJOVlTMVMwY2txd0EzS1VxczZobG94am1EQ0NtT1V1NW1GbVA1TUHSAWZBVV95cUxPZ1QxQXFZbVIxZG9MYnlmaFNTdXY3a3B6RjlMSTZFZzBPc0NfNlpQZU5RY3JEMC1GVFdBWXF0YTJBRFIzMWZ4M09BS3JfbzRvQVBfTjdrOE4wRkhaRzM3TkhGWFBNUHc?oc=5",
+     "source": "동아일보"
+    },
+    {
+     "title": "면역항암제 '키트루다 피하주사'에 내년 1월부터 건보 적용 - 연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55aTVFbHFLcjNUaWRYdW81N2Qzc2dUVGRaeGhJblpTTmRuUWdsM1d3Ym42X2h0bnVHaGJEcDlVUmFua0hIcWx4NUpzUlV0bWt6Vk1VSk5NZ1hpZGvSAWBBVV95cUxPUGFidXJaemJwd2RfUTRMZkE0ZVBfMHN4QUVLM1A3cWJ1em53X1VxUlJORDdRRnBraFpQRXlxdVZkTWJXU0lqRXd4dTJHZEphclg3Z0RuMWVyVWV1STRZaXU?oc=5",
+     "source": "연합뉴스"
+    }
+   ],
+   "title_ko": "면역항암제 '키트루다 피하주사' 1월부터 건강보험 적용",
+   "summary": "면역항암제 '키트루다 피하주사'가 1월부터 건강보험 적용됩니다."
+  },
+  {
+   "id": 74,
+   "title": "전이성 대장암 등 중증·희귀질환 치료제, 2027년부터 건강보험 적용 확대 - 피디언뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGcmFfLWVGQXNqYUtLUUVYQTNxRUU5VUlYdmdxQUJDNVR6bG9wU0NkNnZkaGlIWW5oR0tMZE5vVzBuOThycGtiRm9Va3QyR3dGMFNMWW52cEwtcl9l?oc=5",
+   "when": "2026-12-31T16:05:28+09:00",
+   "source": "피디언뉴스",
+   "sources": [
+    "노컷뉴스",
+    "뉴시스",
+    "피디언뉴스"
+   ],
+   "snippet": "전이성 대장암 등 중증·희귀질환 치료제, 2027년부터 건강보험 적용 확대    피디언뉴스",
+   "cat": "reg",
+   "breast": false,
+   "score": 7.18,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "전이성 대장암 등 중증·희귀질환 치료제, 2027년부터 건강보험 적용 확대 - 피디언뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGcmFfLWVGQXNqYUtLUUVYQTNxRUU5VUlYdmdxQUJDNVR6bG9wU0NkNnZkaGlIWW5oR0tMZE5vVzBuOThycGtiRm9Va3QyR3dGMFNMWW52cEwtcl9l?oc=5",
+     "source": "피디언뉴스"
+    },
+    {
+     "title": "전이성 대장암 등 중증·희귀질환 치료제 3종 건보 적용 확대 - 노컷뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoZm45TnhjcUxTaGR5SEhQMDhCNFBBQmdLTWdHeGZ6UGlMdm5PTHN6dFI3MGl6OEpERGtKeGxmaW1ldTR6WG9RRnYyQWFyeG5kS1VuQg?oc=5",
+     "source": "노컷뉴스"
+    },
+    {
+     "title": "전이성 대장암 등 중증·희귀 치료제 건보 적용 확대 - 뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GdFZVbkFvV05xRG1TcE5SN3l1djdVRDBxdkdmS29Wa0t2akc1QlM4aGtWVGNSY1ZsLXBONFdCMDVsVlluaks4OENvb0xVMnUzdXhKcnZ2RUc4cS1aWnJQNtIBeEFVX3lxTE9qVEVQZGtGQ1BJUG1JUkFYTnVnT3Q0SnQwYXdEMHlWVXdtQWRBaFJHZDZjMU9qSXdMYXBqc3c2MUhCWHF0N2ItZEdvc1I2aFFqVHo3cUwtYVpRX2NUU3BXUnA4STBDSV9hWmFRamdRZ0lzYUJEb0U2Yw?oc=5",
+     "source": "뉴시스"
+    }
+   ],
+   "title_ko": "전이성 대장암 등 중증·희귀질환 치료제, 2027년부터 건강보험 적용 확대",
+   "summary": "전이성 대장암 등 중증·희귀질환 치료제의 건강보험 적용이 2027년부터 확대됩니다."
+  },
+  {
+   "id": 160,
+   "title": "앱클론, CAR-T 치료제 2상서 완전관해율 67% - 서울경제TV",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rWlZmZVpfX0VKRFUxVkFTbzRSMmtLSUNxVlZpM2dYNldNZXMtbmdjTFVoLS1pNF9yQld2OW9HLWhuc3VnZWdEa3VpRHZvdUVaRGpYRDNtdkcxYjFfS0hJUHphQnQ?oc=5",
+   "when": "2026-12-30T08:00:20+09:00",
+   "source": "서울경제TV",
+   "sources": [
+    "메디코파마",
+    "서울경제TV",
+    "한국경제"
+   ],
+   "snippet": "앱클론, CAR-T 치료제 2상서 완전관해율 67%    서울경제TV",
+   "cat": "trial",
+   "breast": false,
+   "score": 6.74,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "앱클론, CAR-T 치료제 2상서 완전관해율 67% - 서울경제TV",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rWlZmZVpfX0VKRFUxVkFTbzRSMmtLSUNxVlZpM2dYNldNZXMtbmdjTFVoLS1pNF9yQld2OW9HLWhuc3VnZWdEa3VpRHZvdUVaRGpYRDNtdkcxYjFfS0hJUHphQnQ?oc=5",
+     "source": "서울경제TV"
+    },
+    {
+     "title": "앱클론 CAR-T 치료제, 임상 2상서 완전관해율 67% - 한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mb09KT2JEb0JOVU41cEtQVGo4UDNjMjNTSDBGQURTUE5sNS1SM2M2MlJVNVREQkxNLWQtUjd5b1VBRmpXNTBQTGN1RXhHRTJLOTloOHVmZ3MxQQ?oc=5",
+     "source": "한국경제"
+    },
+    {
+     "title": "앱클론 CAR-T 치료제 '네스페셀' 2상 성공…완전관해율 67% - 메디코파마",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE01OVpLcGltSkNrTGgyWG9rVTVnRWltWmFrSjctWHc2dE1mNDl2dF9EclJMUUlMbWdUM3FLRDRWRlZUcXFwRFZPZmhqVk5PeHhqTFRsU3FVZF9zci14bG1uaU1SVnpNTmhBcEN5SWxDWXh0dw?oc=5",
+     "source": "메디코파마"
+    }
+   ],
+   "title_ko": "앱클론, CAR-T 치료제 2상에서 완전관해율 67%",
+   "summary": "앱클론의 CAR-T 치료제 2상 시험에서 완전관해율 67%를 기록했습니다."
+  },
+  {
+   "id": 202,
+   "title": "셀비온, 전립선암 치료제 국내 3상 변경승인 신청 - 바이오북미디어",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UYURmRVB0cXY2TTc1bmpDWWliOG1SRGkwOHo4akJ5WDRvRVZWd1p0YTV4SnJxalllbGVXRzlDZXdYXzUwS2Nqazkzem5UdnNReGowbTl3?oc=5",
+   "when": "2026-12-29T14:31:00+09:00",
+   "source": "바이오북미디어",
+   "sources": [
+    "바이오북미디어"
+   ],
+   "snippet": "셀비온, 전립선암 치료제 국내 3상 변경승인 신청    바이오북미디어",
+   "cat": "reg",
+   "breast": false,
+   "score": 6.49,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "셀비온, 전립선암 치료제 국내 3상 변경승인 신청 - 바이오북미디어",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UYURmRVB0cXY2TTc1bmpDWWliOG1SRGkwOHo4akJ5WDRvRVZWd1p0YTV4SnJxalllbGVXRzlDZXdYXzUwS2Nqazkzem5UdnNReGowbTl3?oc=5",
+     "source": "바이오북미디어"
+    }
+   ],
+   "title_ko": "셀비온, 전립선암 치료제 국내 3상 변경승인 신청",
+   "summary": "셀비온이 전립선암 치료제의 국내 3상 변경승인을 신청했습니다."
+  },
+  {
+   "id": 0,
+   "title": "Generic and Biosimilar Oncology Drug Approvals of 2026 - Targeted Oncology",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb05UbWxqVDNaOC1WTkR6aDJlaGZ4akVDNFZTV1d3NzBWSE9LNnUtN2VYLS1TSXIwbEZwaEFaR3p2QzB5Z21OREhrWWo5VVVfdXRhV0J1OUtsMG5udEZBUE5uS1N5UERuU2pqTF9tMGc4blBsOE9vR2ZiLVVnSUhvSVVKMUlJMWc?oc=5",
+   "when": "2027-01-03T02:09:10+09:00",
+   "source": "Targeted Oncology",
+   "sources": [
+    "Targeted Oncology"
+   ],
+   "snippet": "Generic and Biosimilar Oncology Drug Approvals of 2026    Targeted Oncology",
+   "cat": "reg",
+   "breast": false,
+   "score": 5.99,
+   "lang": "en",
+   "members": [
+    {
+     "title": "Generic and Biosimilar Oncology Drug Approvals of 2026 - Targeted Oncology",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb05UbWxqVDNaOC1WTkR6aDJlaGZ4akVDNFZTV1d3NzBWSE9LNnUtN2VYLS1TSXIwbEZwaEFaR3p2QzB5Z21OREhrWWo5VVVfdXRhV0J1OUtsMG5udEZBUE5uS1N5UERuU2pqTF9tMGc4blBsOE9vR2ZiLVVnSUhvSVVKMUlJMWc?oc=5",
+     "source": "Targeted Oncology"
+    },
+    {
+     "title": "Generic and Biosimilar Oncology Drug Approvals of 2026 - Targeted Oncology",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb05UbWxqVDNaOC1WTkR6aDJlaGZ4akVDNFZTV1d3NzBWSE9LNnUtN2VYLS1TSXIwbEZwaEFaR3p2QzB5Z21OREhrWWo5VVVfdXRhV0J1OUtsMG5udEZBUE5uS1N5UERuU2pqTF9tMGc4blBsOE9vR2ZiLVVnSUhvSVVKMUlJMWc?oc=5",
+     "source": "Targeted Oncology"
+    }
+   ],
+   "title_ko": "2026년 항암 제네릭·바이오시밀러 허가 현황",
+   "summary": "2026년 항암 분야 제네릭 및 바이오시밀러 허가 현황을 정리한 기사입니다."
+  },
+  {
+   "id": 20,
+   "title": "FDA Approves New CAR T-Cell Therapy for Multiple Myeloma - Labroots",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFoyVGVOUHRLTDFSTWlHM3BiVlNwekxzY1JKQzVYcHdKc0tTOF81c3A2WXlhS3BPUDNRamtqMEc3bDhBdURoYmkyejE4NXpibDZWU1h6cmdqN2NjdzY1N2k4REhadDNBNGc2bnNTcjFBYy1OeWxWLTZBTGdobXBUZGlPdmx3RGczc3BnMzdKRm9lcm1YV1ZyOUpEdU1IcWRhYkIwN3R1NGNudW_SAbABQVVfeXFMTUlfZ3FDdXd3b2wyS1VxbkpuVEpSM29ZN19WdTU0T2xpQ0syc2J2RU9WUVVMN0JSZVFtWUdWMElrWDJQYXBBZ2VKUmRDQlNBWXpqc1RPQ3d0Nm1aeGlyblVOSF8tZndwYkZKVGV0NDRQc3JBY2VqdGE1VG5sR1l1SWR4cGlKT0hLd19Oa0o0VUxRX1NkeEF0cXNGODJraU51RjlTaEptM1JxUjh2ekMxRjc?oc=5",
+   "when": "2027-01-02T00:02:00+09:00",
+   "source": "Labroots",
+   "sources": [
+    "Labroots"
+   ],
+   "snippet": "FDA Approves New CAR T-Cell Therapy for Multiple Myeloma    Labroots",
+   "cat": "cart",
+   "breast": false,
+   "score": 5.63,
+   "lang": "en",
+   "members": [
+    {
+     "title": "FDA Approves New CAR T-Cell Therapy for Multiple Myeloma - Labroots",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFoyVGVOUHRLTDFSTWlHM3BiVlNwekxzY1JKQzVYcHdKc0tTOF81c3A2WXlhS3BPUDNRamtqMEc3bDhBdURoYmkyejE4NXpibDZWU1h6cmdqN2NjdzY1N2k4REhadDNBNGc2bnNTcjFBYy1OeWxWLTZBTGdobXBUZGlPdmx3RGczc3BnMzdKRm9lcm1YV1ZyOUpEdU1IcWRhYkIwN3R1NGNudW_SAbABQVVfeXFMTUlfZ3FDdXd3b2wyS1VxbkpuVEpSM29ZN19WdTU0T2xpQ0syc2J2RU9WUVVMN0JSZVFtWUdWMElrWDJQYXBBZ2VKUmRDQlNBWXpqc1RPQ3d0Nm1aeGlyblVOSF8tZndwYkZKVGV0NDRQc3JBY2VqdGE1VG5sR1l1SWR4cGlKT0hLd19Oa0o0VUxRX1NkeEF0cXNGODJraU51RjlTaEptM1JxUjh2ekMxRjc?oc=5",
+     "source": "Labroots"
+    }
+   ],
+   "title_ko": "FDA, 다발성 골수종 신규 CAR-T 세포치료제 승인",
+   "summary": "FDA가 다발성 골수종을 대상으로 한 신규 CAR-T 세포치료제를 승인했습니다."
+  },
+  {
+   "id": 29,
+   "title": "South Korea expands insurance cover for cancer and lung-fibrosis medicines - London Daily News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0tMQVpjVUhNNWdDbHBCVDhMNlRRZkRHcUtIQU45bkJ4TTZadXA0MkwwWWNZQkhULWZVbmp1M0l5NEJndkVnbFFoYXk1aTI2X3o4a3JWX0VpdkVxX01OTHRtMElSU2EtdEJacFZsU1VMS21KZTUtQTNNOEtxbS16TkwtcVNIdmpJZ2Y4RVFpQlFYaWtLaVF4dmVMaVhTSGF4S01IMk41QQ?oc=5",
+   "when": "2027-01-01T18:40:54+09:00",
+   "source": "London Daily News",
+   "sources": [
+    "Chosunbiz",
+    "London Daily News"
+   ],
+   "snippet": "South Korea expands insurance cover for cancer and lung-fibrosis medicines    London Daily News",
+   "cat": "reg",
+   "breast": false,
+   "score": 5.55,
+   "lang": "en",
+   "members": [
+    {
+     "title": "South Korea expands insurance cover for cancer and lung-fibrosis medicines - London Daily News",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0tMQVpjVUhNNWdDbHBCVDhMNlRRZkRHcUtIQU45bkJ4TTZadXA0MkwwWWNZQkhULWZVbmp1M0l5NEJndkVnbFFoYXk1aTI2X3o4a3JWX0VpdkVxX01OTHRtMElSU2EtdEJacFZsU1VMS21KZTUtQTNNOEtxbS16TkwtcVNIdmpJZ2Y4RVFpQlFYaWtLaVF4dmVMaVhTSGF4S01IMk41QQ?oc=5",
+     "source": "London Daily News"
+    },
+    {
+     "title": "Korea to expand insurance coverage for cancer and pulmonary fibrosis drugs - Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON2JUbUNsMkRNUDdja2tTZHdOMjk5ZHZDTUVvQk9YWU5scDZtMEd0aU5Mb1RicVM2Vmdkb0VfZXdBNmRvREZZRWtMcFA4MUNnWnpMdm8zRzZxODJzZkZWOU9Eb0hIWE82YTMzZUdvN1BvVi1fQmNnS3V4NnBLNXpEbNIBlAFBVV95cUxPWWN1WDJ2WWxVUXhkWFhfTXV0RVY1ZWVkeGtTUWZVRDRHMmNVVTF0ME9mamFKQVBQWXZsSThtNW9pd0xyU2RPeEtLZkFKVjMtdzBFZ3B5VHdtQmtiTENNRldGemlHYk53bGhuMjFyWUhIWU0yVFg5Y045RGxzTVpvclNoU0l3a0tFVVFGS1lHZHZlZW94?oc=5",
+     "source": "Chosunbiz"
+    }
+   ],
+   "title_ko": "한국, 항암제·폐섬유증 치료제 보험 적용 확대",
+   "summary": "한국이 항암제와 폐섬유증 치료제의 보험 적용을 확대했습니다."
+  },
+  {
+   "id": 33,
+   "title": "길리어드 다발성 골수종 치료제 FDA ‘가속승인’ - 약업닷컴",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcUJnRHZpRVBVUDUzRzFORUlhR3FxN2MySmZZUmlYOVAyRkw1S0RzRW5pTUZRWHlfX0J4ZUM1bUtWMndnNFlhaTdzT3p5UC1FajVsRGtMRm1VUlBVSDdnd2hBcUJxVzV4cW5oLWwtaVdHd0N3RHBsX1A3U0NQbmV2Zkh4Sk55WnVld2R2VG5LX0xLcWhhaW9Md08yWlU?oc=5",
+   "when": "2027-01-01T16:52:30+09:00",
+   "source": "약업닷컴",
+   "sources": [
+    "약업닷컴"
+   ],
+   "snippet": "길리어드 다발성 골수종 치료제 FDA ‘가속승인’    약업닷컴",
+   "cat": "reg",
+   "breast": false,
+   "score": 5.53,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "길리어드 다발성 골수종 치료제 FDA ‘가속승인’ - 약업닷컴",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcUJnRHZpRVBVUDUzRzFORUlhR3FxN2MySmZZUmlYOVAyRkw1S0RzRW5pTUZRWHlfX0J4ZUM1bUtWMndnNFlhaTdzT3p5UC1FajVsRGtMRm1VUlBVSDdnd2hBcUJxVzV4cW5oLWwtaVdHd0N3RHBsX1A3U0NQbmV2Zkh4Sk55WnVld2R2VG5LX0xLcWhhaW9Md08yWlU?oc=5",
+     "source": "약업닷컴"
+    }
+   ],
+   "title_ko": "길리어드 다발성 골수종 치료제 FDA 가속승인",
+   "summary": "길리어드의 다발성 골수종 치료제가 FDA 가속승인을 받았습니다."
+  }
+ ],
+ "breast": [
+  {
+   "id": 67,
+   "title": "대화제약 '리포락셀액', 중국서 유방암 치료제 추가 승인 - 데일리팜",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kNHVxM3MyYWZBRWlVSjdJbWpvajdwMC1wWURwZHV4Qjltajc0MHd3YWpqUEJFXzdJMkxfdXk1RU9HYUgtanY5MnlzM19lUGtmZmZQeUxrUVYzLVJ2eG5TcGNtb1U?oc=5",
+   "when": "2026-12-31T20:29:15+09:00",
+   "source": "데일리팜",
+   "sources": [
+    "데일리팜"
+   ],
+   "snippet": "대화제약 '리포락셀액', 중국서 유방암 치료제 추가 승인    데일리팜",
+   "cat": "reg",
+   "breast": true,
+   "score": 5.24,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "대화제약 '리포락셀액', 중국서 유방암 치료제 추가 승인 - 데일리팜",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kNHVxM3MyYWZBRWlVSjdJbWpvajdwMC1wWURwZHV4Qjltajc0MHd3YWpqUEJFXzdJMkxfdXk1RU9HYUgtanY5MnlzM19lUGtmZmZQeUxrUVYzLVJ2eG5TcGNtb1U?oc=5",
+     "source": "데일리팜"
+    }
+   ],
+   "title_ko": "대화제약 '리포락셀액', 중국서 유방암 치료제 추가 승인",
+   "summary": "대화제약의 '리포락셀액'이 중국에서 유방암 치료제로 추가 승인을 받았습니다."
+  },
+  {
+   "id": 139,
+   "title": "UAE, 새로운 유방암 치료제 승인. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tQ1JjblpIOG1Qb0lzYlFwbWxOLWNkMEFDTWxkdE5QTlNESHFNbmxTa29rZERsTGQ0NzRwNW03dXVIcG95dDBQSGw1b2U2MkNDbWhTRGxMZTJfU1FRc20zc1RwVzVCTXJuTUV5SDdUOFlhMUNUWm51Vg?oc=5",
+   "when": "2026-12-30T14:01:29+09:00",
+   "source": "Vietnam.vn",
+   "sources": [
+    "Vietnam.vn"
+   ],
+   "snippet": "UAE, 새로운 유방암 치료제 승인.    Vietnam.vn",
+   "cat": "reg",
+   "breast": true,
+   "score": 4.82,
+   "lang": "ko",
+   "members": [
+    {
+     "title": "UAE, 새로운 유방암 치료제 승인. - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tQ1JjblpIOG1Qb0lzYlFwbWxOLWNkMEFDTWxkdE5QTlNESHFNbmxTa29rZERsTGQ0NzRwNW03dXVIcG95dDBQSGw1b2U2MkNDbWhTRGxMZTJfU1FRc20zc1RwVzVCTXJuTUV5SDdUOFlhMUNUWm51Vg?oc=5",
+     "source": "Vietnam.vn"
+    }
+   ],
+   "title_ko": "UAE, 새로운 유방암 치료제 승인",
+   "summary": "UAE가 새로운 유방암 치료제를 승인했습니다."
+  }
+ ],
+ "total_clusters": 317
+}
